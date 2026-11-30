@@ -580,13 +580,33 @@
     <!-- FLIP STACK — full-width scroll-driven section, matches CaseStudyFlipStack exactly -->
     <div class="cfs" id="cfs" aria-label="University coursework — scroll to browse">
 
-      <!-- Scroll track: 6 × 100vh (5 cards + 1 end buffer) -->
+      <!-- Scroll track: height set by JS from the number of folders -->
       <div class="cfs__track">
         <div class="cfs__sticky">
           <div class="cfs__stage">
 
-            <!-- Card 0 — Trend Forecasting (rendered last = bottom of stack / z-index highest) -->
+            <!-- Card 0 — Dissertation -->
             <article class="cfs__card" data-cfs-index="0"
+              style="--cfs-bg:#0d0005;--cfs-fg:#ffe8ef;--cfs-accent:var(--red);--cfs-z:6">
+              <span class="cfs__folder" aria-hidden="true"></span>
+              <img class="cfs__card-img" src="assets/coursework/covers/dissertation-genai.webp" alt="" loading="lazy" decoding="async" style="object-position: 92% center;">
+              <div class="cfs__card-scrim" aria-hidden="true"></div>
+              <div class="cfs__glass">
+                <div class="cfs__body">
+                  <h3 class="cfs__title">Dissertation</h3>
+                  <p class="cfs__desc">How UK fashion retailers are using GenAI in their digital marketing, and what drives adoption. Built on a survey of 78, a focus group and three industry interviews.</p>
+                  <div class="cfs__dls">
+                    <span class="cfs__pct" aria-hidden="true">TBC</span>
+                    <button type="button" class="cfs__dl cfs__view" data-files="[{&quot;name&quot;: &quot;Designed edition&quot;, &quot;src&quot;: &quot;assets/coursework/dissertation-indesign.pdf&quot;}, {&quot;name&quot;: &quot;Full dissertation&quot;, &quot;src&quot;: &quot;assets/coursework/dissertation.pdf&quot;}]" aria-haspopup="dialog">
+                      <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 3.5A1.5 1.5 0 0 1 3.5 2h3l1.5 1.6h4.5A1.5 1.5 0 0 1 14 5.1v7.4a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 12.5z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg>View files<span class="cfs__view-count">2</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Card 0 — Trend Forecasting (rendered last = bottom of stack / z-index highest) -->
+            <article class="cfs__card" data-cfs-index="1"
               style="--cfs-bg:#0d0005;--cfs-fg:#ffe8ef;--cfs-accent:var(--red);--cfs-z:5">
               <span class="cfs__folder" aria-hidden="true"></span>
               <img class="cfs__card-img" src="assets/coursework/covers/trend-forecasting-hands-shadow-cover.webp" alt="" loading="lazy" decoding="async">
@@ -606,7 +626,7 @@
             </article>
 
             <!-- Card 1 — Marketing & PR -->
-            <article class="cfs__card" data-cfs-index="1"
+            <article class="cfs__card" data-cfs-index="2"
               style="--cfs-bg:#0d0005;--cfs-fg:#ffe8ef;--cfs-accent:var(--red);--cfs-z:4">
               <span class="cfs__folder" aria-hidden="true"></span>
               <img class="cfs__card-img" src="assets/coursework/covers/named-collective-1920x1080.webp" alt="" loading="lazy" decoding="async" style="object-position: 78% center;">
@@ -626,7 +646,7 @@
             </article>
 
             <!-- Card 2 — Buying & Merchandising -->
-            <article class="cfs__card" data-cfs-index="2"
+            <article class="cfs__card" data-cfs-index="3"
               style="--cfs-bg:#0d0005;--cfs-fg:#ffe8ef;--cfs-accent:var(--red);--cfs-z:3">
               <span class="cfs__folder" aria-hidden="true"></span>
               <img class="cfs__card-img" src="assets/coursework/covers/next-collection-img_0610.webp" alt="" loading="lazy" decoding="async">
@@ -646,7 +666,7 @@
             </article>
 
             <!-- Card 3 — International Retailing -->
-            <article class="cfs__card" data-cfs-index="3"
+            <article class="cfs__card" data-cfs-index="4"
               style="--cfs-bg:#0d0005;--cfs-fg:#ffe8ef;--cfs-accent:var(--red);--cfs-z:2">
               <span class="cfs__folder" aria-hidden="true"></span>
               <img class="cfs__card-img" src="assets/coursework/covers/international-retailing-cover.webp" alt="" loading="lazy" decoding="async">
@@ -666,7 +686,7 @@
             </article>
 
             <!-- Card 4 — Visual Merchandising -->
-            <article class="cfs__card" data-cfs-index="4"
+            <article class="cfs__card" data-cfs-index="5"
               style="--cfs-bg:#0d0005;--cfs-fg:#ffe8ef;--cfs-accent:var(--red);--cfs-z:1">
               <span class="cfs__folder" aria-hidden="true"></span>
               <img class="cfs__card-img" src="assets/coursework/covers/selfridges-project-tree-cloud.webp" alt="" loading="lazy" decoding="async">
