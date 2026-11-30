@@ -1,309 +1,227 @@
 {
-  "generatedAt": "2026-11-30T08:33:00.582Z",
-  "total": 39,
+  "generatedAt": "2026-11-30T22:35:48.063Z",
+  "total": 104,
   "buckets": {
-    "runway": [
+    "catwalk": [
       {
-        "title": "David Koma Exits Blumarine",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XQUI4UDBLM1RsSUVENnFDUTcwc1Blc3U2dDZKSjBRQnF2SV9ZeHl3UVpfazVUTV8zcjFnYnJJSEw3OFRSRUttcWgwWlJva1o3Wm4xTWdUNk5ZVV9RQzMwbVNNNm9QeFlLV1E?oc=5",
+        "title": "GOT7’s Mark Tuan Announces Plans to Marry",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jaVRnUzM0MTc3bEZ0ZTFZQXFvZGFrck9qdU5qcW1jd0M0NVkxMVk5TXF4Z29heHF1c2lRcmJRV295U0hBOWF0cDBmdlVrcWZkbGc2c3c0SVdFY3pCYk4wRElUeGJ3Z0ZYa2dlXzJwN2JUUU45a1pjdQ?oc=5",
+        "source": "People.com",
+        "published": "2026-11-30T19:37:09.000Z",
+        "image": "",
+        "summary": "GOT7’s Mark Tuan Announces Plans to Marry People.com"
+      },
+      {
+        "title": "Ncuti Gatwa Wears Francesca Lake to The Fashion Awards 2026",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY3lVQThVVy1uSl9oTGZ5aC05THN5cGpfY1ExeldQTkFRSWVWWDBpbUlVRkxjNnZTa0dGdTl4THdKWjAyeUhBaWxnd3gzRE42MFBCRUdUTy0za25FdUVObGdkRHByLXlzUFh2a3l3TVhocEt0aFBqRDJlRHpCazB2alB1ckM5SjVpNEJYUHd2ZjE2LVA1bkR4TXBiZmgyanRockZMRnNUNUI4Tl92R1c0cUtMUEZQZUJmUFFmMA?oc=5",
+        "source": "Red Carpet Fashion Awards",
+        "published": "2026-11-30T19:21:12.000Z",
+        "image": "",
+        "summary": "Ncuti Gatwa Wears Francesca Lake to The Fashion Awards 2026 Red Carpet Fashion Awards"
+      },
+      {
+        "title": "Revisiting Tupac Shakur’s Timeless Style Following the Release of Netflix’s ‘The Tupac Tapes’",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYzhCeFpPbW1lZFJZOERCTVFhTllCWENvTjRaUFZwU0Y2dG1INmRZdVlacms0QlVGenFjbVp2R3kwSXFfaTdERi1udFBXOEMwZXVTZXZqem9NVGV3RmttX3lTUGNHUWZJbEVaRTJkUXcyWWg4YlVsanhXQWp1R0pZd1dqN0xxOTZTbWc1b29IX2wwWms5cXg4WThMMU9zcjlXNVhFLXA3RQ?oc=5",
+        "source": "EBONY Magazine",
+        "published": "2026-11-30T16:48:28.000Z",
+        "image": "",
+        "summary": "Revisiting Tupac Shakur’s Timeless Style Following the Release of Netflix’s ‘The Tupac Tapes’ EBONY Magazine"
+      },
+      {
+        "title": "Spotted: Rihanna Wears Custom Ferragamo in Barbados",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeEpKaFBNZW9vMExPUE5DODFQUDVOWWdKc2RhMnVNbk91ekZ2dFdHYXNVdGpBekJHQVpvbDJ5V244YlEyaUhWdzd0dmo0R2ZzdHdkMDhKZ1ljWkF6X1N3ZGRvREE0UjF1NnkySTQ1amg5UVBveDJTYjVlSGFJaFVlYWlfdjAxQkxUT1E?oc=5",
         "source": "PAUSE Online",
-        "published": "2026-11-30T07:44:08.000Z",
+        "published": "2026-11-30T16:18:31.000Z",
         "image": "",
-        "summary": "David Koma Exits Blumarine PAUSE Online"
+        "summary": "Spotted: Rihanna Wears Custom Ferragamo in Barbados PAUSE Online"
       },
       {
-        "title": "Deshaun Watson Wife: Jilly Anais Walked Runway for Sports Illustrated Swimsuit",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSTNBNGlGb08wRHJLeEZKUUtMX0J0QmFWMmtKMzhpN0lNTEFfVkxRSmFVX0lJekZ3dVA2cGctTzRvRkw3V3laTTdreUROZEsxUmlWUGdmZ0RkTkxpbjRjbGZoT0xuXzdHeVlJZ2t0WUV2UTlqVk5KMHZGdnFsMnEyeWhGZzItY1RLUloyTGRBeEFPNjNqa1NhVjVweGRYLUF2?oc=5",
-        "source": "Men's Journal",
-        "published": "2026-11-30T01:17:00.000Z",
+        "title": "Sabrina Carpenter Named Dior Global Brand Ambassador",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tRTlHR1J5dlZjanAxcTFfVjBUSHhoR3FhRzlubElncWwwOVdmekc2M0hBcWhzblJOU1BwV3lvMExUOWFlOE41clgzMXVrb1AzR0tKS0l0d1ZkamNRVXB4T0xIQ01tTGNfNGV1SU9vUDRnNVFPZmY2cEhuRQ?oc=5",
+        "source": "Baller Alert",
+        "published": "2026-11-30T15:30:58.000Z",
         "image": "",
-        "summary": "Deshaun Watson Wife: Jilly Anais Walked Runway for Sports Illustrated Swimsuit Men's Journal"
+        "summary": "Sabrina Carpenter Named Dior Global Brand Ambassador Baller Alert"
       },
       {
-        "title": "Quavo And Pharrell Williams Bring Hip-Hop To The Louis Vuitton Runway With “Haavin”",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZC16aXF1UE1yTXRiSVFaU3BzNmlyUC1mX2VPQmpqLXJaV2h6NEZTcVkya0pCWXBuVUdqMC1veDF1RENJV0YxdXlGVVJHYTZmMko2RWNiVmRwd3pZdmdVZDJ0ZjFrWDdkZ3B3YUJLbTFNWVFzYUk5dkFGek1MbjVjLWYyYVZUMDM0VFdyeDYxVThJeFZtaVNaeHl2QnhRWjR5MkxHbFJST0I0VlVFVG9IQUg4dldYUjdYMUc1Zlo5d2M?oc=5",
-        "source": "That Eric Alper",
-        "published": "2026-11-29T20:10:14.000Z",
-        "image": "",
-        "summary": "Quavo And Pharrell Williams Bring Hip-Hop To The Louis Vuitton Runway With “Haavin” That Eric Alper"
-      },
-      {
-        "title": "David Koma Exits Blumarine After Two Years as the Italian Label Heads Into 2027 Without a Successor or a Milan Show",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG5hTW4wNXg4dmUzVElTaVFBTjBRSHIyUFBkT3ZMNmR5UW5tcGwwblY3R3hPZGJUdE5QZ2pEMjd2eVZLYWszTnMtZ3ZGNGVCa2dBRjVTd2VlTTB4WmNKaF81U055X056dERYQWhNNGdCSkVWR3B2M0tjMmw2Z2tYenNEOGJHZjRzVEk4WUhDWGU1VElyLUxXMg?oc=5",
-        "source": "Fashion Times UK",
-        "published": "2026-11-29T11:30:18.000Z",
-        "image": "",
-        "summary": "David Koma Exits Blumarine After Two Years as the Italian Label Heads Into 2027 Without a Successor or a Milan Show Fashion Times UK"
-      },
-      {
-        "title": "Ugo Monye: How I Convinced Gov. Sanwo-Olu To Walk The Runway",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVXdFUmJGdVZtcTRKeXB3WTNQQnVnQXg0WmFrc3JwM3lwM0d2MWMybjlOamFnLUFRaGdCQmNfUGxicTl5WnlzbG9nanpkYjB1UUFXMHhQLVp3MHkzSXdva1hQMGE0dHpPVXhRbi14dDdNWFJpa3FUMUJGS2l3ZVF1b1VHX2Y4X0pjUXFBTVZrUQ?oc=5",
-        "source": "New Telegraph",
-        "published": "2026-11-29T04:37:25.000Z",
-        "image": "",
-        "summary": "Ugo Monye: How I Convinced Gov. Sanwo-Olu To Walk The Runway New Telegraph"
-      },
-      {
-        "title": "How are oversized floral brooches changing the landscape of men's fashion this season?",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd1FiNHQ3ZFhYRDF3MzVaY1ZFdnBrNlEyWVQxcjQwQjhlQ2lNa1Z4bW84N0lIbm04Sjk5UmYwazBRSVpJb0FFUnRsc2ljN3lTRW1qMVZSOUZEVnR5S3R1M3RqdUltY2hwNmdSOVVhLVVsY29OYi04b0xaWHN0eEFhR3lDU0w0eXdLNVczUjEtdkFvdktlU3JfMHdvWm5nd25QUVRmbkhvVkxYMjg0VVM5TGRsLU02TTF2bUE2RUYyb1BRN1Qwd19LdkJCRmlaQmh0V2szLTkycEFVR204Ry1zN0xFMNIB6AFBVV95cUxNTDQteXdxRmE5cGw4eGtWcHlUUjE0VGwybHVtcGUzY3ZERkE1MFJxT0o1aVVQbDBJX3VTVmJtZnRtNkZxRXV5aElSdTFNWHE4RTByOFJtMkZPaE54TndNb3dMQ1RWZXdiMUZ3Z3pSTmQ5WWs3OE5DWkpDeVZmM2NEN3BoeUZUQzVvSHpsc1hCNVlzYmZYZ0owWWN6MVFING95QkwtQWkycXlvZzg1ZkptTWdlLWFMTE1BV3RNSlU0aEZyOGFQb0RxZy1EcWNPd1RhWldxTnlqWU5oSjQ4Y3VfU3pqeTlQd0xD?oc=5",
-        "source": "The Times of India",
-        "published": "2026-11-29T02:30:00.000Z",
-        "image": "",
-        "summary": "How are oversized floral brooches changing the landscape of men's fashion this season? The Times of India"
-      },
-      {
-        "title": "Hudson Williams's Best Fashion Moments of 2026",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DOGV6Szg2WlZiZ2xlUkFUNXBXVHF0a09HRFhSTDZEQVhjTlhEWEFFU0wyNEdsdzZJb1J3NFFPYkxNeHUxNkRGRGhCQm4yU2t0Vlc2SFl4clVRVW5yR3ZqSnZsaDgwYzUyTWtMeksyV3ZOOVFfT2pN?oc=5",
-        "source": "Socialite Life",
-        "published": "2026-11-28T13:00:00.000Z",
-        "image": "",
-        "summary": "Hudson Williams's Best Fashion Moments of 2026 Socialite Life"
-      },
-      {
-        "title": "Inside Jonathon Anderson's first Irish Dior show: 'Every man and their dog is trying to get a ticket'",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdWJwQXFTWXZjRzFYazU5MnVOcFExRURQbDY0akNjR2NQZjB0ZmJVa3pIdkExTjZSTV9ZeHpwcWY2NDd2SkFEb296WjBwYkNGWGNFWkVCa2kxNTU3N1lvYkdNTHZtSGtZOFZwd0hzdmxXMFN2U0ozcW5sbnJZMkcwNQ?oc=5",
-        "source": "Irish Examiner",
-        "published": "2026-11-28T01:00:00.000Z",
-        "image": "",
-        "summary": "Inside Jonathon Anderson's first Irish Dior show: 'Every man and their dog is trying to get a ticket' Irish Examiner"
-      },
-      {
-        "title": "EXCLUSIVE: Armani heirs consider buying small slice of fashion house in stake sale, sources say",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ3lMcWZUUm9HMTVhSVZTZDRuUlBZaC1GQVlNNHZSVk1xOTdPNWJ1Ul9kVmtLMWZieEZMMGwzOU8wY3RwcmRxVGxVdkFkWnlxZVlFWGF5RjhMWUdRRWhYT2FhMkhWQ3Jqai15cDQxNmQ2NDNYTU5HR1RIY0d2cnJrWU45YXdieG16TEs3UHFkaUFfY0hjLVJmZTVqVldvUl9KRkE3RXJSVUREODN0RHdvMWt4UEtvTnVjQUFTQ3dNMUJ1ZHRFaDVMcXllY2xzdFltbHRqSg?oc=5",
-        "source": "Reuters",
-        "published": "2026-11-27T19:02:20.000Z",
-        "image": "",
-        "summary": "EXCLUSIVE: Armani heirs consider buying small slice of fashion house in stake sale, sources say Reuters"
-      },
-      {
-        "title": "Jeremy Pope Gives Us a Second Reason to Love This Ferrari Suit",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ21GV0ZDdGxVenM4d25Sd25GeVRyc0Zkb3FDdzNnXzZ5SlYya2oyTF92VkNWc2xFYTFlTVFRODRvalNoVzdfc3dLRl9HWWJNN2lZeF83dGk5V0JzaWpvTWpQWnRoQXlhcEh1aEozMlY4Q3oxd2xqQndHRl9MdzViR19FMEdadWdnZTRibUFGaUFoaDJ2VHcyRHNZNzBDOHVNelN0aHFBLXFOc1o1LXBKTEIzLTA?oc=5",
+        "title": "Lewis Hamilton Wears Yellow Ferrari at the Qatar Grand Prix",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOWoyZ1EtRF81M3Q0ckNMMzlVanBKNHJNbzI1cERtbFhGYVIyLTNDQlFsenVIMFJpeWxHTGtoR29UZUpzbFFQN0lDVFQzeGNlcFJqQy0wLW0yVzZsYVBma0pEbk45bl9mWW5xWThVQ193TWY5d2hFWC1jN2liRlBTRmtsemxwTVRreGVZR0N5TVlnUjRsalFhdUYzODZMNDlZWVgtblFlVWFXQVJGNXlKbHVqaktLU3ZzUmh4U1A3N1VNUllnSUs0?oc=5",
         "source": "Red Carpet Fashion Awards",
-        "published": "2026-11-27T18:13:27.000Z",
+        "published": "2026-11-30T14:47:04.000Z",
         "image": "",
-        "summary": "Jeremy Pope Gives Us a Second Reason to Love This Ferrari Suit Red Carpet Fashion Awards"
+        "summary": "Lewis Hamilton Wears Yellow Ferrari at the Qatar Grand Prix Red Carpet Fashion Awards"
       },
       {
-        "title": "Charlotte Gainsbourg’s Two Takes on Saint Laurent in Berlin",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ1cyYTdFSmJyTjNXNnA1VkZldFhHX0FlUEFSVlZKR0FWX25OSzVzaW50MjlMWWVpTHdPWlVNMFpmNTVqU0t4bFdXVDVLM0V1eEZfYkhPOFc1d2JYTktlMEZCYWJGR3NPOEg3SzJ4a093ZHBIa3IzdzQ3TEZ2ZG4wSG9GN3JoYnAwTXZ4S3lJWDY0cURUQmJaT3kxSkFKWWVEV1M4ZzFFZGRnWEg3NjJj?oc=5",
+        "title": "Holiday Gifting Is About The Moments That Happen, Just Between Us",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LTmlXQUpNb2xMNndGT0Q5dXM2VlRCRldMajd2MkJVTGpFMlRtODNCRFlXeDBHWVhtWERBQ1NkZzV1MDZUdVJfV3dUMEtWdFZXTWxfWmM1bGdTRHZJazgxN182VkxNZV92RFRMbmpEbkZaaXZKZU41Ny02SFg?oc=5",
+        "source": "Men's Folio",
+        "published": "2026-11-30T14:20:32.000Z",
+        "image": "",
+        "summary": "Holiday Gifting Is About The Moments That Happen, Just Between Us Men's Folio"
+      },
+      {
+        "title": "JOE DALLESANDRO FRONTS MONCLER + RICK OWENS F/W 26",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mTXRoOEkyenpId09JbVRQTFc0RW9wRDA5S196RHlOTFI0RGhxR1hGZUw0dW1GaEVXVXM5eThiSm40alBYUl9uT3dWU05BVFZDbWRZYnZiYVpiMnJQN1R6dm8zaFl1R2JqM0gtUE1fa25HaFRLcVllclB3?oc=5",
+        "source": "CRASH Magazine",
+        "published": "2026-11-30T14:17:32.000Z",
+        "image": "",
+        "summary": "JOE DALLESANDRO FRONTS MONCLER + RICK OWENS F/W 26 CRASH Magazine"
+      },
+      {
+        "title": "Benjamin Pavard and Djed Spence’s Contrasting Styles at GQ Italia Men of the Year",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWnFLZ0kxZjdHLVZ2YnY2ZjlWTmRCUGdhM09FMk95RmtVaHk1cmVkZnNWanlGZG56YlNmZU9OYnAteHA0QVdXU2NOYmNSVUJJcDJNRkpwZldaakpWVFFTWUkxNW5EamdOOFpzTzRyYTFzYmdlT0p6OGtaLXpfdmFWVjRjcmg4dzl1aXIzYmFUbU1YRVBJSW5hamNJdm1kUjc1ZzA4TkJpVmp5RG03Z21ZR0dZM3ZiMWVVUjd1UEZraHFFdGc0OHBzREllWWY?oc=5",
         "source": "Red Carpet Fashion Awards",
-        "published": "2026-11-27T17:07:08.000Z",
+        "published": "2026-11-30T13:58:28.000Z",
         "image": "",
-        "summary": "Charlotte Gainsbourg’s Two Takes on Saint Laurent in Berlin Red Carpet Fashion Awards"
+        "summary": "Benjamin Pavard and Djed Spence’s Contrasting Styles at GQ Italia Men of the Year Red Carpet Fashion Awards"
       },
       {
-        "title": "Louis Vuitton Debuts Washed Monogram Reporter Canvas for Men’s Bags",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaUZGRHFLRTZiU3J4SmppUzJDbXM2WW1GQ1AtS2FyS0JfRllVa2NBc2h1UEx3YXRHQnQzWnNVaGNYUi10cWlIaVdCSTh6OEdfWjZSMHZwdTNqcTVLU3MtSWg5cmM5eHl5SXFmb0pMRDZXbjN0ak90YmExUjRiNjFJd0Y4aw?oc=5",
-        "source": "Oui Speak Fashion (OSF)",
-        "published": "2026-11-27T16:30:29.000Z",
+        "title": "Andrew Groves On Heritage Versus Archive",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQdjBoNXBLNTV5S1huQjFWSk5JT2JCRGcyTGJ0cnRZRE1ZNkRvN29zU1ZyRVdBRkZWa0pycXgxMHJyNXNQVjMtbzZsTlZJdDR6cEMtag?oc=5",
+        "source": "10 Magazine",
+        "published": "2026-11-30T12:51:31.000Z",
         "image": "",
-        "summary": "Louis Vuitton Debuts Washed Monogram Reporter Canvas for Men’s Bags Oui Speak Fashion (OSF)"
+        "summary": "Andrew Groves On Heritage Versus Archive 10 Magazine"
+      },
+      {
+        "title": "Sabrina Carpenter Announced as Dior Brand Ambassador",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTWUtVDhTVlpfaVgxNjF0NHU5eUFUd2gtVHE3OTVrOUdOdjBvTEo3OWlFaTh5M3NOd1drWjZXMTFaYXhrUG5NQkRFcE04UXFxNVo4YUlkZ2w4QmtIMFVBbHNkaEQzUVpIQ3h4U2FRZ0NQQldIcVRVQm1uRjYydEdORmFOd2NQeTJwYWY0MQ?oc=5",
+        "source": "PAUSE Online",
+        "published": "2026-11-30T12:07:40.000Z",
+        "image": "",
+        "summary": "Sabrina Carpenter Announced as Dior Brand Ambassador PAUSE Online"
+      },
+      {
+        "title": "Stone Island Unveils Newly Renovated Milan Flagship",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTk1sOWtza1RQM2RuOXpGbmJkLTY1bXQ5NGZpT2Z1eHdxMml1WEhmbU5hM2VYeEwweGp4V0JORGVGSER1VVI3bnFzbFVVWFBJT1c1ejlpRE5OWnNIeS0tMzEtMXpQM05lWDNyeTh6TkNxcEpaaU4wUkQtRGVtdzNkS3FRT25DQnZZQ09J?oc=5",
+        "source": "PAUSE Online",
+        "published": "2026-11-30T12:07:40.000Z",
+        "image": "",
+        "summary": "Stone Island Unveils Newly Renovated Milan Flagship PAUSE Online"
       }
     ],
-    "drops": [
+    "aspirational": [
       {
-        "title": "atmos x Merrell Camouflage the Moab 3 Synthetic GTX in \"Foxtail Camo\"",
-        "url": "https://hypebeast.com/2026/11/atmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info",
-        "source": "Hypebeast",
-        "published": "2026-11-30T07:54:13.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2Fatmos-merrell-moab-3-synthetic-gore-tex-foxtail-camo-collaboration-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Name: atmos x Merrell Moab 3 SYNTHETIC GTX® “Foxtail Camo”Colorway: TBCSKU: TBCMSRP: ¥26,400 JPY (approx. $165 USD)Release Date: December 12Where to Buy: atmos Tokyoatmos and Merre"
-      },
-      {
-        "title": "The Nike Air Rift \"Camo\" Splits Woodland Print With a Hit of Vivid Orange",
-        "url": "https://hypebeast.com/2026/11/nike-air-rift-camo-ix5723-200-official-images-japan-release-info",
-        "source": "Hypebeast",
-        "published": "2026-11-30T07:37:46.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F30%2FNike-Air-Rift-Camo-IX5723-200-Official-Images-japan-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Name: Nike Air Rift “Camo”Colorway: Hemp/Black/Olive Flak/Vivid OrangeSKU: IX5723-200MSRP: ¥12,100 JPY (approx. $75 USD), TBC (US)Release Date: Available now (Japan), TBC (US)Where"
-      },
-      {
-        "title": "Canali targets double-digit growth in India by 2030; eyes doubling store network, top-five market status",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcEhBS21iNmFnTWpGOV9ZSFBORkRCVC1RZXllZGNzZ1JWVFNGMl9GVEtnNXhNel95SFVoUlAxLWlmTmJjQmVlOVFkUnhPZEhGTExsRDJ5MWtNZmlYUEVtUmlSellJOHZCVFlzOWMzd1NKeEY1eEx1OGhpeHJ0bVhJNl9oRlMtX3A1aXdKUzlUaG16YktMZGdwMmN6U0pyWjB0SEJEb0xJbS1YTkRWa1plOEdnSVg2U3hyRkd3ZklSckFCZjIycXpvWmtNOXZ6NHBKVG5UM2ZuTXRuQWtZajRDWElSVFRDWVFSZFdrbzE5dC1GX2E0NWlTdmowNEZGZjIyQ2p2UzJhSkdfRE5kQzhGdklB0gGXAkFVX3lxTE1kTWRIMkRYbEZ4Y2lObHJPV2U5bW93Z1lqTVJ4Rnp2b1prdG5ESktneTMtMzZCWjVFOEd4Rm9odTQwRzQ5MlZ2UWh6YmNIbHdwelR0QWY4dWpxZUN3UUd2SEdoSkdSZ3dBOUxaal9CM2cxZWtSSXlhSTFxeXBmNEJOQU8takVFR21uSzlZUHcyUXpTZndUYjJLWEhJck5TNTNQY3ZuSHJwVEJIMEttSXl5aUpsS1IteUdMNjFfNmJMbnNlNzJsQnpfdERhbnZJQzlFN0VVTkU5XzBkRkcxMWFvYmlwRXNjbVU4U0pZNE5hT0g4ZjVFMUVTenQ5a01WeDFsdkZWNzRlY09oWWZQY2tUVjJxWi1qQQ?oc=5",
-        "source": "ET Retail",
-        "published": "2026-11-30T07:35:38.000Z",
+        "title": "Inside Loro Piana’s New Vienna Boutique On Kohlmarkt",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM1NWdG5CcF82cy0xcmF5N3VkTnBETnhxUzlwNk5MS1poWjhEd0VYc3FoSE9MRmJKVC1hWUlDOWw0WEVyTkM0a1hwVFJQZE5YOU8wT2Jldkh3Qm02T3dfbFAzNnpHUDFDQ0NDVUhud2tJcDlIT2kzWURrWV9vLU9tWnF4ODZ5M0pLMGc?oc=5",
+        "source": "Luxferity",
+        "published": "2026-11-30T21:55:37.000Z",
         "image": "",
-        "summary": "Canali targets double-digit growth in India by 2030; eyes doubling store network, top-five market status ET Retail"
+        "summary": "Inside Loro Piana’s New Vienna Boutique On Kohlmarkt Luxferity"
       },
       {
-        "title": "A.P.C. and Gregory Go Full Monochrome for Second \"Urban Hiking\" Collaboration",
-        "url": "https://hypebeast.com/2026/11/apc-gregory-urban-hiking-collab-release-info",
-        "source": "Hypebeast",
-        "published": "2026-11-30T06:05:10.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F29%2Fapc-x-gregory-urban-hiking-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Summary The Japan-exclusive capsule blends black nylon with tonal black denim.A new 6L Pony Bag joins the Day Pack and Fine Day.It drops December 11 at A.P.C. and December 18 at Gr"
+        "title": "Inside Loro Piana’s Reimagined Flagship in the Heart of Aspen",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM2pmNzFFdzM2SkM5ejNJRk82NjNBVW1HQUVDRTY2RFBOM2FiY3pOeVU1bVJ4MVg3TGxZTWFvU1luR2l3emlCVVRrMUI4TTJONTVfSzRQbVhkczh2Tmt0Z1pXUHk0Q1FuRWRkaUtxMkx2WEQwWS1tbVdvVk54aWVaeFczWGMzSzNDcF9veUkyUG1xT0gz?oc=5",
+        "source": "Modern Luxury",
+        "published": "2026-11-30T21:50:07.000Z",
+        "image": "",
+        "summary": "Inside Loro Piana’s Reimagined Flagship in the Heart of Aspen Modern Luxury"
       },
       {
-        "title": "SOREL Introduces the MAD YAMA, a New Winter Boot Featuring Bold Rivets and Eye-Catching Sheep Boa",
-        "url": "https://hypebeast.com/2026/11/sorel-new-winter-boots-mad-yama-release-info",
-        "source": "Hypebeast",
-        "published": "2026-11-30T05:40:13.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Fsorel-new-winter-boots-mad-yama-release-info00.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Canadian outdoor brand SOREL is launching its new winter boot, the MAD YAMA. Combining premium leather with bold rivets and voluminous sheep boa, this pair fuses the brand's establ"
+        "title": "The Ralph Lauren Cyber Monday Sale Is My Own Private Polofest",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5TanFMWVJKSVl5M09zYTRFZ0JRZGU5VzRfTTdhbHVjQ196TEhTSHl6cVFHazRhWThRa292NXJiUWZOYlJucFdva201OEE1SHpZaGhfYTVBSzE3YkpJeEI2eXB6bGt0ZS1EeWprY3hqSmpkenp5dXlz?oc=5",
+        "source": "GQ",
+        "published": "2026-11-30T20:20:00.000Z",
+        "image": "",
+        "summary": "The Ralph Lauren Cyber Monday Sale Is My Own Private Polofest GQ"
       },
       {
-        "title": "JICHOI Reinterprets ASICS SportStyle's HYPERSYNC — Introducing a New Laceless Closure System",
-        "url": "https://hypebeast.com/2026/11/jichoi-asics-sportstyle-hypersync",
-        "source": "Hypebeast",
-        "published": "2026-11-30T04:07:18.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Fjichoi-asics-sportstyle-hypersync00.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Seoul-based unisex brand JICHOI has unveiled a new collaboration with ASICS SportStyle: the JICHOI x ASICS HYPERSYNC. Built on the HYPERSYNC silhouette, which draws inspiration fro"
+        "title": "Snooker: UK Championship",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbHgzZmVRTE5PMEJidlhXUE1Ga3I4ZVF5NVBYX3NvUEUyY1pZUHZtR2dfcVcxU3dLQTl4SUpWR2lmckZnWWlGN1o0QVRJb1lVUDhCOGJNMVBMU21qRXZENWFQYlh3STBib2NsYkNiYXBrQXBQYWZjY3dVS2Y3X3dKWGlxLUxBbTI2VkxOTVZzUEI4NnlqbXZJQmpfZllocEFtS0RsTHhBZnBaLUlyQVhFUFJOTGR1RkRZakZsLVlRWkFmQy1PWm1Kbk1GdEE?oc=5",
+        "source": "BBC",
+        "published": "2026-11-30T19:40:38.000Z",
+        "image": "",
+        "summary": "Snooker: UK Championship BBC"
       },
       {
-        "title": "New Arrivals From HBX: Mastermind Japan",
-        "url": "https://hypebeast.com/2026/11/new-arrivals-from-hbx-mastermind-japan-3",
-        "source": "Hypebeast",
-        "published": "2026-11-30T01:27:41.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2Fmastermind-japan-x-dickies-short-sleeve-tee-black-product-1-7c07bf0f_1796002021.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Brand Information: Created by designer Masaaki Honma in 1997, Mastermind Japan is undeniably the ultimate luxury streetwear brand. Rooted in seasonless luxury streetwear with high-"
-      },
-      {
-        "title": "Thanks to Y-3, the Sleekest Stan Smith Dress Shoes Exist",
-        "url": "https://www.highsnobiety.com/p/adidas-y-3-stan-smith-sq/",
+        "title": "This ASICS Collab Turns a Technical Shoe Beautiful (Exclusive)",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB2eUpRRmJwZWJYXzBHRDFlSk9qTEx1b0dXODNoWHJCVGljWEtEQldXdW01X19CTnNHLVpZZVNFelNmMEdyVXM4ZWp1UmxWMXNvUXp0WEpQYnB2d2pHcXcyMU1uNHJEOWpXamZHaDlZU3ptdw?oc=5",
         "source": "Highsnobiety",
-        "published": "2026-11-29T21:07:22.000Z",
-        "image": "https://www.highsnobiety.com/static-assets/dato/1795971901-adidas-y-3-stan-smith-sq-0.jpg",
-        "summary": "Y-3's adidas Stan Smith SQ is basically a full-on dress sneaker complete with a heel, sleek leather uppers, & square-toes."
+        "published": "2026-11-30T18:07:57.000Z",
+        "image": "",
+        "summary": "This ASICS Collab Turns a Technical Shoe Beautiful (Exclusive) Highsnobiety"
       },
       {
-        "title": "adidas’ Military Sneaker Was Already Good. Now, It’s Flat-out Perfect",
-        "url": "https://www.highsnobiety.com/p/adidas-bw-army-lo-pro/",
-        "source": "Highsnobiety",
-        "published": "2026-11-29T21:05:00.000Z",
-        "image": "https://www.highsnobiety.com/static-assets/dato/1795971312-adidas-bw-army-lo-pro-0.jpg",
-        "summary": "adidas releases a BW Army Lo Pro sneaker, an extra-luxe, thin-soled version of the stylish military trainer."
+        "title": "Retail therapy on a budget — Cyber Monday clothing deals hit 80% off at Macy’s, Aerie, more",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeTIxWGdXUm0wcnBpQm9nU0xCWF9tNkZUTExvU3ExY0VvRkstamg4M0RiSUk2Q2NZb0ROZGxqYjlUTkNkSkJHMEtYak9GdUx6MXlYTEYyLWNibDJGT1F0REZYb2tqTVRvNTBpX19GbUNXV2VJWmlLZmZwY1B1VjRBWnR6ZWRqNEZo?oc=5",
+        "source": "New York Post",
+        "published": "2026-11-30T17:56:00.000Z",
+        "image": "",
+        "summary": "Retail therapy on a budget — Cyber Monday clothing deals hit 80% off at Macy’s, Aerie, more New York Post"
+      },
+      {
+        "title": "Abel Korzeniowski Scoring Tom Ford’s ‘Cry to Heaven’",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPd3VyRXdaMWkwcWtqQ2tpNG03bmFkZXh1MGMxY245RGd3YXA4c1FNVTNLVmJ1c2Jzamgzd1FYUjR0bldydlF3ei02VFhGbGU5WW41NnpEc09EX0ZFWllkMjJrejg3N0lJVVJJSWE2SHlYU0Etdm56Q3JRSzBtWl82OW00LVdYT0p3WkRUSHV6bjFUbHJOcUE?oc=5",
+        "source": "Film Music Reporter",
+        "published": "2026-11-30T17:37:11.000Z",
+        "image": "",
+        "summary": "Abel Korzeniowski Scoring Tom Ford’s ‘Cry to Heaven’ Film Music Reporter"
+      },
+      {
+        "title": "“We are champions of the supply chain; beyond the product, we are focusing on the experience,” says Gildo Zegna",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQdDZ0clg4bUNsUmZlODc4OUxVaEZjdVVmY1Jtdm5aNmlWT25ycUVWaXlYMGlfb1EzWW5ERnBPSWxiQk1aMEN0aF9KWlY5R3VadDJvS3EzZUc3bzZEUzFOc2V4VlRWNVVhb1ZtTmswWXd4bkJSZW5sbXhqSFJJUDhZUU1BVUdVVzZ1d213LV85dFNGdnBQRnlua2Y3dW8yUEtOWnRIcE14SkRrek1vQnBFeTBIRlVtTE5uaVQyMDJGbGx5TTNOVzl3TUVlRzBTaF9YV1JDcVpYMDRSNWJ6LUpydmszTkduZ2RPbDR3?oc=5",
+        "source": "FashionNetwork France",
+        "published": "2026-11-30T17:18:40.000Z",
+        "image": "",
+        "summary": "“We are champions of the supply chain; beyond the product, we are focusing on the experience,” says Gildo Zegna FashionNetwork France"
+      },
+      {
+        "title": "Ermenegildo Zegna (NYSE:ZGN) Price Target Raised to $16.00",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2lZQl82QjVfdGtWVFN5blFveFFJMjZnbTFCUWpTREJSTTRXamVsRWtqMDZnWGgxSzFhQlNzS2htcUYwMm05alVZOXRMNEVkRW82SW9IMG0wa2QyVFBXWEdSWlMzSndfRkNXLUt4Z0o4anFBQzZMbmtaUWk3cDkzZ3lqVjI5TDYyY2llZFUyVzJHRVhfbzJsbU05YlJqZ3NNeHg4T2VYYXBhdkdIczFsbExyVnRxMUk?oc=5",
+        "source": "MarketBeat",
+        "published": "2026-11-30T16:52:37.000Z",
+        "image": "",
+        "summary": "Ermenegildo Zegna (NYSE:ZGN) Price Target Raised to $16.00 MarketBeat"
       }
     ],
-    "trends": [
+    "online": [
       {
-        "title": "Are you wearing the right jewellery? An expert's guide to rings, chains and bracelets for men over 40",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9YVjZiUERoa2ctN0xFZlZxOUV4Q1lwLVpEdUxWbTlyb1FQcU9RSWZQWEtfaXZZM2Z1SVhWS3RfTHJGOEJqcWoxYjdxTXN0NjFrMTZ6LXQzdXllR3p2enJzNW03LWhjSkEwbU9R?oc=5",
-        "source": "Men's Fitness",
-        "published": "2026-11-29T07:33:00.000Z",
-        "image": "",
-        "summary": "Are you wearing the right jewellery? An expert's guide to rings, chains and bracelets for men over 40 Men's Fitness"
-      },
-      {
-        "title": "The 40+ Best Black Friday Clothing Deals 2026",
-        "url": "https://www.gq.com/story/best-black-friday-clothing-deals-11-28-2026",
+        "title": "Mr Porter’s Cyber Monday Sale Needs a Heat Check",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04V005RUc4My1ZTkpSVHJWUGpGZTBJcUVNdmducEpNbmZKQWxQUmhJYV9tNXpVeUZsRnpWWmNIaU5ISFU0aXZ4UHBqQXRwYlp4S0ZKUWh2a0drdjVacGE3RE91R1U4eUo2YUdsY2RwdXk?oc=5",
         "source": "GQ",
-        "published": "2026-11-28T22:38:15.000Z",
-        "image": "https://media.gq.com/photos/6b0b37ef4a32495657f72418/master/pass/v3.png",
-        "summary": "With discounts up to 50% (sometimes more), these menswear sales are distracting us from work."
-      },
-      {
-        "title": "How to wear red (yes, even trousers)",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdjJ0WVlweFFPc01pb0xiOW53UmswREl6eW01cmNTYWF0M3FOa2JQMFZMbElHSEc5R1I4UFBXTXNfYWx4MGdralpzY3dFeXNyX094MlF2OEROeW9JbEtMcGZfR0QzMzlEOUJ3YXZJd2RQUkJVMWpTZmU4Y0Jrbk10dHFtczlZdXhTVTNZ?oc=5",
-        "source": "The Times",
-        "published": "2026-11-28T22:00:00.000Z",
+        "published": "2026-11-30T17:18:05.000Z",
         "image": "",
-        "summary": "How to wear red (yes, even trousers) The Times"
+        "summary": "Mr Porter’s Cyber Monday Sale Needs a Heat Check GQ"
       },
       {
-        "title": "The Best Black Friday Sneaker Deals of 2026, According to a Thankful Sneakerhead",
-        "url": "https://www.gq.com/story/black-friday-sneaker-deals-11-27-2026",
+        "title": "The Best Cyber Monday Clothing Deals Are NSFW",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zVlhqLWtiXzB2ZmdhTWdLOHRwRjJMTG53NjJleTNGZFE1cURfb1V0YUp1SVh2VXNtRm1IUG55UW42VThCRDE3enNwb3JSV2gwRnlDZ1p6Qkt5VG8yenZIa2Y1enlRVHVEbF9uUzNqcFU5YVZFMEdz?oc=5",
         "source": "GQ",
-        "published": "2026-11-28T00:04:19.000Z",
-        "image": "https://media.gq.com/photos/6b0a1771f657c05cbaeea435/master/pass/sneakers%20v2.png",
-        "summary": "Good thing all that turkey hasn't gone to my ankles."
+        "published": "2026-11-30T17:06:09.000Z",
+        "image": "",
+        "summary": "The Best Cyber Monday Clothing Deals Are NSFW GQ"
       },
       {
-        "title": "The Gap Black Friday Sale Is a Holiday Miracle",
-        "url": "https://www.gq.com/gallery/gap-black-friday-sale-11-27-2026",
+        "title": "The best Cyber Monday clothing deals are full of menswear grails",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEtXS2t4MHEyS3ZJWDQzX25USjRYcTJ3SVlaWGRlei1hRDVLOEtGV0tHTkZCZjZXS2pRMElFRTdoNml5VDdMempXZEctVDdIZFVKcUkyUEQ1RjBRbDRwcHVpZnh5N0lzMDdnNE95ZmFCcW1SRUp1czB6eWR4WU8tczYwZEVxQkNTRlhTT01fVFRBcVdvUm5vSHF3?oc=5",
+        "source": "British GQ",
+        "published": "2026-11-30T11:38:43.000Z",
+        "image": "",
+        "summary": "The best Cyber Monday clothing deals are full of menswear grails British GQ"
+      },
+      {
+        "title": "The best Black Friday clothing deals are full of menswear grails",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSUtYZEFJSXlrOFZhaDdwR2JZT0NXZFNPcTdGeXE2S0lHX25QZURZTDBJTUd6dFZzbWRxZGNwcDVRRGVZU3dIeDNobFZBbkFJMWliQjRTMGNScDVvazVKMUlPWHBfbTZMZ3YtS0Zjdmc3eWhuSnBvOF9JdldjaHBXZnY5UENCSVRyVGJCbnB0SDlfM2RVZmZXNmFB?oc=5",
+        "source": "British GQ",
+        "published": "2026-11-27T20:25:15.000Z",
+        "image": "",
+        "summary": "The best Black Friday clothing deals are full of menswear grails British GQ"
+      },
+      {
+        "title": "The best men’s sales and fashion finds of the week",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOV9wb1BMenhvQWdNR21LU1JQRFlwTWRyQlFZLXFsOW96dXhtMUVlZEZRYkxNSWVybVVMSmVLR3NQR2FBanR3ZU9MYUJRWW1Qc2p1LWFuTkg4dUdsM3VGRi1KS084bjhTRnV6dGNsVWxlTXM3REdMMDY2dnJCcWdST004aw?oc=5",
+        "source": "British GQ",
+        "published": "2026-11-27T17:22:18.000Z",
+        "image": "",
+        "summary": "The best men’s sales and fashion finds of the week British GQ"
+      },
+      {
+        "title": "Mr Porter’s Black Friday Sale Needs a Heat Check",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10a21GcExUOHd0V2ZFeC1GaEhueXpiU3JUMU96SktlbmNybGdKU0xQQ3Y5UWh5eFhaaUh6RDFOb0lrXzdRRUxWd0NBa05tZXZacGNxaHd5OUpwVGFhQVhDUnNaRjU3bnJRVlRIaUxncXc?oc=5",
         "source": "GQ",
-        "published": "2026-11-27T22:55:10.000Z",
-        "image": "https://media.gq.com/photos/6b0a0594d5a49312e88e9f66/master/pass/gap%20%20v1.png",
-        "summary": "Savings on great denim, flannels, outerwear and more up to 60% off."
-      },
-      {
-        "title": "30 Handsome Menswear Deals from Todd Snyder's Black Friday Sale 2026",
-        "url": "https://www.gq.com/story/todd-snyder-black-friday-sale-11-27-2026",
-        "source": "GQ",
-        "published": "2026-11-27T21:05:30.000Z",
-        "image": "https://media.gq.com/photos/6b09ed82c4833c13e6428f04/master/pass/todd-snyder-lede-art.png",
-        "summary": "Nearly 1,400 pieces of first-rate menswear, all 30% off."
-      },
-      {
-        "title": "Levi's Black Friday Sale 2026: 14 Denim Deals to Shop ASAP",
-        "url": "https://www.gq.com/story/levis-black-friday-sale-11-27-2026",
-        "source": "GQ",
-        "published": "2026-11-27T20:05:06.000Z",
-        "image": "https://media.gq.com/photos/6b04ab1c6ae1e4c737c92b25/master/pass/levis%20v1.png",
-        "summary": "The literal Denim Daddy has its entire stock of goods on sale for 50% off."
-      },
-      {
-        "title": "The 2026 Abercrombie Black Friday Sale Caps a Comeback for the Ages",
-        "url": "https://www.gq.com/story/abercrombie-and-fitch-black-friday-sale-11-27-2026",
-        "source": "GQ",
-        "published": "2026-11-27T18:18:30.000Z",
-        "image": "https://media.gq.com/photos/6b09bbeb9896609b10e16405/master/pass/af%20v1.png",
-        "summary": "We simply couldn't resist these preposterous A&F deals, including the underrated denim and outerwear section."
-      },
-      {
-        "title": "Black Friday 2026 Is a Good Time to Buy a Great Suit",
-        "url": "https://www.gq.com/story/black-friday-suits-on-sale-11-27-2026",
-        "source": "GQ",
-        "published": "2026-11-27T17:10:04.000Z",
-        "image": "https://media.gq.com/photos/6b09a1c8fc6896e01a389651/master/pass/suit-lede-art.png",
-        "summary": "Forget about the discount electronics: the chance to save big on splurge-worthy tailoring is, somehow, right now."
-      }
-    ],
-    "design": [
-      {
-        "title": "Canali targets double-digit growth in India by 2030; eyes doubling store network, top-five market status",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcEhBS21iNmFnTWpGOV9ZSFBORkRCVC1RZXllZGNzZ1JWVFNGMl9GVEtnNXhNel95SFVoUlAxLWlmTmJjQmVlOVFkUnhPZEhGTExsRDJ5MWtNZmlYUEVtUmlSellJOHZCVFlzOWMzd1NKeEY1eEx1OGhpeHJ0bVhJNl9oRlMtX3A1aXdKUzlUaG16YktMZGdwMmN6U0pyWjB0SEJEb0xJbS1YTkRWa1plOEdnSVg2U3hyRkd3ZklSckFCZjIycXpvWmtNOXZ6NHBKVG5UM2ZuTXRuQWtZajRDWElSVFRDWVFSZFdrbzE5dC1GX2E0NWlTdmowNEZGZjIyQ2p2UzJhSkdfRE5kQzhGdklB0gGXAkFVX3lxTE1kTWRIMkRYbEZ4Y2lObHJPV2U5bW93Z1lqTVJ4Rnp2b1prdG5ESktneTMtMzZCWjVFOEd4Rm9odTQwRzQ5MlZ2UWh6YmNIbHdwelR0QWY4dWpxZUN3UUd2SEdoSkdSZ3dBOUxaal9CM2cxZWtSSXlhSTFxeXBmNEJOQU8takVFR21uSzlZUHcyUXpTZndUYjJLWEhJck5TNTNQY3ZuSHJwVEJIMEttSXl5aUpsS1IteUdMNjFfNmJMbnNlNzJsQnpfdERhbnZJQzlFN0VVTkU5XzBkRkcxMWFvYmlwRXNjbVU4U0pZNE5hT0g4ZjVFMUVTenQ5a01WeDFsdkZWNzRlY09oWWZQY2tUVjJxWi1qQQ?oc=5",
-        "source": "ET Retail",
-        "published": "2026-11-30T07:35:38.000Z",
+        "published": "2026-11-27T16:20:15.000Z",
         "image": "",
-        "summary": "Canali targets double-digit growth in India by 2030; eyes doubling store network, top-five market status ET Retail"
-      },
-      {
-        "title": "From Derry to Dior: Who is Jonathan Anderson?",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlEtTzFwazlTWmNKS2xyRk5uWEI4WjZNLU81TDdidVR0OHoyUlBxT0FOb0QwQ2pMbHVBc3cyQzhsY1dsT0FpQWx3YWQxeHpmYkxfcFFpN05uQ1dfY0dXSktjLTVtWkZCSG83VVVKWDZpdGRBM0c5Y0xFSTlCMTNuOGEwZXVxbTExWXFmSEZ0MjVzMFFjTFVmUzZ5TQ?oc=5",
-        "source": "RTE.ie",
-        "published": "2026-11-30T07:31:03.000Z",
-        "image": "",
-        "summary": "From Derry to Dior: Who is Jonathan Anderson? RTE.ie"
-      },
-      {
-        "title": "COOFANDY Kicks Off Black Friday with Up to 50% Off and a Worry-Free Shopping Collaboration with Seel",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1UxcUxKQTltRms0MFZDM0EtTnpuUzlPWERhc212ZjhpQTdydUh2Q25MZmtEVzAwMVE2RFhDaFY4ZUp4bS1lZEk5LU9uanVPd090dTJLMmtXYVM5QUFnODhnb3V4SFktc1ZJSzVmY1hldTNOTU03ZFZCcWNReklheE0wcEdIQklmQlNSYUJhQnR6VjdqLVF0X0ozS1RJYlhaZF9VWjdaZFFLYWk0ckNWZmtTT0VvVkNWRlctZnFBNVF5dw?oc=5",
-        "source": "TechBullion",
-        "published": "2026-11-30T04:09:27.000Z",
-        "image": "",
-        "summary": "COOFANDY Kicks Off Black Friday with Up to 50% Off and a Worry-Free Shopping Collaboration with Seel TechBullion"
-      },
-      {
-        "title": "Trump Suit Label Sparks Scrutiny Over Overseas Making",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVnZTNk54Z042bHJ5cU8xMnRRRzItS0hDZWU2b2JzT1VGQmltZ2FBTkcwaklQOWhQc1B0NDBQdDBVUE9TZlk0MURabEEzcWl4RUkwOFhqZTVrNjBvLVRaNEZmU2J6MTducjFRam9XVUlRc3VNMW1GanZkZktOSzdIVlVPeVlsWmV3R2xqRjFFSWc?oc=5",
-        "source": "Wisevoter",
-        "published": "2026-11-29T12:38:24.000Z",
-        "image": "",
-        "summary": "Trump Suit Label Sparks Scrutiny Over Overseas Making Wisevoter"
-      },
-      {
-        "title": "David Koma Exits Blumarine After Two Years as the Italian Label Heads Into 2027 Without a Successor or a Milan Show",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG5hTW4wNXg4dmUzVElTaVFBTjBRSHIyUFBkT3ZMNmR5UW5tcGwwblY3R3hPZGJUdE5QZ2pEMjd2eVZLYWszTnMtZ3ZGNGVCa2dBRjVTd2VlTTB4WmNKaF81U055X056dERYQWhNNGdCSkVWR3B2M0tjMmw2Z2tYenNEOGJHZjRzVEk4WUhDWGU1VElyLUxXMg?oc=5",
-        "source": "Fashion Times UK",
-        "published": "2026-11-29T11:30:18.000Z",
-        "image": "",
-        "summary": "David Koma Exits Blumarine After Two Years as the Italian Label Heads Into 2027 Without a Successor or a Milan Show Fashion Times UK"
-      },
-      {
-        "title": "Best Shorts For Men 2026: The 9 Pairs To Wear All Summer",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnlmX3NNVkR0cktlay1tMVlWQWhyX1Q1MkRfcUdnRFRKNzBXOGJseVp6S1BoODZaSVBhZXp0QllfMnltdVJaekw5eVBhYXNLdVFWUUJwejF0YTBwaUYwOVNFcWtPd09DdmlQb1llbDJQWEVaVkFES24wMUh1eGZBRkIxS21yUWF4?oc=5",
-        "source": "Forbes",
-        "published": "2026-11-28T05:59:53.000Z",
-        "image": "",
-        "summary": "Best Shorts For Men 2026: The 9 Pairs To Wear All Summer Forbes"
-      },
-      {
-        "title": "UNTUCKit funds bankrolled founder’s ‘lavish lifestyle,’ lawsuit claims",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcDJRa1Z3WE8yNVA0eHM3V2hrOVV6XzdocWREYVB1dUVhLURhazNPT19PMV95aTE2cDlOZW9YM3VySUxaYk9IWFVERTU5bDZidFc2ZnN5MTBZR3Z3WW14dWNHUmt4RFYyM243UnRYcnN6OEpBV0hiOTZsNGRSeDhKc2NKSW56dzctc1JaOXdkN05TUElkMlFrZkNiZlFNQ0J1X1Q3UlNXSmM?oc=5",
-        "source": "NJ.com",
-        "published": "2026-11-27T13:30:00.000Z",
-        "image": "",
-        "summary": "UNTUCKit funds bankrolled founder’s ‘lavish lifestyle,’ lawsuit claims NJ.com"
+        "summary": "Mr Porter’s Black Friday Sale Needs a Heat Check GQ"
       },
       {
         "title": "The Best Black Friday Clothing Deals Are Better Than We Anticipated",
@@ -314,12 +232,630 @@
         "summary": "The Best Black Friday Clothing Deals Are Better Than We Anticipated GQ"
       },
       {
-        "title": "M.J. Bale founder talks international retail debut, wool supply chains and tailoring heritage",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOHUzZ294VDZMZXAySVRPUk9MTHJfM3dPOUo3T0xocDV2RkdLS0kwOEZNR256TzEyVGF3b0Vadl9HY19lZElsTklReVlpcDdGOHFkNV9hdlB4aWpNbVF2QWlGU2tJLW1Wc3BnTk1wZWNQQ2kxZV9aX1lUVGRzN3ZiYldGM1A4M3dhWUhERjhFWUxkQ3Jlb3NTS20wb2U2emctZl9BWE1od2hNZjBXOXlJSGtIZ2ZSVFN2U0JKNkFBNW9fUlh0TmFDVFlTM0puV3J1eUJMdjJyaXFSQQ?oc=5",
-        "source": "Fashion United",
-        "published": "2026-11-27T06:02:07.000Z",
+        "title": "31 Japanese fashion brands your wardrobe needs in 2026",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UVG1ZM0dNVFVLLTFjQU9yejRacVM4dDFRcFBXanJUZ3VtaDAySHBJb3RiVWJPV05NUWxYWGgyUTFHWmpuSEdUaHhkYTNVV2UwT2dmdHI1ei1HZw?oc=5",
+        "source": "RUSSH",
+        "published": "2026-11-26T08:00:00.000Z",
         "image": "",
-        "summary": "M.J. Bale founder talks international retail debut, wool supply chains and tailoring heritage Fashion United"
+        "summary": "31 Japanese fashion brands your wardrobe needs in 2026 RUSSH"
+      },
+      {
+        "title": "Superdry COO and Lululemon CCO: this week’s fashion retail people moves",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUF5aElCUTlVQ3F6MVV5dGlTaXdPNW5KdlVCbVI4VWVXbVRpbFU1dEF5MUxKM09XYi1BOU53NmMzMXMxR1E4T1NRTThaOFpQWEpYbnJpWmlDYTloMkhTckd4TTlnZ09CY0pkanVzbnJKQUh4V3l1a09RSUMzRXhzQlF0d2p1N1FoNkczUDZOdjRGRjdIWVpLTE9yMGc2MXhNbWcxQ1dQbE9zTF9yNnc?oc=5",
+        "source": "Drapers",
+        "published": "2026-11-26T08:00:00.000Z",
+        "image": "",
+        "summary": "Superdry COO and Lululemon CCO: this week’s fashion retail people moves Drapers"
+      }
+    ],
+    "retail": [
+      {
+        "title": "When Black Friday sales end: All the brand and retailer dates to know",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTJ1STMzRE5RZnBfVXpFdzZScTdtLVdNa2pveERibjEybEJNMUVMRlRjeWdPZGVlMFdYVHozMHZNcTFVaHc5bjl4X29FSVJuUVNhZ3NqdXc3ek5mN1l0Qkd1UUliSHpDZngwbWR3UGg2Sm1PcmdoSV9WOHNPTTJiT1g4aDlrU3dvNFl2bkF4MlBHMUVSVlR3NmstdTYwLXFqd1Y5T3VR?oc=5",
+        "source": "The Independent",
+        "published": "2026-11-30T22:26:51.000Z",
+        "image": "",
+        "summary": "When Black Friday sales end: All the brand and retailer dates to know The Independent"
+      },
+      {
+        "title": "John Lewis unveils first phase of £23m Glasgow store revamp",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcE1HcEIwVWg1SDZkdGU0RDQ4RjlwYTE1WVZmZGh1OERTNUtoUm9LdWdmZmY4UlY1ZUVlcTVFcVhTZGdiNVNob0lpYkdyTkwxMXpzNFJ1b01yYU1NRGhidXhERjhHd0ZmQVNqRlhfVVF0a0ZWbkxvSmRLVEF4bU5jRmt3NnpRWElRTlZVRVl4VDljQl9ua09mbA?oc=5",
+        "source": "Drapers",
+        "published": "2026-11-30T18:04:36.000Z",
+        "image": "",
+        "summary": "John Lewis unveils first phase of £23m Glasgow store revamp Drapers"
+      },
+      {
+        "title": "Black Friday: Fashion retail’s verdict",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ0RDelpWOWM4bTlhdFNYaUthb05jbTdxazdraVlTZnc3NmotZEk1YTJJMzNvcWxNbDA5S0dKWFhqeGYtYmFHUXJHNzBLc3RnajJjSGtYQ0dfTW1SdEx2bF9peXBORDcyNDJveFRQTGZCRHNlYWVFZ0hCX3Mzb0dCb3V1XzJmamxNWUpZ?oc=5",
+        "source": "Drapers",
+        "published": "2026-11-30T18:04:36.000Z",
+        "image": "",
+        "summary": "Black Friday: Fashion retail’s verdict Drapers"
+      },
+      {
+        "title": "The Best Cyber Monday Clothing Deals Are NSFW",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zVlhqLWtiXzB2ZmdhTWdLOHRwRjJMTG53NjJleTNGZFE1cURfb1V0YUp1SVh2VXNtRm1IUG55UW42VThCRDE3enNwb3JSV2gwRnlDZ1p6Qkt5VG8yenZIa2Y1enlRVHVEbF9uUzNqcFU5YVZFMEdz?oc=5",
+        "source": "GQ",
+        "published": "2026-11-30T17:06:09.000Z",
+        "image": "",
+        "summary": "The Best Cyber Monday Clothing Deals Are NSFW GQ"
+      },
+      {
+        "title": "Who’s opening stores in 2026?",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE53YVE2d3RTQ1BxRzNOQ0JHZUxoV1RrSmhlMXBOQWNvWUQxSC1FVk5BUHhzQThLa1RFMF9ZbTllRGtNTzBRRzRteWZ0dTVIdElGUVV0UnFaOEoxRXlKZGxKaVpQX3hIYkxsQlliUUFmYw?oc=5",
+        "source": "Drapers",
+        "published": "2026-11-30T16:27:43.000Z",
+        "image": "",
+        "summary": "Who’s opening stores in 2026? Drapers"
+      },
+      {
+        "title": "FTCT: Supporting the parents and families behind fashion this winter",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1RvdjdHX3pEU2RWUEhkLVNYSi1ucWdEUHRCYnV2YkQ2VV9CVENkWG5IRm42cnc2X1hzbHlLaUNyZ1kwRTBELUYya0ZVNnJ6ZGduUV9KcVZUajNIMVBjaVc1Y19HNG9hRlJnY1hkODkzLXRleWhCN0hZUGNSVVlIeHBySFloT1g3NHcwMkFqVEM5dnFQZ0tOZFhaT0QwS0Y3NEMtRA?oc=5",
+        "source": "Drapers",
+        "published": "2026-11-30T16:15:52.000Z",
+        "image": "",
+        "summary": "FTCT: Supporting the parents and families behind fashion this winter Drapers"
+      },
+      {
+        "title": "David Koma exits Blumarine after two-year tenure",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rMlIyQ3hOV3dtcUE5RU1INE0xZmlZRE13TC1jZkRka2duODNiUXA5ZTVkbDdqWVR1SHBvMDY0ZFZFQ21abzJHcXBDc2NlZXN6Nk93?oc=5",
+        "source": "Drapers",
+        "published": "2026-11-30T15:34:50.000Z",
+        "image": "",
+        "summary": "David Koma exits Blumarine after two-year tenure Drapers"
+      },
+      {
+        "title": "From Bonobos workwear to Vuori joggers, Cyber Monday menswear deals are up to 50% off",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWi1GanVzQ28ta3FYMWQtejhDU2ladC1mcU1aendwcTlUZU1IeVdGcUJxSXhlZkFENmF1Y2V3VENKTlVGU3ByaVNDb0xobGtZTDdraDBYMWtic0d4eUhLVWxHRzdHMEFRa3FaSlN0NS1FY2NfV1FlTTB5bmR6TVVoLXE2eDNXWHpGQU9PMDl5Q2Q?oc=5",
+        "source": "Business Insider",
+        "published": "2026-11-30T13:56:00.000Z",
+        "image": "",
+        "summary": "From Bonobos workwear to Vuori joggers, Cyber Monday menswear deals are up to 50% off Business Insider"
+      },
+      {
+        "title": "The best Cyber Monday clothing deals are full of menswear grails",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEtXS2t4MHEyS3ZJWDQzX25USjRYcTJ3SVlaWGRlei1hRDVLOEtGV0tHTkZCZjZXS2pRMElFRTdoNml5VDdMempXZEctVDdIZFVKcUkyUEQ1RjBRbDRwcHVpZnh5N0lzMDdnNE95ZmFCcW1SRUp1czB6eWR4WU8tczYwZEVxQkNTRlhTT01fVFRBcVdvUm5vSHF3?oc=5",
+        "source": "British GQ",
+        "published": "2026-11-30T11:38:43.000Z",
+        "image": "",
+        "summary": "The best Cyber Monday clothing deals are full of menswear grails British GQ"
+      }
+    ],
+    "emerging": [
+      {
+        "title": "When Black Friday sales end: All the brand and retailer dates to know",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdTJ1STMzRE5RZnBfVXpFdzZScTdtLVdNa2pveERibjEybEJNMUVMRlRjeWdPZGVlMFdYVHozMHZNcTFVaHc5bjl4X29FSVJuUVNhZ3NqdXc3ek5mN1l0Qkd1UUliSHpDZngwbWR3UGg2Sm1PcmdoSV9WOHNPTTJiT1g4aDlrU3dvNFl2bkF4MlBHMUVSVlR3NmstdTYwLXFqd1Y5T3VR?oc=5",
+        "source": "The Independent",
+        "published": "2026-11-30T22:26:51.000Z",
+        "image": "",
+        "summary": "When Black Friday sales end: All the brand and retailer dates to know The Independent"
+      },
+      {
+        "title": "The Best Cyber Monday Clothing Deals Are NSFW",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zVlhqLWtiXzB2ZmdhTWdLOHRwRjJMTG53NjJleTNGZFE1cURfb1V0YUp1SVh2VXNtRm1IUG55UW42VThCRDE3enNwb3JSV2gwRnlDZ1p6Qkt5VG8yenZIa2Y1enlRVHVEbF9uUzNqcFU5YVZFMEdz?oc=5",
+        "source": "GQ",
+        "published": "2026-11-30T17:06:09.000Z",
+        "image": "",
+        "summary": "The Best Cyber Monday Clothing Deals Are NSFW GQ"
+      },
+      {
+        "title": "Aussie label drops insane 40% off sale",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQaTNnc2hocEpabkFsakJYVFJvaW9VSC1QV3RWVzBXbGpTa3h2TWpDT0MxODk4aExiQ1U4LUwtM1dJYmFWQVVmZmNRNm5hUUVFSEpWU0VCZ094RFpzXzNlZDVzS3paZ0xUaW9HOUtOX0UyMUY0aWNSSjNrYWdoSXVLalhfY0xjb2RrVzhPRGxfcElTNXJPYURLYnVpaEtfbVUzSUd2cklyMzUzUGZ6Y01qMVlvR01UZFgzcW5FZU1SWU1TSGxMOWotTnlXbUdldFpIcnlaUkRjdTRwSzTSAeABQVVfeXFMUFpWWWxRWnl6OU1OREpWbVVyRnJYdDlLWkZKMGE3Vi02dGE3WkhnMkxXemw3cjBSdVZmR0NEaXdYSndVazh2cklnY2R6VVpWQUpGakJiaHMtcmtYWkZ4UVY3N3ZlR2NBNnIzeWRuN05DTVlUc2ZBOElnQkdCRDZqWTR4MzBRMWpQaTNVdlJpUHlTTWNmVmFPMjVDN1RPQnhSQnVFLTcwV3RFT2FKdDlJMWluY3I2VHJZSjlpMDVSbnFqVHpQT2F1RzlVTGNmV1pSQ2lYRFd1WVJhVUpIdzAzYjY?oc=5",
+        "source": "News.com.au",
+        "published": "2026-11-30T09:51:52.000Z",
+        "image": "",
+        "summary": "Aussie label drops insane 40% off sale News.com.au"
+      },
+      {
+        "title": "Best Shops in Notting Hill: 10 Must-Visit Boutiques",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBQVE1HXzVpT2dGN1ducF9vQXhMV1ZCWmtIa1lPcWV1VkJ2T21LYkRPbHpPWFYxcXdQRWd6dlNmcktxR0hKZVpOUGN0YjdCNTFWTkZoNVRlc2hzMVp3RnlmMWVQM2syRV9LN1Z2dk9vYw?oc=5",
+        "source": "ldnfashion",
+        "published": "2026-11-28T08:00:00.000Z",
+        "image": "",
+        "summary": "Best Shops in Notting Hill: 10 Must-Visit Boutiques ldnfashion"
+      },
+      {
+        "title": "Neal Street Shops: 10 Best Places to Visit",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9faEctR3Y0LWFlbm1DWE9rMVp0M2lERDFibURHaVh6aDA0eVlmRGlGcnNsYnpMeHpQWWVBWXB3Z08wT1ZhcU4wR2kyZm1lQ1RDNHdqTm1Xd1B1V1U3V1JFcnhkaks?oc=5",
+        "source": "ldnfashion",
+        "published": "2026-11-28T08:00:00.000Z",
+        "image": "",
+        "summary": "Neal Street Shops: 10 Best Places to Visit ldnfashion"
+      },
+      {
+        "title": "Best Shorts For Men 2026: The 9 Pairs To Wear All Summer",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnlmX3NNVkR0cktlay1tMVlWQWhyX1Q1MkRfcUdnRFRKNzBXOGJseVp6S1BoODZaSVBhZXp0QllfMnltdVJaekw5eVBhYXNLdVFWUUJwejF0YTBwaUYwOVNFcWtPd09DdmlQb1llbDJQWEVaVkFES24wMUh1eGZBRkIxS21yUWF4?oc=5",
+        "source": "Forbes",
+        "published": "2026-11-28T05:59:53.000Z",
+        "image": "",
+        "summary": "Best Shorts For Men 2026: The 9 Pairs To Wear All Summer Forbes"
+      },
+      {
+        "title": "M&S discount codes for November – up to 30% this Black Friday",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53X2xSZmFTeHZtaEl1VUVLbjV2V2VaR2JDa2U5SjltU05RbGJldUtQYjBtU1lpTVBnY21CM1pzcWtydDFnUkc1RXU2QnNFWnBnZ2JXTGlpTkJvU1BRaFpzZFNBVmxyQ1dPRXdMeDl0Z1FHTnIxRkttajQ3OA?oc=5",
+        "source": "The Independent",
+        "published": "2026-11-27T12:23:00.000Z",
+        "image": "",
+        "summary": "M&S discount codes for November – up to 30% this Black Friday The Independent"
+      },
+      {
+        "title": "22 British Brands You Should Get To Know In 2026",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE54a3NrYm9zSmR6eHVoNmZDZzhwam5Bb2hZdE9LNUU3amNlYzZrNkszWWpRVFp1NGdwZ0diOHFBaDZRcWpCV2w4Vy1WemRoaEt0cGE1VDE1czJjZTE1cU92NzZiam5hOXV2UEEtVW1NMmZ2MTY4OFF0X1NB?oc=5",
+        "source": "ELLE",
+        "published": "2026-11-27T08:00:00.000Z",
+        "image": "",
+        "summary": "22 British Brands You Should Get To Know In 2026 ELLE"
+      },
+      {
+        "title": "Superdry COO and Lululemon CCO: this week’s fashion retail people moves",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUF5aElCUTlVQ3F6MVV5dGlTaXdPNW5KdlVCbVI4VWVXbVRpbFU1dEF5MUxKM09XYi1BOU53NmMzMXMxR1E4T1NRTThaOFpQWEpYbnJpWmlDYTloMkhTckd4TTlnZ09CY0pkanVzbnJKQUh4V3l1a09RSUMzRXhzQlF0d2p1N1FoNkczUDZOdjRGRjdIWVpLTE9yMGc2MXhNbWcxQ1dQbE9zTF9yNnc?oc=5",
+        "source": "Drapers",
+        "published": "2026-11-26T08:00:00.000Z",
+        "image": "",
+        "summary": "Superdry COO and Lululemon CCO: this week’s fashion retail people moves Drapers"
+      }
+    ],
+    "onlinesales": [
+      {
+        "title": "Inditex’s Key Quarter to Set the Tone for Annual Earnings",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPalpNRFRGMEdHSzVac1A5T2MxcEVLb25vVHlVOW5BSUNHQ1BwUnJoUTZidW9kSTlaMS0zR292NmlMOEhUN2dTeFNJU1l3ZWlRczJyNTg3N0pTX3pNbHlKRjR6QXFpY2tfQlhhb2NyT2ZSZlBNYUgzeERzWk9RWkczSkI2ZnVobk5VZWJTRjE3Zw?oc=5",
+        "source": "Modaes",
+        "published": "2026-11-30T04:00:00.000Z",
+        "image": "",
+        "summary": "Inditex’s Key Quarter to Set the Tone for Annual Earnings Modaes"
+      },
+      {
+        "title": "State of Fashion 2027: Designing the next wave of growth",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5",
+        "source": "McKinsey & Company",
+        "published": "2026-11-30T00:00:00.000Z",
+        "image": "",
+        "summary": "State of Fashion 2027: Designing the next wave of growth McKinsey & Company"
+      },
+      {
+        "title": "Fast Fashion Dominates Europe’s Retail Clothing Market",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkZQY3BRVGFjOEpDdGgwX3psbnh5eGNXckxidHVrX0dETTJjajRSMHp2bDBjVlZfQnNiWFBwby0yV1hNVjAxYmZJRVZVaEhoYVA0MktsTy1QZVZicTJVQkFrNDFjcE1scnlPVUxEbXp4TFViWGs3OXpsU0VzazhkWTRoUUhaZjRQY3BuVTBfSEJlYlhjV0NkQTVyTjlNMVZtYm5YeVBjdkFTYW8?oc=5",
+        "source": "Environment+Energy Leader",
+        "published": "2026-11-27T08:00:00.000Z",
+        "image": "",
+        "summary": "Fast Fashion Dominates Europe’s Retail Clothing Market Environment+Energy Leader"
+      },
+      {
+        "title": "Bosideng (03998.HK) released interim results for the fiscal year ending 26/27, with revenue and profit attributable to e…",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6aDkzU04yRng0WEJ4X3hsSXFJay05SEM2S242clByYWVDR2pCaGNjUXNPM2NCMFV2cGN0UUgwRjBlbkhpclU2eGNiVGpqNmgtd0xF?oc=5",
+        "source": "Longbridge",
+        "published": "2026-11-26T05:58:23.000Z",
+        "image": "",
+        "summary": "Bosideng (03998.HK) released interim results for the fiscal year ending 26/27, with revenue and profit attributable to e… Longbridge"
+      },
+      {
+        "title": "Lahori Zeera Targets $120 Mn Revenue as Affordable Beverage Demand Rises",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSl9OcmNXRDR4WDNtVVVfZGF3ZDVHbWtoRmNSUWJVeEc3M21UN0w4UkRSeVpOY0F5OXZyT1FpaDYzVU84SGhINm1WYnBpazFsVWNSX2NjU3k2OEczaGRrWFEtRHBvZS1hRVBOUGl3U3dKdW1yekpXT0QzdUMwczNnemoxTjNHZno1UlNoRjhBVENVWGk2Yk5IUEZIcEZoRmN6bW9oOVNCTQ?oc=5",
+        "source": "Indian Retailer",
+        "published": "2026-11-21T08:00:00.000Z",
+        "image": "",
+        "summary": "Lahori Zeera Targets $120 Mn Revenue as Affordable Beverage Demand Rises Indian Retailer"
+      },
+      {
+        "title": "Buckle Q3FY26 Results: EPS $0.94 beats, women's sales up 4%",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNVZNdmF1cVdtWUVIWTdKQ1VYSWVjZC1hS09DWjllSnpoTGwzV3lVRDZIOFpGbTFxbU9CWHJzdGNDQlJnVWU2UnZhZW91aVJFbzhWVWVxSTcxVnFOd3dxYlJMbktCZHRnVnltSmlwejB5azBjR0FLU25iRHBKeEliYWlpZnc5T2xsRDQ3cFBQR2tJbEZMRW41c0dabDVYRVcxU21TRzBNamVGWUxuVWRzQ3pYbmw2TzdqS1JhNlR0ZzR3d1RX?oc=5",
+        "source": "scanx.trade",
+        "published": "2026-11-20T12:40:09.000Z",
+        "image": "",
+        "summary": "Buckle Q3FY26 Results: EPS $0.94 beats, women's sales up 4% scanx.trade"
+      },
+      {
+        "title": "Buckle Q3 Earnings Call Highlights",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTHgweWxHdlE2bDlkNUZuc0V6M0NpbDNxLW80WVZ4NEtoTWxjNGJmR2pWU3FpdHA5aTdMNnppQm5mbnBRS3hSZlhOSTJ1OXJiVkduU1NoZU9FVFVCUFU0MXI4SS0xMl8tOThBc0dsWVVtT1FYQkFyeGowTS15NG5VMEhvVHYza1QtOHBLN0JpT0w4c0J1aW1kUUl3MA?oc=5",
+        "source": "TradingView",
+        "published": "2026-11-20T08:00:00.000Z",
+        "image": "",
+        "summary": "Buckle Q3 Earnings Call Highlights TradingView"
+      },
+      {
+        "title": "How Weird Fish is swimming against the tide",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRVZ2cWpIR1VHd3NoWlJrTjd3cllscWFSX1ZTUmRJZ2hFM3psZjFRVm0tMHR3Y0F6a0VyQmFoYkhZSkJTSHJyX1NXZlM5YXl4cFhmN0Noem5rSWxuVW9xUElDazBPLUE1NjgzSzRGVUhwYlU0WDdIRGw5MjJGVWxsUlo0QVVOLUx4TzJUSVJ4YWtzV05y?oc=5",
+        "source": "Drapers",
+        "published": "2026-11-20T08:00:00.000Z",
+        "image": "",
+        "summary": "How Weird Fish is swimming against the tide Drapers"
+      },
+      {
+        "title": "Target Q3 sales grow at fastest pace since 2021 as digital gains accelerate",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UVGIydGJyRC1SZk9LSHJhdE92NHVlcjc2M2dfNjQyaHFtYzFZTExDeFphVFE2V3B6VVBuUTkzdFg1Q0UxYTA4a3oydmpwY2xGLS1CTHNDOFlXZGZBcDNSYS13Zm1pa1RseUZkVU9qU1DSAXZBVV95cUxQbGFNXzU5SWlEOHA0aklnMEVHcW1uT2wydG5Jb0pPcElDRndMMjhfOHdDanFLcUJoc0c5a2dLQk5WNnRlZ1FNeDhpMnZ4ekxhTmttR2xwMDFJUUNoZ3hON0FldExFVHZ6TGJ0b1lWbXBReUhfRXp3?oc=5",
+        "source": "Digital Commerce 360",
+        "published": "2026-11-19T08:00:00.000Z",
+        "image": "",
+        "summary": "Target Q3 sales grow at fastest pace since 2021 as digital gains accelerate Digital Commerce 360"
+      }
+    ],
+    "fabric": [
+      {
+        "title": "The Best Cyber Monday Clothing Deals Are NSFW",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zVlhqLWtiXzB2ZmdhTWdLOHRwRjJMTG53NjJleTNGZFE1cURfb1V0YUp1SVh2VXNtRm1IUG55UW42VThCRDE3enNwb3JSV2gwRnlDZ1p6Qkt5VG8yenZIa2Y1enlRVHVEbF9uUzNqcFU5YVZFMEdz?oc=5",
+        "source": "GQ",
+        "published": "2026-11-30T17:06:09.000Z",
+        "image": "",
+        "summary": "The Best Cyber Monday Clothing Deals Are NSFW GQ"
+      },
+      {
+        "title": "Best Cyber Monday 2026 fashion deals, from designer bags to clothing",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa2N4NVZQZUc1Q1ptekFrZFpFV1YyZTBXV2hhSXRIbG5XM1hyRnlpQThJZWZOYUVIV09IWTJqNVpDSmJqem9KcXVTLTNUNV8wMS1LRDJuNjRNZ1BtcDVMQWZvZkFQTGd4ZnFnTTBpNlYxeGJaZF94QlN6aHdHaHk3aE9RZVJWTjVzcG56NUtMQ1A3enY1SFowNkZMdHBjU1hNLWRfWjZlLWlXQWtyTkE?oc=5",
+        "source": "London Evening Standard",
+        "published": "2026-11-30T12:08:04.000Z",
+        "image": "",
+        "summary": "Best Cyber Monday 2026 fashion deals, from designer bags to clothing London Evening Standard"
+      },
+      {
+        "title": "The best Cyber Monday clothing deals are full of menswear grails",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEtXS2t4MHEyS3ZJWDQzX25USjRYcTJ3SVlaWGRlei1hRDVLOEtGV0tHTkZCZjZXS2pRMElFRTdoNml5VDdMempXZEctVDdIZFVKcUkyUEQ1RjBRbDRwcHVpZnh5N0lzMDdnNE95ZmFCcW1SRUp1czB6eWR4WU8tczYwZEVxQkNTRlhTT01fVFRBcVdvUm5vSHF3?oc=5",
+        "source": "British GQ",
+        "published": "2026-11-30T11:38:43.000Z",
+        "image": "",
+        "summary": "The best Cyber Monday clothing deals are full of menswear grails British GQ"
+      },
+      {
+        "title": "32 Cyber Monday Style Deals Fashion People Are Actually Shopping",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rNXQtbWtFb2F1eVQ2WnRManA0MWJ1MWYwRGhXeVlhQlZDSVo0SmJKM0NYX3BTS0pQV3RpVTJJV3hQN1RHQzBSTFNVb1BRcG1VZlFmeXlUYWRTLXJKc2t4LThYaTRaekxFTDlYWWhuMUEwaU1CeDZV?oc=5",
+        "source": "Glamour",
+        "published": "2026-11-30T10:00:00.000Z",
+        "image": "",
+        "summary": "32 Cyber Monday Style Deals Fashion People Are Actually Shopping Glamour"
+      },
+      {
+        "title": "Top 10 Best Clothing Brands In India In 2027",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVlhiNU9MeWdlTlpmdmg5RWRhM0JHVjloNHJweUZCZU5VbjZXLXROZWV6T250cExNRG1UNU9LbE9YNUtMWlBPNlZuT1puZ0hVaFQzYkljZWpvZW4ybGc1MWJoZ19hM2hQSjdOeWcwZVdNVGh2T0RYcl8za1luSXFTQ01aTkhyWGs?oc=5",
+        "source": "Inventiva",
+        "published": "2026-11-29T23:46:02.000Z",
+        "image": "",
+        "summary": "Top 10 Best Clothing Brands In India In 2027 Inventiva"
+      },
+      {
+        "title": "Half-Off Rachel Comey and On-Sale Alex Mill: 142 Cyber Monday Deals",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEpXWF8tSENHMHNLZ0p3VFVnZ2RpSEIyYmM5ZzJtdmRnUVExaS1wNEpjWnFxeHU5TjhYX1VoY1pBWGhBdjgyNnpBeHRZQ3lkZy1QUGNBenBOQU8tMEpwdjhIRU8xeG5jVzVEU3hQQ2loSFRKbU5HNWN1R3o3azRRNDdOV08wdw?oc=5",
+        "source": "New York Magazine",
+        "published": "2026-11-29T20:45:00.000Z",
+        "image": "",
+        "summary": "Half-Off Rachel Comey and On-Sale Alex Mill: 142 Cyber Monday Deals New York Magazine"
+      },
+      {
+        "title": "How are oversized floral brooches changing the landscape of men's fashion this season?",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd1FiNHQ3ZFhYRDF3MzVaY1ZFdnBrNlEyWVQxcjQwQjhlQ2lNa1Z4bW84N0lIbm04Sjk5UmYwazBRSVpJb0FFUnRsc2ljN3lTRW1qMVZSOUZEVnR5S3R1M3RqdUltY2hwNmdSOVVhLVVsY29OYi04b0xaWHN0eEFhR3lDU0w0eXdLNVczUjEtdkFvdktlU3JfMHdvWm5nd25QUVRmbkhvVkxYMjg0VVM5TGRsLU02TTF2bUE2RUYyb1BRN1Qwd19LdkJCRmlaQmh0V2szLTkycEFVR204Ry1zN0xFMNIB6AFBVV95cUxNTDQteXdxRmE5cGw4eGtWcHlUUjE0VGwybHVtcGUzY3ZERkE1MFJxT0o1aVVQbDBJX3VTVmJtZnRtNkZxRXV5aElSdTFNWHE4RTByOFJtMkZPaE54TndNb3dMQ1RWZXdiMUZ3Z3pSTmQ5WWs3OE5DWkpDeVZmM2NEN3BoeUZUQzVvSHpsc1hCNVlzYmZYZ0owWWN6MVFING95QkwtQWkycXlvZzg1ZkptTWdlLWFMTE1BV3RNSlU0aEZyOGFQb0RxZy1EcWNPd1RhWldxTnlqWU5oSjQ4Y3VfU3pqeTlQd0xD?oc=5",
+        "source": "The Times of India",
+        "published": "2026-11-29T02:30:00.000Z",
+        "image": "",
+        "summary": "How are oversized floral brooches changing the landscape of men's fashion this season? The Times of India"
+      },
+      {
+        "title": "Top 10 Best Trendy Jackets for Men You Can’t Miss!",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBuTU1pVE5mdHdRTUJHZjc1bGhNTlBrS21UOU1LZGhCY0FQSXY5WElFUGdZSFJkcm1ja1JrSmVDd3ZHemNaOXRlazBKLVNiWjRCeWlERVpHazdJNXdVZlZuYXV0ZUw0Z3RLaGRNSEIzaw?oc=5",
+        "source": "capefearinvestigative.com",
+        "published": "2026-11-28T17:25:24.000Z",
+        "image": "",
+        "summary": "Top 10 Best Trendy Jackets for Men You Can’t Miss! capefearinvestigative.com"
+      },
+      {
+        "title": "From Levi's jeans to Vuori joggers, Black Friday menswear deals are up to 50% off",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQk5LaXVFQ3IxT3RXakwyZjRlZUhxOU5nRkV6S21ETGRSSEE2Y2tTV25STm4wS2RhRjhUb2QtUkQ1YkhuaWFkRFJzXzgzQ2U4cHhzb2tzTXNySlhaRm83bkw0LW8taU8tNlpBU3FqX1ZHRFBXcXdNQW85UG9adjg1Q2ttZXBRalNZTjF1MWxmTzJOeDh1UjVwdw?oc=5",
+        "source": "Business Insider",
+        "published": "2026-11-28T15:52:00.000Z",
+        "image": "",
+        "summary": "From Levi's jeans to Vuori joggers, Black Friday menswear deals are up to 50% off Business Insider"
+      }
+    ],
+    "colour": [
+      {
+        "title": "Pantone's 2027 Colour: Luminous Blue Isn't It, and the Bets Are on Green",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlQXlPWVlJWGxSaGRjY1JDeTRJZS1CcDdwYThqU2ROc2JCdG80ZExBOERabVhRWTZ3RDlBb2RaZmtSdWpVRDRLa1Y4eFMyVUtQS0xYOXN6al9yMDRNYmlfaVg3UWdxVFBuSDBvRQ?oc=5",
+        "source": "MNEEMO",
+        "published": "2026-11-30T20:08:41.000Z",
+        "image": "",
+        "summary": "Pantone's 2027 Colour: Luminous Blue Isn't It, and the Bets Are on Green MNEEMO"
+      },
+      {
+        "title": "The best Cyber Monday clothing deals are full of menswear grails",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSEtXS2t4MHEyS3ZJWDQzX25USjRYcTJ3SVlaWGRlei1hRDVLOEtGV0tHTkZCZjZXS2pRMElFRTdoNml5VDdMempXZEctVDdIZFVKcUkyUEQ1RjBRbDRwcHVpZnh5N0lzMDdnNE95ZmFCcW1SRUp1czB6eWR4WU8tczYwZEVxQkNTRlhTT01fVFRBcVdvUm5vSHF3?oc=5",
+        "source": "British GQ",
+        "published": "2026-11-30T11:38:43.000Z",
+        "image": "",
+        "summary": "The best Cyber Monday clothing deals are full of menswear grails British GQ"
+      },
+      {
+        "title": "Hailey Bieber’s favourite manicure gets a winter update",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9xWFpkUzhveVRjSXk2WDBHUWZobENpOG9fZjBVek1sMHM5aTBuNlBfMkk3N3BwNlRIRk8yU0tsZlZzN1lrdlZzZVRkQjR6Vl82eFE1SQ?oc=5",
+        "source": "Vogue Adria",
+        "published": "2026-11-30T09:20:51.000Z",
+        "image": "",
+        "summary": "Hailey Bieber’s favourite manicure gets a winter update Vogue Adria"
+      },
+      {
+        "title": "5 Farrow & Ball shades experts predict will be big in 2027",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkFNXzh2OHYwSElPVk56eVdlN1ZiVkFtVGxJQ2ctUE5mV3B5TUVuaG5KRWpHRWFoS2RQWXEyUmRhV3Y1a25XU0NvdTJvdlBZR29uMW1ZQjl1cG9MSDlmOThrNlNDN0syZmhKX3A1cEpTSTlXRHBBYUx4RGI0dlVra2dpeUN0eHRZZVFfNXRPWjQ3cHVvMFIzNHRzeUo?oc=5",
+        "source": "Ideal Home",
+        "published": "2026-11-30T09:00:00.000Z",
+        "image": "",
+        "summary": "5 Farrow & Ball shades experts predict will be big in 2027 Ideal Home"
+      },
+      {
+        "title": "Motorola Aqua Splash Colour Leak: Is This the Brand's Next Big Smartphone Design Trend?",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0VyN1ZPa2toV1NNRVlGeEFYdFp5d0VtTlQ1dEpfM2lreGNGM0RHRFVRV0daNVQwNjJGaTJSaGtJMDBmVW1HSktrTl9BRmplZzFjVF9XTWdfZlZuazBpVU1xVVFVQW5ueUIyQldzVDBKR0FmaHdIM01wcVE0ZnRJazhYY2xsVWNtX2Y1MA?oc=5",
+        "source": "UdaipurTimes.com",
+        "published": "2026-11-29T07:58:14.000Z",
+        "image": "",
+        "summary": "Motorola Aqua Splash Colour Leak: Is This the Brand's Next Big Smartphone Design Trend? UdaipurTimes.com"
+      },
+      {
+        "title": "How are oversized floral brooches changing the landscape of men's fashion this season?",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQd1FiNHQ3ZFhYRDF3MzVaY1ZFdnBrNlEyWVQxcjQwQjhlQ2lNa1Z4bW84N0lIbm04Sjk5UmYwazBRSVpJb0FFUnRsc2ljN3lTRW1qMVZSOUZEVnR5S3R1M3RqdUltY2hwNmdSOVVhLVVsY29OYi04b0xaWHN0eEFhR3lDU0w0eXdLNVczUjEtdkFvdktlU3JfMHdvWm5nd25QUVRmbkhvVkxYMjg0VVM5TGRsLU02TTF2bUE2RUYyb1BRN1Qwd19LdkJCRmlaQmh0V2szLTkycEFVR204Ry1zN0xFMNIB6AFBVV95cUxNTDQteXdxRmE5cGw4eGtWcHlUUjE0VGwybHVtcGUzY3ZERkE1MFJxT0o1aVVQbDBJX3VTVmJtZnRtNkZxRXV5aElSdTFNWHE4RTByOFJtMkZPaE54TndNb3dMQ1RWZXdiMUZ3Z3pSTmQ5WWs3OE5DWkpDeVZmM2NEN3BoeUZUQzVvSHpsc1hCNVlzYmZYZ0owWWN6MVFING95QkwtQWkycXlvZzg1ZkptTWdlLWFMTE1BV3RNSlU0aEZyOGFQb0RxZy1EcWNPd1RhWldxTnlqWU5oSjQ4Y3VfU3pqeTlQd0xD?oc=5",
+        "source": "The Times of India",
+        "published": "2026-11-29T02:30:00.000Z",
+        "image": "",
+        "summary": "How are oversized floral brooches changing the landscape of men's fashion this season? The Times of India"
+      },
+      {
+        "title": "Why should women have all the fun? Men’s wedding fashion trends redefining festive dressing with style",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb3d3YzV3bTVZRlhPUGEybkNvNEVzNERHLTlaZTlhdG03ZlB5Zmk1UW5lazdsc3NONnJ2Q29weFQzcTZEUDZUdURBTHAya1JqMjg2NmxjUUNxTVp5aGIxMVpIdWpSaHJpcDBtQlc2eVBhaHZ1U0dGem1CZF9qWUlUZVVuMmlkUTJHR2tSb0o4QV8yaG9YNlB1MjhLNFNMSGVZNmR6d1Q4OGZBVVRyWWZobGU4MWNMRC0zODcwMkdNWDlhX01adEFITDF6dzRfSFIxdXN4dUZPNkgzWjJxaW1WS2hqZ9IB5wFBVV95cUxPRHc1ejlCREwxZGl5RnAwaTc4WGFWbEw3VjI5YVd6MnN4QXYwVmRrb3BrelZDd2dES2p6NGswVG8zUEF5TkMtZTdNM0xMdHJfTERuZ2dqc2hQWi1GN1ViWXBkejRwRS1kd0pVODdRcGJmT3EyTmIyWlkxSEVrOTNTVlJtanZaN1o0eW53TGZ3Mzd0UVBNNUFycXo0enNSNU1MQ1NnZU9oWEpNbWZyeER5SHdlU1ZTN1paYUxOUVdZMkstWU10MWRnbDVBWXBIQmtHR1EzNWFwMVowVGJPaWY1aVlfWml5YXM?oc=5",
+        "source": "The Tribune",
+        "published": "2026-11-29T00:59:43.000Z",
+        "image": "",
+        "summary": "Why should women have all the fun? Men’s wedding fashion trends redefining festive dressing with style The Tribune"
+      },
+      {
+        "title": "Best Shorts For Men 2026: The 9 Pairs To Wear All Summer",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONnlmX3NNVkR0cktlay1tMVlWQWhyX1Q1MkRfcUdnRFRKNzBXOGJseVp6S1BoODZaSVBhZXp0QllfMnltdVJaekw5eVBhYXNLdVFWUUJwejF0YTBwaUYwOVNFcWtPd09DdmlQb1llbDJQWEVaVkFES24wMUh1eGZBRkIxS21yUWF4?oc=5",
+        "source": "Forbes",
+        "published": "2026-11-28T05:59:53.000Z",
+        "image": "",
+        "summary": "Best Shorts For Men 2026: The 9 Pairs To Wear All Summer Forbes"
+      },
+      {
+        "title": "The best men’s sales and fashion finds of the week",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOV9wb1BMenhvQWdNR21LU1JQRFlwTWRyQlFZLXFsOW96dXhtMUVlZEZRYkxNSWVybVVMSmVLR3NQR2FBanR3ZU9MYUJRWW1Qc2p1LWFuTkg4dUdsM3VGRi1KS084bjhTRnV6dGNsVWxlTXM3REdMMDY2dnJCcWdST004aw?oc=5",
+        "source": "British GQ",
+        "published": "2026-11-27T17:22:18.000Z",
+        "image": "",
+        "summary": "The best men’s sales and fashion finds of the week British GQ"
+      }
+    ],
+    "customer": [
+      {
+        "title": "State of Fashion 2027: Designing the next wave of growth",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ndVBlLTlsYy1uTjJ3eWhmWXRPcHYyckpRM0hHMnJieUR0UnF5UGNjczZOTDNuTVI2Z3lIUEZpektKamtkdXEyY204dVlJQ09wVGpkTG5kM1ZibVpzNXU4MXNZSmxRZkpFYjUxQlJsdjVhNTFoTV9QREZodWU?oc=5",
+        "source": "McKinsey & Company",
+        "published": "2026-11-30T00:00:00.000Z",
+        "image": "",
+        "summary": "State of Fashion 2027: Designing the next wave of growth McKinsey & Company"
+      },
+      {
+        "title": "From Practical Gifts to Wellness Moments: Holiday Trends to Watch for 2026",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVGZPT3diWUc2ZGo1VXF2dmZuc0hsQk9kbWNJQjlSNE9qSWppRV8zZXZfT0RtdEQ3RUdxcGlVX19fdXJ3NV9OZ19scnFoWkRPVWRPTDJSc0FlczFvSll4bkZFZ0JaN3FoU013RmluZnc3c01tYnM4anZVd3hwNDNQZkRLV3RuZVJsTFBHWVpINTRNS0JZVnJQcThubHZxVWZtZTQ1MWxB?oc=5",
+        "source": "Vogue",
+        "published": "2026-11-20T08:00:00.000Z",
+        "image": "",
+        "summary": "From Practical Gifts to Wellness Moments: Holiday Trends to Watch for 2026 Vogue"
+      }
+    ],
+    "drops": [
+      {
+        "title": "New Balance’s Slimmest Sneaker Wears a Chic Houndstooth Suit Now",
+        "url": "https://www.highsnobiety.com/p/cncpts-new-balance-204l-pied/",
+        "source": "Highsnobiety",
+        "published": "2026-11-30T22:12:22.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1796063120-cncpts-new-balance-204l-pied-0.jpg",
+        "summary": "CNCPTS serves up a \"Pied\" New Balance 204L sneaker dressed in houndstooth prints. Here's everything on the well-tailored collab."
+      },
+      {
+        "title": "adidas’ Little Grey Sneaker Is Mighty Beautiful",
+        "url": "https://www.highsnobiety.com/p/adidas-urban-reverie-2-0-grey-three/",
+        "source": "Highsnobiety",
+        "published": "2026-11-30T21:41:41.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1796063454-adidas-urban-reverie-2-0-grey-three-0.jpg",
+        "summary": "adidas' Urban Reverie 2.0 sneaker gets a cool grey gradient design for its latest release. It's easily one of the best-looking versions thus far."
+      },
+      {
+        "title": "Sci-Fi Fantasy's New Balance Skate Shoe Is Fresh Out of the Garage",
+        "url": "https://www.highsnobiety.com/p/sci-fi-fantasy-new-balance-numeric-480/",
+        "source": "Highsnobiety",
+        "published": "2026-11-30T21:12:18.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1796062987-sci-fi-fantasy-new-balance-numeric-480-0.jpg",
+        "summary": "Sci-Fi Fantasy debuts its New Balance Numeric collaboration, including a kei truck-inspired 480 skate shoe with a key attached."
+      },
+      {
+        "title": "Nike Ja 4 High “Christmas”",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GMGNFaGVQZ20yS1NiSzZUMWN0SkxKc3lLaXlaZUpRbG5ueTBBOFlxbkVBRkEyRDVubU5rLUF6NGNaU19yWDFyNnFkZzczYzAyeGItUTkwakFrSzZmSVNXT3dtaTllaHpZdi1hTzh0dkRSUjRoN09j?oc=5",
+        "source": "Nice Kicks",
+        "published": "2026-11-30T21:08:34.000Z",
+        "image": "",
+        "summary": "Nike Ja 4 High “Christmas” Nice Kicks"
+      },
+      {
+        "title": "adidas’ Military-Skate Shoe Crossover Is Crispy-Clean",
+        "url": "https://www.highsnobiety.com/p/adidas-bw-army-adv-cloud-white/",
+        "source": "Highsnobiety",
+        "published": "2026-11-30T20:17:51.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1796063282-adidas-bw-army-adv-cloud-white.jpg",
+        "summary": "adidas releases a BW Army ADV skate shoe in \"Cloud White,\" & it's almost too crisp for the skate park."
+      },
+      {
+        "title": "Your Next Holy Grail Might Be Hiding in Plain Sight",
+        "url": "https://www.highsnobiety.com/p/goat-cyber-week/",
+        "source": "Highsnobiety",
+        "published": "2026-11-30T19:13:08.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1795709758-goat-spon.png",
+        "summary": "From rare sneaker collaborations to collectible streetwear and unexpected finds, take a look at some of the most interesting pieces available and coming soon."
+      },
+      {
+        "title": "Caitlin Clark’s Nike Christmas Sneakers Pay Homage to One of Kobe Bryant’s Most Popular Shoes",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmlkX20zT3QySWxub1N4UV9UbGVpN3Q5MkR5a25XbjBNM0dWaGFMSi1JOTFfUG9Zb2UxOWFLWTJqLVJSTmxpcUJHeGE3bXcxU1pkMnRxempPNmdDcmwwcHBESHZnVHNGRlFZWGViV1dEVDFSTzFwaU0yR1JYZFNVMlROMVNiRjV3SjluOVkyMkRHZ2luRGE1SU51bTZJd295dno2Wmp3?oc=5",
+        "source": "WWD",
+        "published": "2026-11-30T18:43:35.000Z",
+        "image": "",
+        "summary": "Caitlin Clark’s Nike Christmas Sneakers Pay Homage to One of Kobe Bryant’s Most Popular Shoes WWD"
+      },
+      {
+        "title": "Nike Caitlin 1 “Purple Venom” December 2026 Release Date & Info",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tUUZUS0pHTDZ5QzQzMlktcDI3bk9GbnhjWWZEa1ZyeEoxVzY4MTZHWU5tS3RyZWptQVhlTnpNUl92S0V4bFhFWkIwbVNiRDVpQk40ZUtEQ3ZweWpyT2I5U21VMXZWaFVwbVE4RFVDakdXWkFuR0E5QTJtQQ?oc=5",
+        "source": "Nice Kicks",
+        "published": "2026-11-30T18:35:13.000Z",
+        "image": "",
+        "summary": "Nike Caitlin 1 “Purple Venom” December 2026 Release Date & Info Nice Kicks"
+      },
+      {
+        "title": "This ASICS Collab Turns a Technical Shoe Beautiful (Exclusive)",
+        "url": "https://www.highsnobiety.com/p/studio-nicholson-asics-hypersync/",
+        "source": "Highsnobiety",
+        "published": "2026-11-30T18:07:57.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1795519880-studio-nicholson-asics-01.jpg",
+        "summary": "Highsnobiety can exclusively reveal the Studio Nicholson x ASICS HYPERSYNC, a new collaborative shoe that trades wrestling inspiration for leathery luxury."
+      }
+    ],
+    "trends": [
+      {
+        "title": "The 42 Best Cyber Monday Sneaker Dea ls of 2026",
+        "url": "https://www.gq.com/story/cyber-monday-sneaker-deals-11-30-2026",
+        "source": "GQ",
+        "published": "2026-11-30T22:03:03.000Z",
+        "image": "https://media.gq.com/photos/6b0a1771f657c05cbaeea435/master/pass/sneakers%20v2.png",
+        "summary": "Good thing all that turkey hasn't gone to my ankles."
+      },
+      {
+        "title": "The Mark Twain Writings That Nobody Knows but Everyone Should Read",
+        "url": "https://www.esquire.com/news-politics/politics/a74569110/mark-twain-birthday-191st/",
+        "source": "Esquire",
+        "published": "2026-11-30T21:37:26.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/0f0ac40b-3cc0-4918-b96a-30d9ba72b446.jpeg",
+        "summary": "Happy 191st birthday to the Old Gentleman."
+      },
+      {
+        "title": "Cyber Monday 2026 Is a Good Time to Buy a Great Suit",
+        "url": "https://www.gq.com/story/cyber-monday-suits-on-sale-11-30-2026",
+        "source": "GQ",
+        "published": "2026-11-30T20:50:01.000Z",
+        "image": "https://media.gq.com/photos/6b09a1c8fc6896e01a389651/master/pass/suit-lede-art.png",
+        "summary": "Forget about the discount electronics: the chance to save big on splurge-worthy tailoring is, somehow, right now."
+      },
+      {
+        "title": "The Gap Cyber Monday Sale Is a Parade of Closet Upgrades",
+        "url": "https://www.gq.com/gallery/gap-cyber-monday-sale-11-30-2026",
+        "source": "GQ",
+        "published": "2026-11-30T19:45:00.000Z",
+        "image": "https://media.gq.com/photos/6b0c68b3e5130806329af7a5/master/pass/gap-cyber-monday-2026.jpg",
+        "summary": "Savings on great denim, flannels, outerwear and more up to 60% off."
+      },
+      {
+        "title": "13 Menswear Sales Worth Shopping on Cyber Monday",
+        "url": "https://www.esquire.com/style/mens-fashion/a74480040/mens-clothing-deals-black-friday-2026/",
+        "source": "Esquire",
+        "published": "2026-11-30T19:31:00.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/0db302ad-4c3b-4cdb-a48f-8697e8e07b04.jpg",
+        "summary": "Here’s how to save big on Lacoste polos, Filson jackets, and designer menswear."
+      },
+      {
+        "title": "Best Cyber Monday Watch Deals 2026: Timed Perfectly With 50% Off",
+        "url": "https://www.gq.com/gallery/best-cyber-monday-watch-deals-11-30-2026",
+        "source": "GQ",
+        "published": "2026-11-30T19:05:00.000Z",
+        "image": "https://media.gq.com/photos/6b05c01a7e491f2d8a2586b0/master/pass/watch-sale-lede-art.png",
+        "summary": "Whether it's an indestructible G-Shock or a beautiful Bulova, it's all on sale."
+      },
+      {
+        "title": "The 13 Best Netflix Movies of 2026",
+        "url": "https://www.esquire.com/entertainment/movies/a74565815/best-netflix-movies-to-watch-2026/",
+        "source": "Esquire",
+        "published": "2026-11-30T18:39:22.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/011fbc2a-b097-4ca4-ba02-8f2dea03ca4e.jpeg",
+        "summary": "Watch Matt Damon and Ben Affleck bust a drug deal, Bill Skarsgård play football, and Brad Pitt return to Quentin Tarantino’s Hollywood."
+      },
+      {
+        "title": "40+ Handsome Menswear Deals from Todd Snyder's Cyber Monday Sale 2026",
+        "url": "https://www.gq.com/story/todd-snyder-cyber-monday-sale-11-30-2026",
+        "source": "GQ",
+        "published": "2026-11-30T18:09:01.000Z",
+        "image": "https://media.gq.com/photos/6b09ed82c4833c13e6428f04/master/pass/todd-snyder-lede-art.png",
+        "summary": "Nearly 1,400 pieces of first-rate menswear, all 30% off."
+      },
+      {
+        "title": "Levi's Cyber Monday Sale 2026: 18 Denim Deals to Shop ASAP",
+        "url": "https://www.gq.com/story/levis-cyber-monday-sale-11-30-2026",
+        "source": "GQ",
+        "published": "2026-11-30T17:23:50.000Z",
+        "image": "https://media.gq.com/photos/6b04ab1c6ae1e4c737c92b25/master/pass/levis%20v1.png",
+        "summary": "The literal Denim Daddy has its entire stock of goods on sale for 40% off."
+      }
+    ],
+    "design": [
+      {
+        "title": "Jaden Smith looks back on his ‘misunderstood’ skirt looks, 10 years later: ‘People had a lot to say’",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3BWNFQ0MFNvXzIyRENEbDlfYnQ5OHJvQnhmdHljNXFOT2VCcDVvQmFfUDh4MWcwZzNDVXYzc2twVlN2RkRMQ1VTdjNoWms2aGNNcndKMjFmOEU1ZXBGLWZGZUo3Rkd4Wk43UzlBSVVNYWV4U01Ec2pHa0lzX0xEVlk2bmRIZ1UtX1RuMEN4RWkwYXFvTGpqcVJma19UZ05vbnc0ZmVaSXF6bVFz?oc=5",
+        "source": "Page Six",
+        "published": "2026-11-30T22:14:00.000Z",
+        "image": "",
+        "summary": "Jaden Smith looks back on his ‘misunderstood’ skirt looks, 10 years later: ‘People had a lot to say’ Page Six"
+      },
+      {
+        "title": "How Jaden Smith Crafted the FNAA Men’s Collection of the Year",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRlFNWERvRU5NaXY1NFIwUUxYTnNBMkVtLW9nNVpNYUZ5MjZ5eUU4aGtfVW8wcE5keTFTaEhTYS1GZE4wTE56dTJKWTkzcGR0alRmNUx2dHdtaVpPeXVEVURjTzVlbFEzNHJKNVpkdEZ6VnEzZnlXdTN6RHFIY1Z4SlJFY2pGdjBsUEMtT0JNMi1uU2xMc3lDRU9FYVVJTzNMb1duTDJ2RDFkZw?oc=5",
+        "source": "WWD",
+        "published": "2026-11-30T17:02:17.000Z",
+        "image": "",
+        "summary": "How Jaden Smith Crafted the FNAA Men’s Collection of the Year WWD"
+      },
+      {
+        "title": "Abryanz Expands Fashion Empire With New Flagship Store in Kampala",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT2plaFlsUkNBWTlCb3RmMXhvTTNfaWZUbVN5dTVrSFh2WFNvbEw0RExBTDZuc1BkUUdWQWdvcG14MDB2NU1kd29pRi13c0RhUmJOT1JTLVVkbmRQOFEydmFncWxOdHRZcTRnYkxuQncyTGd5M1JFVEZVdTNyaFp5cHFJY1R1bmRGVXdkRWgwaUk2SlQyNzhhZ1RRdkM5WHZtSnRaZFF2MnbSAbABQVVfeXFMTWR4V1BkeEhRWlozdF9vV3lDdGlZTGwxVHNFc3JtNGJwNVVLcXJMYVRxR2M3RmthekVJbTJUQTVUTE9ldW01ZWYzMERZdTdWMVV4bHN0YXB4RW1GSFlHZk9DZ0Q5Z3A5NzdpamVTRm5UQXVaNmF0eHNHMzNFNHJLdVMzRkFUbG1SRVo2eHVpdmtjNXM0NVJmX0JLNFQwLVdzc0RMU3NETktNWVZWVnZ1cnM?oc=5",
+        "source": "Nilepost",
+        "published": "2026-11-30T11:30:22.000Z",
+        "image": "",
+        "summary": "Abryanz Expands Fashion Empire With New Flagship Store in Kampala Nilepost"
+      },
+      {
+        "title": "Ent. & Lifestyle: Abryanz expands fashion empire",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGtkZlNjYzFPeHh2WEJ2UzQtVXlqbk5wbFUwZUlwQVlVQ0Y4NFE3SmFIUnNqc0NieU90Nko0V3VMaFFvYThpRnFXNmRIVzA3T3A1N1lBaDhtU2RwdlBBZnM5NlJYeHVqRmxPUVlxWHN5T2owMEZmLUVqcDBjME9kOWEtZWV3bktDakZURUpJUmcxVU83cHhlXzBjV1BWVW8?oc=5",
+        "source": "NewVision.co.ug",
+        "published": "2026-11-30T10:00:05.000Z",
+        "image": "",
+        "summary": "Ent. & Lifestyle: Abryanz expands fashion empire NewVision.co.ug"
+      },
+      {
+        "title": "Canali targets double-digit growth in India by 2030; eyes doubling store network, top-five market status",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcEhBS21iNmFnTWpGOV9ZSFBORkRCVC1RZXllZGNzZ1JWVFNGMl9GVEtnNXhNel95SFVoUlAxLWlmTmJjQmVlOVFkUnhPZEhGTExsRDJ5MWtNZmlYUEVtUmlSellJOHZCVFlzOWMzd1NKeEY1eEx1OGhpeHJ0bVhJNl9oRlMtX3A1aXdKUzlUaG16YktMZGdwMmN6U0pyWjB0SEJEb0xJbS1YTkRWa1plOEdnSVg2U3hyRkd3ZklSckFCZjIycXpvWmtNOXZ6NHBKVG5UM2ZuTXRuQWtZajRDWElSVFRDWVFSZFdrbzE5dC1GX2E0NWlTdmowNEZGZjIyQ2p2UzJhSkdfRE5kQzhGdklB0gGXAkFVX3lxTE1kTWRIMkRYbEZ4Y2lObHJPV2U5bW93Z1lqTVJ4Rnp2b1prdG5ESktneTMtMzZCWjVFOEd4Rm9odTQwRzQ5MlZ2UWh6YmNIbHdwelR0QWY4dWpxZUN3UUd2SEdoSkdSZ3dBOUxaal9CM2cxZWtSSXlhSTFxeXBmNEJOQU8takVFR21uSzlZUHcyUXpTZndUYjJLWEhJck5TNTNQY3ZuSHJwVEJIMEttSXl5aUpsS1IteUdMNjFfNmJMbnNlNzJsQnpfdERhbnZJQzlFN0VVTkU5XzBkRkcxMWFvYmlwRXNjbVU4U0pZNE5hT0g4ZjVFMUVTenQ5a01WeDFsdkZWNzRlY09oWWZQY2tUVjJxWi1qQQ?oc=5",
+        "source": "ET Retail",
+        "published": "2026-11-30T09:08:47.000Z",
+        "image": "",
+        "summary": "Canali targets double-digit growth in India by 2030; eyes doubling store network, top-five market status ET Retail"
+      },
+      {
+        "title": "COOFANDY Kicks Off Black Friday with Up to 50% Off and a Worry-Free Shopping Collaboration with Seel",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM1UxcUxKQTltRms0MFZDM0EtTnpuUzlPWERhc212ZjhpQTdydUh2Q25MZmtEVzAwMVE2RFhDaFY4ZUp4bS1lZEk5LU9uanVPd090dTJLMmtXYVM5QUFnODhnb3V4SFktc1ZJSzVmY1hldTNOTU03ZFZCcWNReklheE0wcEdIQklmQlNSYUJhQnR6VjdqLVF0X0ozS1RJYlhaZF9VWjdaZFFLYWk0ckNWZmtTT0VvVkNWRlctZnFBNVF5dw?oc=5",
+        "source": "TechBullion",
+        "published": "2026-11-30T04:09:27.000Z",
+        "image": "",
+        "summary": "COOFANDY Kicks Off Black Friday with Up to 50% Off and a Worry-Free Shopping Collaboration with Seel TechBullion"
+      },
+      {
+        "title": "David Koma Exits Blumarine After Two Years as the Italian Label Heads Into 2027 Without a Successor or a Milan Show",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTG5hTW4wNXg4dmUzVElTaVFBTjBRSHIyUFBkT3ZMNmR5UW5tcGwwblY3R3hPZGJUdE5QZ2pEMjd2eVZLYWszTnMtZ3ZGNGVCa2dBRjVTd2VlTTB4WmNKaF81U055X056dERYQWhNNGdCSkVWR3B2M0tjMmw2Z2tYenNEOGJHZjRzVEk4WUhDWGU1VElyLUxXMg?oc=5",
+        "source": "Fashion Times UK",
+        "published": "2026-11-29T11:30:18.000Z",
+        "image": "",
+        "summary": "David Koma Exits Blumarine After Two Years as the Italian Label Heads Into 2027 Without a Successor or a Milan Show Fashion Times UK"
+      },
+      {
+        "title": "From Derry to Dior: Who is Jonathan Anderson?",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZlEtTzFwazlTWmNKS2xyRk5uWEI4WjZNLU81TDdidVR0OHoyUlBxT0FOb0QwQ2pMbHVBc3cyQzhsY1dsT0FpQWx3YWQxeHpmYkxfcFFpN05uQ1dfY0dXSktjLTVtWkZCSG83VVVKWDZpdGRBM0c5Y0xFSTlCMTNuOGEwZXVxbTExWXFmSEZ0MjVzMFFjTFVmUzZ5TQ?oc=5",
+        "source": "RTE.ie",
+        "published": "2026-11-29T08:00:00.000Z",
+        "image": "",
+        "summary": "From Derry to Dior: Who is Jonathan Anderson? RTE.ie"
+      },
+      {
+        "title": "Pharrell Williams | Biography, Songs, Happy, Movies, & Facts",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41ZkxVc285ZU1OSVYzemxFcDBVYzZyMjRwb2VJSHo1YURVZmlFYzVSWTNTLXJubWpuV1Fzc29GejNVU2RFb05Lb3ZiUmRxdlJwb2JMdDF4V1NYQ2ZlMFNxZ0ZiVkk?oc=5",
+        "source": "Britannica",
+        "published": "2026-11-28T08:00:00.000Z",
+        "image": "",
+        "summary": "Pharrell Williams | Biography, Songs, Happy, Movies, & Facts Britannica"
       }
     ]
   }
