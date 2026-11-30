@@ -1,106 +1,122 @@
 {
-  "generatedAt": "2026-11-29T17:51:12.268Z",
+  "generatedAt": "2026-11-30T00:15:14.785Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "Sánchez’s political future hangs in balance as Spain votes in high-stakes election – Europe live",
+        "title": "Pauline Hanson names Liberal party defector Colleen Harkin as new One Nation Victoria leader",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+        "source": "The Guardian",
+        "published": "2026-11-29T23:57:08.000Z",
+        "image": "https://i.guim.co.uk/img/media/e6133683dba49f66964db1f640945790d3652184/1023_1169_3004_2405/master/3004.jpg?width=140&quality=85&auto=format&fit=max&s=48b235f32fbba7e0ea115e1a29bb14bc",
+        "summary": "Former Liberal party executive becomes One Nation’s state leader after Warren Pickering failed to win seat of Pakenham at Saturday’s election Live votes tracker, map and seat count"
+      },
+      {
+        "title": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
         "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
         "source": "The Guardian",
-        "published": "2026-11-29T17:39:34.000Z",
-        "image": "https://i.guim.co.uk/img/media/fb1c608b7c2aa6174e618a0efae26b36c2b70495/500_0_5000_4001/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=82e30b1c1812c456a7d76f7edfb9d391",
-        "summary": "The snap general election could put a far-right party in government for the first time since the country’s return to democracy in Madrid Meanwhile, our Spain correspondent Sam Jone"
+        "published": "2026-11-29T23:47:35.000Z",
+        "image": "https://i.guim.co.uk/img/media/fffe6eab3eccfbdab3d574466379db1bccc15700/370_0_3703_2963/master/3703.jpg?width=140&quality=85&auto=format&fit=max&s=6dc6158340b011a3ac5d606ad8423f5a",
+        "summary": "PP and Vox clear 176 seats required for majority, ending Sánchez’s eight-year rule as Socialist prime minister Follow official results on our interactive tool in Madrid Meanwhile, "
       },
       {
-        "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-        "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+        "title": "Spain’s conservative People’s Party celebrates election victory",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spains-conservative-peoples-party-celebrates-election-victory?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-11-29T23:19:13.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795994301.jpg?resize=1620%2C1080&quality=80",
+        "summary": "Supporters of Spain’s conservative People’s Party celebrate in Madrid, who along with the far-right Vox secured victory."
+      },
+      {
+        "title": "Formula 1 fans say it’s ‘worthwhile spending the money’",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/formula-1-fans-say-its-worthwhile-spending-the?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-11-29T23:08:20.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795993692.jpg?resize=1920%2C1080&quality=80",
+        "summary": "Formula 1 fans told Al Jazeera the cost of attending this year’s Qatar Grand Prix was ‘reasonable."
+      },
+      {
+        "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-11-29T22:59:53.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-22.56.52-1795993118.png?resize=1200%2C675",
+        "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez."
+      },
+      {
+        "title": "Spanish general election 2026: live results",
+        "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+        "source": "The Guardian",
+        "published": "2026-11-29T22:19:43.000Z",
+        "image": "https://i.guim.co.uk/img/media/7758e7119b60e238dddc8ffffcb7c444a0365a32/625_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=062b518bf8984d93d71b9e3d9d8ab65a",
+        "summary": "Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez. Latest reaction and analysis Elections were held on S"
+      },
+      {
+        "title": "Bukele threatens Haitian gang members if they do not surrender",
+        "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-11-29T22:18:21.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0c8927e929d-1795983655.jpg?resize=1920%2C1440",
+        "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or 'what comes next won't be pretty'."
+      },
+      {
+        "title": "Voter turnout surges in Spain amid forecasts of a swing to the right - The Age",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZ0k0Zk9WWFJGTW81VzRHRjJudlRnSzNvOFhzX3dLYlpWU21jU3NOTmFfbzNSbmNzemVFSWhlM21FYjFvclJidTc1Y3d5RVBnZ19JNFpUb00wVTZucjNONk53TmFZSUdUQk80NERWc0lTaldlVmxObVJtNk1FQ3JxV0FsZExGVXVzZlBCN25ncXVqU1BYMWx3aWc3WlRnMUVQYkV2cHBQRnU5TC1YaEJFU3hjbnRUeVE1NElMbHJsQ2M4V1h1bHRJ?oc=5",
+        "source": "The Age",
+        "published": "2026-11-29T22:16:29.000Z",
+        "image": "",
+        "summary": "Voter turnout surges in Spain amid forecasts of a swing to the right The Age"
+      },
+      {
+        "title": "Spain’s rightwing parties win majority, ending Sánchez era",
+        "url": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+        "source": "The Guardian",
+        "published": "2026-11-29T21:49:11.000Z",
+        "image": "https://i.guim.co.uk/img/media/f8e5f376ba2de951c645c78dbd9b006f646982a1/55_0_4988_3991/master/4988.jpg?width=140&quality=85&auto=format&fit=max&s=5f79412d4dfa737ff20896bbdf9dfd61",
+        "summary": "Conservative PP and far-right Vox secure enough seats to form government, paving way for most rightwing administration since Franco The far right looks set to enter a Spanish gover"
+      },
+      {
+        "title": "Bahrain’s Al Samaheeji wins double silver as Mark breaks world record - News of Bahrain",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdk95MzBIaFYwLVdBWUUxYmRVLTNDUUNiVG9mZFUzVXVxOUpvSkFCZWhPdDVxS0dvUHFsa0tBaWVISnZzQTJ6VzNCaF9nSXdXS0pxWHZQazZrcklQaHFxb2FsbldWYkIwSl9MNWZ1X1BJVFZETzZwejF3b0VneDdfX3hscUpsb3RvbHNnQ01TN0w2VTYtOUR6OUpaMGktd051cVRlUUh3aHBOR3hOc1E?oc=5",
+        "source": "News of Bahrain",
+        "published": "2026-11-29T21:38:06.000Z",
+        "image": "",
+        "summary": "Bahrain’s Al Samaheeji wins double silver as Mark breaks world record News of Bahrain"
+      },
+      {
+        "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+        "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-11-29T17:36:28.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg",
-        "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says."
+        "published": "2026-11-29T21:25:49.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
+        "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis."
       },
       {
-        "title": "Trump-Backed World Liberty Financial’s Crypto Token Crashed, Losing Over 50% of Value This Weekend - Forbes",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbDVuVEZfd2ZhTkN4MEc1bG9QRWZLdWxBeWNJWDZMeE1KanUxWDVfN05lRmFDQTV1SUNsZjdyMExIUTRpeldkTU92MWtSbEJ3MVNuaWxyUlpjS0E4OFZ6VDBQakxuRDBmT0FxM3Bad2l6RUdJRlNqNlJhQWt3cG9Cbm5mZDQ1WTBRSGYzQnFfRzdsb0RTdkVuODFoUHhXY2wxQ3lQUU8yZW1xY1pOMDh5Mm9hLWVEMkM1Ti1Sa3JTTF9xTWZ3VWZaS3ZEZzVFbTdTX29mMDNn?oc=5",
-        "source": "Forbes",
-        "published": "2026-11-29T17:34:24.000Z",
-        "image": "",
-        "summary": "Trump-Backed World Liberty Financial’s Crypto Token Crashed, Losing Over 50% of Value This Weekend Forbes"
-      },
-      {
-        "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
+        "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+        "url": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-11-29T17:20:51.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795972789.jpg?resize=1920%2C1080&quality=80",
-        "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem."
-      },
-      {
-        "title": "Thames Water creditors to offer UK government ‘golden share‘ in rescue proposal",
-        "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
-        "source": "The Guardian",
-        "published": "2026-11-29T17:18:09.000Z",
-        "image": "https://i.guim.co.uk/img/media/21fce2ff8fcee152f048c7ddf272026d6d77b512/417_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=61a70bed03be4fd596cb649e1d3912ec",
-        "summary": "Exclusive: Enhanced offer from consortium led by group of US hedge funds comes as Burnham mulls options for debt-ridden water firm Creditors to troubled Thames Water are expected t"
-      },
-      {
-        "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-11-29T17:10:25.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795972188.jpg?resize=1920%2C1080&quality=80",
-        "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot."
-      },
-      {
-        "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
-        "url": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
-        "source": "The Guardian",
-        "published": "2026-11-29T17:04:41.000Z",
-        "image": "https://i.guim.co.uk/img/media/b523449e84add986702e527aa13040a57af57471/1478_696_1891_1513/master/1891.jpg?width=140&quality=85&auto=format&fit=max&s=94982536c0e49d4ed6a9bb2d38d333ca",
-        "summary": "Farmers are calling for review of any more returns of the rodent to the wild due to cases of bovine tuberculosis The release of wild beavers in England may be under threat after tw"
-      },
-      {
-        "title": "What voters in Madrid say they want from Spain’s election",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-11-29T16:51:23.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795970994.jpg?resize=1920%2C1080&quality=80",
-        "summary": "Voters in Madrid are queuing to cast their ballots in Spain’s general election."
-      },
-      {
-        "title": "Man charged with murder of 16-year-old girl in Newham, east London",
-        "url": "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
-        "source": "The Guardian",
-        "published": "2026-11-29T16:50:17.000Z",
-        "image": "https://i.guim.co.uk/img/media/4015e62194e8668b8914fb74182cf0b143e0ab24/967_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=1a04cfbf1f9333e609ceda4e03e1b86e",
-        "summary": "Milon Matubber, 48, will appear at Ealing magistrates court on Monday accused of killing Wania Islam A 48-year-old man has been charged with the murder of a 16-year-old girl at an "
-      },
-      {
-        "title": "Why the families of Mexico’s disappeared search its prisons for answers",
-        "url": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-11-29T16:45:48.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/IMG_5760-1795636730.jpg?resize=1920%2C1440",
-        "summary": "Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?"
-      },
-      {
-        "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
-        "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
-        "source": "The Guardian",
-        "published": "2026-11-29T16:39:45.000Z",
-        "image": "https://i.guim.co.uk/img/media/a279bacb0acba91b9799d336d4e55cc473e6a803/317_0_2858_2287/master/2858.jpg?width=140&quality=85&auto=format&fit=max&s=f320372b632fc69af3f97c49ebba55c5",
-        "summary": "Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weather The chaotic Thanksgiving travel weekend headed toward a close"
-      },
-      {
-        "title": "Breaking down James Maddison’s ‘olympico’ goal in Spurs win over Sunderland - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2x2N3R6VzRsLVBIMHRRM256UzI2My1pOUI0Vm5HNmFjVV8tUURWd0NucGI2eUlvRUZscHJ0NHp3bEFaZ3JsMFNJSE15YVFSWVpaRnloS1dBS2VibUw2RDZEREpQRThQYm0tMlY0RlFiMFkzMVowYkktRE1ONm1YRHJiQ3dIUEc1X3BQRW12bXdCUQ?oc=5",
-        "source": "The New York Times",
-        "published": "2026-11-29T16:05:27.000Z",
-        "image": "",
-        "summary": "Breaking down James Maddison’s ‘olympico’ goal in Spurs win over Sunderland The New York Times"
+        "published": "2026-11-29T21:14:23.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0bf17d29dc2-1795944829.jpg?resize=1920%2C1440",
+        "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue."
       }
     ],
     "ai": [
+      {
+        "title": "Jensen Huang scheduled to testify before Congress this week",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+        "source": "The Verge",
+        "published": "2026-11-29T21:43:48.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of selec"
+      },
+      {
+        "title": "AI may not have a soul, but our encounters with it may transform ours | Letter",
+        "url": "https://www.theguardian.com/technology/2026/nov/29/ai-may-not-have-a-soul-but-our-encounters-with-it-may-transform-ours",
+        "source": "The Guardian",
+        "published": "2026-11-29T17:59:01.000Z",
+        "image": "https://i.guim.co.uk/img/media/faf3cca766516c61f1e1e4134fd8627146251067/254_0_4682_3744/master/4682.jpg?width=140&quality=85&auto=format&fit=max&s=28b1be4e662bee570e31555b3800946f",
+        "summary": "Rev Colin Fairweather responds to an article on the inner life of artificial intelligence Rev Kevin Deal is right to resist Silicon Valley’s tendency to measure human worth by prod"
+      },
       {
         "title": "This US small business hasn’t laid off anyone in over 75 years. Will AI break the streak? | Gene Marks",
         "url": "https://www.theguardian.com/global/commentisfree/2026/nov/29/gund-company-layoffs-ai",
@@ -156,22 +172,6 @@
         "published": "2026-11-28T17:09:41.000Z",
         "image": "https://i.guim.co.uk/img/media/53fa79a19abbefe201798e60613aa1864cc000e7/0_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=a7db4ce91794fea20a5cd3b0263dedc4",
         "summary": "Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved Belgian authorities have ordered Google to halt construction work on a la"
-      },
-      {
-        "title": "How Burnham’s 10-year plan can turn more happiness into higher growth",
-        "url": "https://www.theguardian.com/business/2026/nov/28/how-burnhams-10-year-plan-can-turn-more-happiness-into-higher-growth",
-        "source": "The Guardian",
-        "published": "2026-11-28T16:00:43.000Z",
-        "image": "https://i.guim.co.uk/img/media/1af99028027c11918e5e55c443acd02f43e28b82/429_0_4201_3361/master/4201.jpg?width=140&quality=85&auto=format&fit=max&s=b9bc323cae003dbf63d3dd2320700cf9",
-        "summary": "Solely targeting GDP is the road to ruin. A wider focus is needed, from better youth and mental health services to more apprenticeships When Andy Burnham publishes his 10-year plan"
-      },
-      {
-        "title": "‘I told it to never call me again’: AI bots wreak havoc with UK restaurant bookings",
-        "url": "https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse",
-        "source": "The Guardian",
-        "published": "2026-11-28T08:00:34.000Z",
-        "image": "https://i.guim.co.uk/img/media/8bc6323ce50cd4f0f889dd06738199072098a24d/530_0_5223_4180/master/5223.jpg?width=140&quality=85&auto=format&fit=max&s=329230a8f87826f26a67384e3474ff66",
-        "summary": "Meta claims its Muse assistant will make users’ lives easier, but business owners say AI is driving them to go analogue Restaurant owners are battling a horde of AI bots and return"
       }
     ],
     "fashion": [
@@ -179,7 +179,7 @@
         "title": "Victoria Beckham Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/victoria-beckham",
         "source": "Vogue",
-        "published": "2026-11-29T17:48:34.000Z",
+        "published": "2026-11-30T00:11:24.000Z",
         "image": "https://assets.vogue.com/photos/6b083211e4152c646ed98c60/master/pass/00001-victoria-beckham-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -187,68 +187,116 @@
         "title": "McQueen Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/alexander-mcqueen",
         "source": "Vogue",
-        "published": "2026-11-29T17:48:34.000Z",
+        "published": "2026-11-30T00:11:24.000Z",
         "image": "https://assets.vogue.com/photos/6b0708d4d35b5afde2e68468/master/pass/00001-alexander-mcqueen-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Raye Sings Alongside Sisters Amma & Absolutely in Slouchy Burgundy Boots at Macy’s Thanksgiving Day Parade 2026",
-        "url": "https://wwd.com/footwear-news/shoe-trends/raye-slouchy-burgundy-boots-macys-thanksgiving-day-parade-1239468549/",
+        "title": "Sufficient Levels of Transactions, Traffic Keep Retailers on Track for Holiday",
+        "url": "https://wwd.com/business-news/retail/black-friday-weekend-transactions-traffic-holiday-1239468163/",
         "source": "WWD",
-        "published": "2026-11-29T17:16:41.000Z",
+        "published": "2026-11-29T23:06:43.000Z",
         "image": "",
-        "summary": "Raye's Ralph Lauren look was paired with her fall-ready footwear."
+        "summary": "Consumers are more product informed and deal-driven than ever, driving gains at promotionally bent retail destinations and maintaining the positive mood for the season."
       },
       {
-        "title": "Oscar Ouyang Is Dressing Himself—and a New Generation of Dandies",
-        "url": "https://www.vogue.com/article/oscar-ouyang-is-dressing-himself-and-a-new-generation-of-dandies",
-        "source": "Vogue",
-        "published": "2026-11-29T16:56:48.000Z",
-        "image": "https://assets.vogue.com/photos/6b0c55d55809c20248b74476/master/pass/261011_OSCAR_OUYANG_01_SHOT_0209.jpg",
-        "summary": "With the launch of his online shop, the London-based designer is inviting a growing contingent of “Oscar boys and girls” to partake in his playful subversion of British heritage dr"
-      },
-      {
-        "title": "Mariah Carey Channels Old St. Nick in Three Festive Gucci Looks for Her Christmas Tour in Birmingham",
-        "url": "https://wwd.com/pop-culture/celebrity-news/mariah-carey-festive-gucci-gown-christmas-tour-1239468515/",
+        "title": "JoJo Wears Maximalist Winter Ensemble Complete with Farrago Thalia Boots to Macy’s Day Parade",
+        "url": "https://wwd.com/footwear-news/shoe-trends/jojo-winter-ensemble-farrago-thalia-boots-macys-day-parade-1239468756/",
         "source": "WWD",
-        "published": "2026-11-29T16:43:14.000Z",
+        "published": "2026-11-29T22:40:41.000Z",
         "image": "",
-        "summary": "Carey worked alongside a few stylists and the Italian designer brand to bring her tour ensembles to life."
+        "summary": "The singer’s bold boots fit well with her chunky faux fur coat layered over a striped dress."
       },
       {
-        "title": "All the Red-Carpet Looks From the 2026 Fashion Trust Arabia Awards",
-        "url": "https://www.harpersbazaar.com/celebrity/red-carpet-dresses/a74556714/all-the-red-carpet-looks-2026-fashion-trust-arabia-awards-photos/",
+        "title": "The Best Cyber Monday Sales to Shop Right Now",
+        "url": "https://www.harpersbazaar.com/fashion/trends/a74558090/best-cyber-monday-sales-deals-2026/",
         "source": "Harper's Bazaar",
-        "published": "2026-11-29T16:19:13.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/98f75117-112e-4ead-8607-82b5a8bbea8d.png",
-        "summary": "From Venus Williams to Salma Hayek to Lily James"
+        "published": "2026-11-29T22:10:37.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/a1d3e055-56ed-4094-b7be-979a606d19bb.jpg",
+        "summary": "A one-stop shop for the best fashion and beauty sales on the web"
       },
       {
-        "title": "The Best Dressed Stars of the Week Dialed Up the Razzle-Dazzle Factor",
-        "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-hoyeon-rihanna-keke-palmer",
-        "source": "Vogue",
-        "published": "2026-11-29T16:12:35.000Z",
-        "image": "https://assets.vogue.com/photos/6b0c4b9ccacae8d94d87dd08/master/pass/GettyImages-2306827747.jpg",
-        "summary": "Glitzy holiday style is in full swing—with lots of killer suits, great gowns, and sparkling diamond jewels."
-      },
-      {
-        "title": "Clémentine Vaughn Has Her ‘Cinderella Fantasy’ in Chloé at Le Bal des Débutantes",
-        "url": "https://www.vogue.com/article/clementine-vaughn-le-bal-des-debutantes-chloe-diary",
-        "source": "Vogue",
-        "published": "2026-11-29T15:55:04.000Z",
-        "image": "https://assets.vogue.com/photos/6b0c4735ed4d0ed82edda0fe/master/pass/261127_CHLOE_Shot04_0085.jpg",
-        "summary": "From raiding her mother Claudia Schiffer’s archive to interning at Chloé, the Parsons student has been cultivating her own sense of style. For her society debut in Paris, she turne"
-      },
-      {
-        "title": "Emma Corrin Plays Mannequin in Ornate Schiaparelli Jacket & Matching Mules at ‘Pride & Prejudice’ Immersive Experience",
-        "url": "https://wwd.com/pop-culture/celebrity-news/emma-corrin-schiaparelli-jacket-pride-prejudice-experience-1239468486/",
+        "title": "How to Watch Lifetime’s Lesbian Love Story, ‘A Firefighter’s Christmas Calendar,’ Streaming Online Free",
+        "url": "https://wwd.com/shop/shop-home/watch-firefighters-christmas-calendar-lifetime-movie-online-1239468720/",
         "source": "WWD",
-        "published": "2026-11-29T15:51:31.000Z",
+        "published": "2026-11-29T21:58:40.000Z",
         "image": "",
-        "summary": "The actress' look was taken straight off the brand's spring 2027 runway."
+        "summary": "The holiday film follows two women who end up saving the day -- and stealing each other's hearts."
+      },
+      {
+        "title": "Jennifer Lopez Teases Her Next Career Move",
+        "url": "https://www.harpersbazaar.com/celebrity/latest/a74557920/jennifer-lopez-teases-next-career-move-musical-movie-goals/",
+        "source": "Harper's Bazaar",
+        "published": "2026-11-29T21:42:53.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/3e110973-044f-4041-86cd-14009de4ad9b.jpeg",
+        "summary": "And it’s been a long time coming"
+      },
+      {
+        "title": "Sabrina Elba Wears Subtly Glamorous Schiaparelli Gown to the Fashion Trust Arabia Awards",
+        "url": "https://wwd.com/pop-culture/celebrity-news/sabrina-elba-schiaparelli-gown-fashion-trust-arabia-awards-1239468711/",
+        "source": "WWD",
+        "published": "2026-11-29T21:37:42.000Z",
+        "image": "",
+        "summary": "The long-sleeve, floor-length gown featured bunching and pleating to create sleek, structural movement."
+      },
+      {
+        "title": "Venus Williams Sports Regal White Poncho While Hosting the 2026 Fashion Trust Arabia Awards",
+        "url": "https://wwd.com/pop-culture/celebrity-news/venus-williams-white-poncho-fashion-trust-arabia-awards-1239468699/",
+        "source": "WWD",
+        "published": "2026-11-29T21:25:58.000Z",
+        "image": "",
+        "summary": "The tennis star appeared in a knit white poncho from Stéphane Rolland's Haute Couture Fall/Winter '26/'27 collection."
       }
     ],
     "markets": [
+      {
+        "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+        "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+        "source": "CNBC World",
+        "published": "2026-11-29T23:43:42.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108114154-1741710289993-gettyimages-2203965898-porzycki-starlink250311_npDzQ.jpeg?v=1741710333&w=1920&h=1080",
+        "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts."
+      },
+      {
+        "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+        "url": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+        "source": "CNBC World",
+        "published": "2026-11-29T23:03:44.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108296706-1777015790399-gettyimages-2195904316-TFSPI_28012025-4051.jpeg?v=1777016004&w=1920&h=1080",
+        "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027."
+      },
+      {
+        "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+        "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+        "source": "CNBC World",
+        "published": "2026-11-29T22:26:45.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108559840-1795691440117-gettyimages-2306294564-AFP_D8MK768.jpeg?v=1795991946&w=1920&h=1080",
+        "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end."
+      },
+      {
+        "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
+        "url": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+        "source": "CNBC World",
+        "published": "2026-11-29T19:55:37.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108560396-1795975674353-SOTR_Cropped.png?v=1795975807&w=1920&h=1080",
+        "summary": "The Thanksgiving holiday generated an estimated $217 million in ticket sales, one of the lowest hauls in modern cinematic history, according to Rentrak."
+      },
+      {
+        "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+        "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-11-29T19:15:00.000Z",
+        "image": "https://images.mktw.net/im-86538053",
+        "summary": "“My wife stopped working outside the home in 1970.”"
+      },
+      {
+        "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+        "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-11-29T19:00:00.000Z",
+        "image": "https://images.mktw.net/im-78896707",
+        "summary": "Doing nothing and maintaining an even temperament is often the work of gods."
+      },
       {
         "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
         "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
@@ -272,54 +320,6 @@
         "published": "2026-11-29T15:15:00.000Z",
         "image": "https://images.mktw.net/im-93318812",
         "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife lost her job in a medical billing company.”"
-      },
-      {
-        "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-        "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-29T15:00:00.000Z",
-        "image": "https://images.mktw.net/im-78896707",
-        "summary": "Doing nothing and maintaining an even temperament is often the work of gods."
-      },
-      {
-        "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-        "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-29T14:37:00.000Z",
-        "image": "https://images.mktw.net/im-71398430",
-        "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rules for downsizing."
-      },
-      {
-        "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-        "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-        "source": "CNBC World",
-        "published": "2026-11-29T14:28:45.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108560386-1795956889812-gettyimages-1258300595-YEMEN-HODEIDAH-DECAYING_SUPER_OIL_TANKER-UN_VESSEL-RESCUE_PREPARATION.jpeg?v=1795959062&w=1920&h=1080",
-        "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East."
-      },
-      {
-        "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
-        "url": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-29T14:00:00.000Z",
-        "image": "https://images.mktw.net/im-40700576",
-        "summary": "Stock-market rebounds tend to give way to lower lows if they happen while the Fed is raising interest rates."
-      },
-      {
-        "title": "My friends play ‘credit-card roulette’ to see who pays for dinner — but one ‘winner’ still Venmoed me afterward. Should I say something?",
-        "url": "https://www.marketwatch.com/story/my-friends-play-credit-card-roulette-to-see-who-pays-for-dinner-but-one-winner-still-venmoed-me-afterward-should-i-say-something-0a657eee?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-29T13:34:00.000Z",
-        "image": "https://images.mktw.net/im-71588524",
-        "summary": "‘I was stunned! I’ve lost my fair share, and won my fair share, and truly believe it all evens out over time.’"
-      },
-      {
-        "title": "How to spot online shopping scams like ‘bogus boutiques’ and AI-generated product images",
-        "url": "https://www.marketwatch.com/story/how-to-spot-bogus-boutiques-and-other-black-friday-shopping-scams-86cc182d?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-29T12:36:00.000Z",
-        "image": "https://images.mktw.net/im-85895280",
-        "summary": "AI tools have made it even easier for scammers to create fake storefronts and misleading product listings this holiday shopping season."
       }
     ]
   }
