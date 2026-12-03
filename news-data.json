@@ -1,325 +1,325 @@
 {
-  "generatedAt": "2026-12-02T15:07:59.740Z",
+  "generatedAt": "2026-12-03T17:18:32.882Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "South Africa police investigate after 122 bodies found in Cape Town",
-        "url": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+        "title": "UK man sexually assaulted and murdered 81-year-old in ‘brutal’ cocaine-fuelled attack",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/03/uk-man-sexually-assaulted-murdered-81-year-old-cocaine-cornwall",
+        "source": "The Guardian",
+        "published": "2026-12-03T17:03:52.000Z",
+        "image": "https://i.guim.co.uk/img/media/00468960b2c9700f11b7be1770517b85784d4e72/0_126_411_329/master/411.jpg?width=140&quality=85&auto=format&fit=max&s=458218a70af046617b01a5266db27fcc",
+        "summary": "Edward Holden convicted of killing retired postal worker Jenny Firth, who had Alzheimer’s, at her home in Cornwall A man sexually assaulted and murdered an 81-year-old woman at her"
+      },
+      {
+        "title": "‘Clear pattern of intensifying Russian malign activity across Europe,’ warns UK foreign secretary – Europe live",
+        "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-03T16:57:33.000Z",
+        "image": "https://i.guim.co.uk/img/media/0bcd5cd548bea22ef3c185b422e461113ccde41c/867_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=b37154f6ebc989c5d0b7815be4a0a5d4",
+        "summary": "Ed Miliband holds press conference with German counterpart Johann Wadephul following recent damage to their diplomatic buildings in Kyiv Elsewhere, the leaders of Spain’s People’s "
+      },
+      {
+        "title": "Jensen Huang says he believes Nvidia chips are smuggled as lawmakers grill CEO on national security issues – live",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-03T16:53:42.000Z",
+        "image": "https://i.guim.co.uk/img/media/cbc5149f8007796647af20f089c7fbe8a34aad9c/312_0_3345_2677/master/3345.jpg?width=140&quality=85&auto=format&fit=max&s=8f2043ab48fb4d14731ad086db6fc42a",
+        "summary": "Huang didn’t say which entities might be responsible for chip smuggling, but says it’s ‘important’ for Nvidia to work with US government to protect ‘national security across the en"
+      },
+      {
+        "title": "BBC licence fee could be cut by £30 under plans to make streaming viewers pay",
+        "url": "https://www.theguardian.com/media/2026/dec/03/bbc-licence-fee-cut-streaming-viewers-pay",
+        "source": "The Guardian",
+        "published": "2026-12-03T16:51:03.000Z",
+        "image": "https://i.guim.co.uk/img/media/01da8a36e15c04737c31a57dfc72e564d5b46b2d/847_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=9939f65608509a57fd1015051c5ec588",
+        "summary": "Possible reduction discussed amid growing unease in cabinet over plans to charge Netflix viewers Ministers have discussed cutting the BBC’s licence fee by as much as £30 as part of"
+      },
+      {
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-02T14:53:53.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg",
-        "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility."
+        "published": "2026-12-03T16:49:43.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+        "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv."
       },
       {
-        "title": "Baby dies of measles, marking fourth deadly case in Wisconsin this year",
-        "url": "https://www.theguardian.com/us-news/2026/dec/02/measles-death-wisconsin-baby",
-        "source": "The Guardian",
-        "published": "2026-12-02T14:47:06.000Z",
-        "image": "https://i.guim.co.uk/img/media/36ce7f09204a4780bba37a4a5dbd8e0bc2ce91dc/455_0_6551_5240/master/6551.jpg?width=140&quality=85&auto=format&fit=max&s=0301b6c0742818bd61f34607f3063a48",
-        "summary": "The death is the US state’s first reported fatality in decades from congenital measles, passed to infants before birth An infant in Wisconsin has died from congenital measles, mark"
-      },
-      {
-        "title": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
-        "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-02T14:45:00.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T112524Z_718924428_RC2HZOAI86NO_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796218528.jpg?resize=1920%2C1440",
-        "summary": "More than 20,000 flooded tents in Gaza camps highlight urgent humanitarian crisis as winter storm intensifies."
-      },
-      {
-        "title": "Second person tests positive for bird flu in Oregon as outbreak grows",
-        "url": "https://www.theguardian.com/us-news/2026/dec/02/bird-flu-h5n1-oregon-washington",
-        "source": "The Guardian",
-        "published": "2026-12-02T14:44:02.000Z",
-        "image": "https://i.guim.co.uk/img/media/da3c64bf00a71ffe0ec12a94b9b4eeb81e85ec30/1051_1016_2898_2319/master/2898.jpg?width=140&quality=85&auto=format&fit=max&s=ae7d05f7e3963c089ca18688aa87d513",
-        "summary": "Health officials make avian influenza a ‘top priority’ as second dairy worker exposed to sick cows contracts H5N1 A second person has tested positive for H5N1 bird flu in Oregon, a"
-      },
-      {
-        "title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – live",
-        "url": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-        "source": "The Guardian",
-        "published": "2026-12-02T14:43:50.000Z",
-        "image": "https://i.guim.co.uk/img/media/3a2c357619ca5facc276c656804087befb505435/617_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=ac8ffc77cc554e827169e5b0e771f873",
-        "summary": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of ‘wilful blindness’ Sign up for the Breaking News US email Howard Lutnick, the US commerce"
-      },
-      {
-        "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-        "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-        "source": "The Guardian",
-        "published": "2026-12-02T14:41:55.000Z",
-        "image": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=140&quality=85&auto=format&fit=max&s=d5e90b6b51697611391148a401f99b09",
-        "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Oh – interesting. US secretary of state Marco Rub"
-      },
-      {
-        "title": "Burnham accuses Badenoch of ranting, after she claims Labour’s education reforms ‘evil’ – UK politics live",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/02/kemi-badenoch-conservatives-andy-burnham-labour-ai-pmqs-uk-politics-latest-updates",
-        "source": "The Guardian",
-        "published": "2026-12-02T14:38:22.000Z",
-        "image": "https://i.guim.co.uk/img/media/c175c8f6b36b4ca4b8d116250d95d52fcf0d3a38/1032_0_6110_4891/master/6110.jpg?width=140&quality=85&auto=format&fit=max&s=25dee397917587800258c3921a493bcb",
-        "summary": "PM accuses the Conservatives of building a system ‘for some schools and some children, not all’ Ed Miliband , the foreign secretary, has announced that Britain will be the first Na"
-      },
-      {
-        "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-        "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+        "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+        "url": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-02T14:36:57.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
-        "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday."
+        "published": "2026-12-03T16:46:35.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e8/live/4f27e000-eee9-11f1-af3f-872a6c69bb08.jpg",
+        "summary": "A record 15,754 migrants reached Spain's Canary Islands by boat from West Africa in November, according to Spain's interior ministry."
       },
       {
-        "title": "2026 World Aquatics Swimming Championships: Claire Curzan, Van Mathias and U.S. mixed medley relay break world records on Day 2 - Yahoo Sports",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORTEweVAyeTlFbTBrRVlPMy1rSm9WNHFRbm9VV3RlYklReWU2RWJDb05ieExsU3F3N0xfOWU2SUhwczUtalJKUVlEQmozTnFKeGJYazlzaTBoTG9zS3Q0QnVZeGhlQnBTSF95aGVSbEs4OFBnM1dvN2dlaTdTelZIUVlWaXh3d1BwZFRPYjZRcFI2TWUtYjVtd1FDQVpGY0dsZ0lVUG1GenVxeDVWc2tpaDBOekFNZy1iVW5jSG9hTkFQVTlFRVNBZ2JfNW54TXlKWF8ydEVQYXBRNExPQThZSzl4cjg5VWJ0c29BZngwb1MwV0M1LV9BM1JhbVNhX01TUGJLVlp0LUtJeWln?oc=5",
-        "source": "Yahoo Sports",
-        "published": "2026-12-02T14:17:01.000Z",
-        "image": "",
-        "summary": "2026 World Aquatics Swimming Championships: Claire Curzan, Van Mathias and U.S. mixed medley relay break world records on Day 2 Yahoo Sports"
-      },
-      {
-        "title": "Remains found in Michigan home identified as 4 women who vanished about a decade ago",
-        "url": "https://www.theguardian.com/us-news/2026/dec/02/missing-michigan-women-found",
+        "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
+        "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
         "source": "The Guardian",
-        "published": "2026-12-02T14:16:18.000Z",
-        "image": "https://i.guim.co.uk/img/media/7b622ffcb234a598413a9655105e3d4b72f0cff8/529_70_1000_801/master/1000.jpg?width=140&quality=85&auto=format&fit=max&s=2c20f49de7248fef64f6e0ee0c240a09",
-        "summary": "‘We hope this brings a measure of peace and the certainty’ they are not forgotten, police say of the homicide victims Four bodies found in a house in Michigan were women who disapp"
+        "published": "2026-12-03T16:43:16.000Z",
+        "image": "https://i.guim.co.uk/img/media/9d56cacb036bddf0351234d35725473f9ef35d5a/538_0_4428_3542/master/4428.jpg?width=140&quality=85&auto=format&fit=max&s=0f7e1865c0ee380f7344e773d558692b",
+        "summary": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax A new household levy to fund the BBC is back on t"
       },
       {
-        "title": "Albania uses Israeli drones to curb protests",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-02T14:11:00.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Clean-Thumbnail-1796220472.png?resize=1920%2C1080&quality=80",
-        "summary": "Albanian police used Israeli drones to tear-gas people during massive anti-government demonstrations over the weekend."
+        "title": "Farage tells Zia Yusuf ‘I’m the boss’ after claim ex-Tories in Reform UK are banned from devising migration policy – UK politics live",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/03/uk-politics-latest-news-updates-labour-andy-burnham-bbc-licence-fee",
+        "source": "The Guardian",
+        "published": "2026-12-03T16:35:35.000Z",
+        "image": "https://i.guim.co.uk/img/media/6b74e62c3ca7e659f014b677beeca7a167233d31/0_0_6254_5003/master/6254.jpg?width=140&quality=85&auto=format&fit=max&s=005407cde49959ff47243313ec055abd",
+        "summary": "Reform leader rebukes his home affairs spokesman for having previous claim that former Tories were banned from policy decisions Nigel Farage , the Reform UK leader, and Zia Yusuf ,"
       },
       {
-        "title": "CAF Awards 2026 live: Winners, reactions and latest news",
-        "url": "https://www.aljazeera.com/sports/liveblog/2026/12/2/caf-awards-2026-live-winners-reactions-and-latest-news?traffic_source=rss",
+        "title": "What we know about the Senegal migrant boat tragedy",
+        "url": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published": "2026-12-03T16:26:47.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc10/live/336f42e0-ef39-11f1-99a1-253766e7ad8b.jpg",
+        "summary": "More than 100 people are feared to have died after an overcrowded boat carrying migrants from Senegal ran aground."
+      },
+      {
+        "title": "US Democrat flips Ohio house seat after 2,567 missing ballots discovered",
+        "url": "https://www.theguardian.com/us-news/2026/dec/03/ohio-democrat-fournier-schimmel-midterms",
+        "source": "The Guardian",
+        "published": "2026-12-03T16:26:31.000Z",
+        "image": "https://i.guim.co.uk/img/media/a64b72e4a9a22f9a85403866eb2884261ee5800b/567_0_3941_3152/master/3941.jpg?width=140&quality=85&auto=format&fit=max&s=44fb330682d90052cf0f4297ee2dbbf1",
+        "summary": "David Fournier overtakes Edward Schimmel by 312 votes after wife spots ballots absent from certified totals A Democrat has flipped an Ohio state house seat that had initially been "
+      },
+      {
+        "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+        "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
+        "source": "The Guardian",
+        "published": "2026-12-03T16:23:58.000Z",
+        "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=140&quality=85&auto=format&fit=max&s=582bbb1304fe5a3d907514023dc0f8e6",
+        "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have u"
+      },
+      {
+        "title": "Jerusalem Daily: Child drowns after heavy rain floods Gaza",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/jerusalem-daily-child-drowns-after-heavy-rain-floods-gaza?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-02T14:05:19.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/CAF-awards-trophy-AP24351817593357-1796207150.jpg?resize=1800%2C1200&quality=80",
-        "summary": "Follow our news and the winners' announcement from the 2026 CAF Awards ceremony in Lagos, Nigeria, at 18:00 GMT."
+        "published": "2026-12-03T16:18:50.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796314723.jpg?resize=1920%2C1080&quality=80",
+        "summary": "A five-year-old boy has drowned as heavy rains flood Gaza, leaving displaced Palestinians struggling to survive."
       }
     ],
     "ai": [
       {
-        "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
-        "url": "https://www.theguardian.com/technology/2026/dec/02/anthropic-encryption-ai",
-        "source": "The Guardian",
-        "published": "2026-12-02T15:00:34.000Z",
-        "image": "https://i.guim.co.uk/img/media/8a0d769431cb7ce2879e4546962f114adb300b30/616_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5163a3cc6242c4352aeb30745cfeada1",
-        "summary": "One of the company’s artificial intelligence models broke the process that protects sensitive online data Anthropic announced this week that one of the company’s artificial intelli"
-      },
-      {
-        "title": "OpenAI just dropped the cost of Dots by $80 a month",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+        "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
+        "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
         "source": "The Verge",
-        "published": "2026-12-02T14:30:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were f"
+        "published": "2026-12-03T16:24:27.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail gi"
       },
       {
-        "title": "Did Anthropic just break encryption? – podcast",
-        "url": "https://www.theguardian.com/science/audio/2026/dec/02/did-anthropic-just-break-encryption-podcast",
+        "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+        "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption",
         "source": "The Guardian",
-        "published": "2026-12-02T14:18:23.000Z",
-        "image": "https://i.guim.co.uk/img/media/9ba8cf463235bf00f881b27eb3f012d114c664bc/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=f3a463943266634fba5558c499517ff0",
-        "summary": "For days, rumours circulated that leading AI companies were sitting on a ‘bombshell’ revelation about encryption, the process that keeps sensitive electronic information safe from "
+        "published": "2026-12-03T16:23:58.000Z",
+        "image": "https://i.guim.co.uk/img/media/cd84e84cb193ca5850e35d152911808d374db96b/2862_238_3175_2538/master/3175.jpg?width=140&quality=85&auto=format&fit=max&s=582bbb1304fe5a3d907514023dc0f8e6",
+        "summary": "Tech firms issue statement urging adoption of post-quantum cryptography amid latest AI discoveries A coalition of US tech companies including Anthropic, Microsoft and OpenAI have u"
       },
       {
-        "title": "Google makes it easier to find your favorite websites in Search, Discover, and AI Mode",
-        "url": "https://www.theverge.com/tech/1048580/google-favorites-search-news-discover-ai-summaries",
+        "title": "What are the concerns about encryption and what secrets are at stake?",
+        "url": "https://www.theguardian.com/technology/2026/dec/03/encryption-ai-artificial-intelligence-secrets-cryptography",
+        "source": "The Guardian",
+        "published": "2026-12-03T16:05:57.000Z",
+        "image": "https://i.guim.co.uk/img/media/2a6682c949a3c80adbbd33f86bab404e2efb6901/875_0_6250_5000/master/6250.jpg?width=140&quality=85&auto=format&fit=max&s=f1f5e7361a979413b86b7a4519339bc3",
+        "summary": "AI advances are said to be weakening protections for sensitive information. Here is what you need to know US tech companies and security agencies on both sides of the Atlantic have"
+      },
+      {
+        "title": "Is the UK government prepared for an AI attack? – podcast",
+        "url": "https://www.theguardian.com/politics/audio/2026/dec/03/is-the-uk-government-prepared-for-an-ai-attack-podcast",
+        "source": "The Guardian",
+        "published": "2026-12-03T15:39:50.000Z",
+        "image": "https://i.guim.co.uk/img/media/302a68f27eaf0c9cfc7f66a0b341325ea65f90d2/877_0_6400_5120/master/6400.jpg?width=140&quality=85&auto=format&fit=max&s=418219f268e9fc7ad0c6f9ddfad0b862",
+        "summary": "Earlier this week, Andy Burnham seemed taken aback by the strength of the threat that AI posed after a cyber-attack on the Department for Work and Pensions. Speaking to MPs at the "
+      },
+      {
+        "title": "China proposes ‘emotions kill switch’ for robot companions",
+        "url": "https://www.theguardian.com/technology/2026/dec/03/china-proposes-emotions-kill-switch-for-robot-companions",
+        "source": "The Guardian",
+        "published": "2026-12-03T15:37:09.000Z",
+        "image": "https://i.guim.co.uk/img/media/7f3e75cd85a3afe0543d7eba1a4dad13a607c590/303_0_4962_3970/master/4962.jpg?width=140&quality=85&auto=format&fit=max&s=58a2333195db080e51bf556dd52a5481",
+        "summary": "Proposed new rules set boundaries around human-computer interactions, amid concerns about users becoming emotionally dependent China has proposed new ethical standards for humanoid"
+      },
+      {
+        "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+        "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
         "source": "The Verge",
-        "published": "2026-12-02T12:27:57.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Google-Search-Favorites.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Google is rolling out Search updates that aim to surface more of your preferred websites and help publishers see how often they're appearing in AI Search features. One of the chang"
+        "published": "2026-12-03T15:16:24.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK428_CRYPTO_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-"
       },
       {
-        "title": "Will Congress hunt Jensen Huang for sport?",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
+        "title": "No 10 says UK has ‘some of strongest defences in world’ after tech giants’ encryption warning; Bitcoin tumbles most in four years – as it happened",
+        "url": "https://www.theguardian.com/business/live/2026/dec/03/tech-advanced-encryption-asian-shares-ftse-100-record-high-thames-water-live-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-03T15:11:44.000Z",
+        "image": "https://i.guim.co.uk/img/media/b9e79a1c1cb6dd98541787bc1d832eed660d1de7/359_0_3588_2870/master/3588.jpg?width=140&quality=85&auto=format&fit=max&s=727fac13989c1540b12b3e2d517ac610",
+        "summary": "Andy Burnham says ‘we all need to be concerned’ about speed of AI, but not ‘alarmed’ This week, the National Security Agency told operators of national security systems to accelera"
+      },
+      {
+        "title": "The head of Zocdoc is preparing for a world without websites",
+        "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
         "source": "The Verge",
-        "published": "2026-12-02T12:00:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "It strikes me as strategically quite stupid for Silicon Valley to have decided to pursue the \"Great Man\" theory of company value via Jensen Huang, but if nothing else I suppose it "
+        "published": "2026-12-03T15:00:00.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/DCD-Oliver-Kharraz.png?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back"
       },
       {
-        "title": "‘A line in the sand’: how Andy Burnham woke up to AI risks",
-        "url": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
+        "title": "Sorry, what? The Alanis Morissette who wrote the emotionally electric Jagged Little Pill now chooses emotionless AI? | Rebecca Shaw",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/04/alanis-morissette-who-wrote-jagged-little-pill-chooses-emotionless-ai",
         "source": "The Guardian",
-        "published": "2026-12-02T07:00:26.000Z",
-        "image": "https://i.guim.co.uk/img/media/016eda39acd19b6d3f8aa1b91a65aea7f5a66050/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=a2ade3ebd230341c70363ee6b714959f",
-        "summary": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls Andy Burnham looked spooked on Monday as he told MPs the moment had come"
-      },
-      {
-        "title": "NHS patients in England to be offered AI test that can predict heart attacks a decade in advance",
-        "url": "https://www.theguardian.com/society/2026/dec/02/nhs-patients-england-ai-test-predict-heart-attack-risk",
-        "source": "The Guardian",
-        "published": "2026-12-02T06:00:25.000Z",
-        "image": "https://i.guim.co.uk/img/media/c06b060516c0fdcc85726fec881e0dedec4c66f8/907_0_6139_4912/master/6139.jpg?width=140&quality=85&auto=format&fit=max&s=a75fefb4e9151d75ffd72fc74529a216",
-        "summary": "World-first technology that detects hidden signs of inflammation in coronary arteries could help prevent thousands of deaths Thousands of patients in England are to be offered a wo"
-      },
-      {
-        "title": "US parents sue Google to ‘eliminate’ Gemini AI technology from schools",
-        "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools",
-        "source": "The Guardian",
-        "published": "2026-12-02T02:38:36.000Z",
-        "image": "https://i.guim.co.uk/img/media/43b416aaef7cf351570f1128d7dc7e44a61edb82/643_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=14160f7047c46ef6de088803d0bbca34",
-        "summary": "Federal, class-action suit from parents across eight states seeks no financial damages and calls for an investigation Google is facing a growing backlash over its push to embed art"
-      },
-      {
-        "title": "Smuggling, leasing and stockpiling: how China sneaks in banned AI chips – and why it still needs them",
-        "url": "https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls",
-        "source": "The Guardian",
-        "published": "2026-12-02T00:50:46.000Z",
-        "image": "https://i.guim.co.uk/img/media/2d01531998ca08e35da82bb5f77f08cec9d329f2/375_0_3750_3000/master/3750.jpg?width=140&quality=85&auto=format&fit=max&s=1b62d372f702dfc7a7e1ce16baa75aa9",
-        "summary": "Allegations Nvidia’s chips have been continually diverted to China have rocked the AI industry and sent global stock markets reeling On Tuesday Jensen Huang, the CEO of Nvidia, tes"
+        "published": "2026-12-03T14:00:18.000Z",
+        "image": "https://i.guim.co.uk/img/media/f292c12f4acb548b04b030c4ce8f4102586bcc28/500_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=210b567019e35bad823f1ba701af5cca",
+        "summary": "To a closeted lesbian in grade 9, Alanis was bold, incisive and genuine. Decades later, I’m watching her endorse a technology that parrots human expression It feels like each week "
       }
     ],
     "fashion": [
       {
-        "title": "Diesel Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/diesel",
+        "title": "Veronica Beard Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/veronica-beard",
         "source": "Vogue",
-        "published": "2026-12-02T15:06:52.000Z",
-        "image": "https://assets.vogue.com/photos/6b055c87abaa8169b6e0cb47/master/pass/00001-diesel-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-03T17:17:48.000Z",
+        "image": "https://assets.vogue.com/photos/6b1140772fe8401c7b8f5732/master/pass/00001-veronica-beard-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Kenzo Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/kenzo",
+        "title": "Cinq à Sept Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/cinq-a-sept",
         "source": "Vogue",
-        "published": "2026-12-02T15:06:51.000Z",
-        "image": "https://assets.vogue.com/photos/6afd78d7123eb47d3be92945/master/pass/00001-kenzo-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-03T17:17:48.000Z",
+        "image": "https://assets.vogue.com/photos/6b118cf7f5a7f355b11086b3/master/pass/00001-cinq-a-sept-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "MM6 Maison Margiela Pre-Fall 2027 Menswear",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027-menswear/mm6-maison-martin-margiela",
+        "title": "Lanvin Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/lanvin",
         "source": "Vogue",
-        "published": "2026-12-02T15:06:51.000Z",
-        "image": "https://assets.vogue.com/photos/6b094ebb24d392399996ac07/master/pass/00002-mm6-maison-margiela-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-03T17:17:48.000Z",
+        "image": "https://assets.vogue.com/photos/6b1030bf183ea53be6f07de2/master/pass/00001-lanvin-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "MM6 Maison Margiela Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/mm6-maison-martin-margiela",
+        "title": "Etro Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/etro",
         "source": "Vogue",
-        "published": "2026-12-02T15:06:51.000Z",
-        "image": "https://assets.vogue.com/photos/6b0949dcfb9f17ed92f85993/master/pass/00001-mm6-maison-margiela-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-03T17:17:48.000Z",
+        "image": "https://assets.vogue.com/photos/6b0d5648883f71c5ab2620b7/master/pass/00001-etro-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "On Britney Spears’s 45th Birthday, Paris, Miley, Tinashe, and Sofia Coppola Celebrate the Pop Icon In a New Zine",
-        "url": "https://www.harpersbazaar.com/culture/art-books-music/a74579388/britney-spears-45th-birthday-zine/",
-        "source": "Harper's Bazaar",
-        "published": "2026-12-02T15:04:37.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/303b6335-48a4-445d-8434-c841ba1af033.jpg",
-        "summary": "Britney: The Forever Zine features never-before-seen photos featured on a new merch collection designed by Humberto Leon"
+        "title": "Erdem Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/erdem",
+        "source": "Vogue",
+        "published": "2026-12-03T17:17:48.000Z",
+        "image": "https://assets.vogue.com/photos/6b112d9b447818f7941ac41c/master/pass/00001-erdem-pre-fall-2027-credit-brand.jpg",
+        "summary": ""
       },
       {
-        "title": "EssilorLuxottica Acquires Storied Italian Plastics Manufacturer Mazzuchelli 1849",
-        "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-plastics-manufacturer-mazzuchelli-1849-1239475059/",
+        "title": "Alberta Ferretti Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/alberta-ferretti",
+        "source": "Vogue",
+        "published": "2026-12-03T17:17:48.000Z",
+        "image": "https://assets.vogue.com/photos/6b06d188e4152c646ed96889/master/pass/00001-alberta-ferretti-pre-fall-2027-credit-brand.jpg",
+        "summary": ""
+      },
+      {
+        "title": "La DoubleJ Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/la-doublej",
+        "source": "Vogue",
+        "published": "2026-12-03T17:17:48.000Z",
+        "image": "https://assets.vogue.com/photos/6b0edf0f00f1f89e7f586d17/master/pass/00001-la-doublej-pre-fall-2027-credit-brand.jpg",
+        "summary": ""
+      },
+      {
+        "title": "Zendaya’s Moody Mullet and Florence Pugh’s Swooping Updo Were the Stars of the ‘Dune: Part Three’ Premiere",
+        "url": "https://wwd.com/pop-culture/celebrity-news/zendaya-mullet-florence-pugh-updo-dune-part-three-premiere-1239477986/",
         "source": "WWD",
-        "published": "2026-12-02T15:04:22.000Z",
+        "published": "2026-12-03T17:07:46.000Z",
         "image": "",
-        "summary": "The acquisition strengthens the eyewear giant’s integrated supply chain."
+        "summary": "The two were joined by costars Timothée Chalamet, Anya Taylor-Joy and more at the TCL Chinese Theatre in Los Angeles on Wednesday."
       },
       {
-        "title": "“The Way I Shop Is Insane”: Kim Kardashian Spills Her Fashion Secrets",
-        "url": "https://www.harpersbazaar.com/fashion/designers/a74579056/kim-kardashian-the-good-buy/",
-        "source": "Harper's Bazaar",
-        "published": "2026-12-02T15:02:49.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/fdb9fa22-b7a7-4306-876d-67db266f5f6b.jpg",
-        "summary": "The star joined Harper’s Bazaar ’s The Good Buy to talk about swapping clothes with her sisters, her lucky cross pendant, and the pieces she might auction off one day"
-      },
-      {
-        "title": "Sunscreen Brand Vacation and Club Med Team Up for Leisurewear Capsule Collection",
-        "url": "https://wwd.com/pop-culture/new-fashion-releases/vacation-sunscreen-club-med-leisurewear-capsule-collection-1239474303/",
+        "title": "Made by Her: How US Group Is Turning Denim into a Canvas for Pakistani Craft",
+        "url": "https://wwd.com/sourcing-journal/sj-denim/made-by-her-us-group-denim-pakistani-craft-1239476887/",
         "source": "WWD",
-        "published": "2026-12-02T15:00:00.000Z",
+        "published": "2026-12-03T17:00:00.000Z",
         "image": "",
-        "summary": "Designed for \"comfort and style,\" the 10-piece collection drops on the Vacation website on Wednesday."
-      },
-      {
-        "title": "Vogue Runway’s 2026 Year in Fashion Poll: Blazymania, Celine-Fiends, Vintage Shopping, Chaos and Joy",
-        "url": "https://www.vogue.com/article/vogue-runways-2026-year-in-fashion-poll-blazymania-celine-fiends-vintage-shopping-chaos-and-joy",
-        "source": "Vogue",
-        "published": "2026-12-02T15:00:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b0dc05caf3456b9058a21e0/master/pass/Polls_Compressed_small%20(1).gif",
-        "summary": "Our fourth-annual poll revealed who industry insiders think is steering fashion conversation today."
+        "summary": "Made by Her brings together traditional craftsmanship and contemporary denim, giving Pakistani craft a place on the global fashion stage."
       }
     ],
     "markets": [
       {
-        "title": "Berkshire Hathaway’s stock falls — why Buffett thought it would actually rise after his passing",
-        "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+        "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
+        "url": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
+        "source": "CNBC World",
+        "published": "2026-12-03T17:15:25.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108562510-1796224305957-gettyimages-2306005567-20261014-a7401226.jpeg?v=1796224313&w=1920&h=1080",
+        "summary": "Despite a Wall Street slump, the maker of a glove-wearing robot raised $500 million from three billionaire family offices."
+      },
+      {
+        "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
+        "url": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-02T15:06:00.000Z",
-        "image": "https://images.mktw.net/im-97341072",
-        "summary": "Buffett said once he thought the stock would rise after he passed, because investors would start speculating about a potential breakup of the company."
+        "published": "2026-12-03T17:15:00.000Z",
+        "image": "https://images.mktw.net/im-47129320",
+        "summary": "“My costs last year came to $3,000, and they went straight onto my credit card.”"
       },
       {
-        "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+        "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+        "url": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
         "source": "CNBC World",
-        "published": "2026-12-02T14:53:41.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108561444-1796132763325-108561444-1796132600591-gettyimages-2307680307-kbd15747_s41hkdxi.jpg?v=1796134471&w=1920&h=1080",
-        "summary": "In remarks ahead of the hearing, Huang said Nvidia had not sold restricted chips to \"any customer it believed was diverting or would divert chips to China.\""
+        "published": "2026-12-03T17:12:30.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108356356-1788182025660-gettyimages-2267901553-CANADA_AUTO_SHOW.jpeg?v=1789776138&w=1920&h=1080",
+        "summary": "The RAV4 is a crucial product for the Japanese automaker and has been among the bestselling vehicles in the U.S. for a decade but sales have fallen in 2026."
       },
       {
-        "title": "Tributes pour in for famed investor Warren Buffett, the ‘Oracle of Omaha’ who dies aged 96 – business live",
-        "url": "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates",
-        "source": "The Guardian",
-        "published": "2026-12-02T14:49:52.000Z",
-        "image": "https://i.guim.co.uk/img/media/fe055a42694514d6064348dbea81583f1ed37748/138_0_3399_2719/master/3399.jpg?width=140&quality=85&auto=format&fit=max&s=4def2af73ade2f05378034e32b3bddb7",
-        "summary": "Politicians, business titans and philanthropists express deep respect for Buffett, described as a ‘voice of calm’ when other investors were panicking Go long and don’t bet your hou"
-      },
-      {
-        "title": "Macy's stock drops despite six straight quarters of comparable sales growth",
-        "url": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-        "source": "CNBC World",
-        "published": "2026-12-02T14:47:50.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108561775-1796154389448-108561775-1796154267764-gettyimages-2307560768-macysincnysemthirdquarterearningsreport0011.jpg?v=1796154397&w=1920&h=1080",
-        "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement."
-      },
-      {
-        "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-        "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-        "source": "CNBC World",
-        "published": "2026-12-02T14:47:09.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108562063-1796176416309-gettyimages-2307261499-AFP_D98A9H7.jpeg?v=1796181788&w=1920&h=1080",
-        "summary": "\"We need to know if Nvidia broke export control laws ... and if the administration turned a blind eye,\" said Rep. Ro Khanna after Huang's testimony."
-      },
-      {
-        "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-        "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+        "title": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+        "url": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-02T14:43:00.000Z",
-        "image": "https://images.mktw.net/im-32889412",
-        "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032."
+        "published": "2026-12-03T16:54:00.000Z",
+        "image": "https://images.mktw.net/im-57609641",
+        "summary": "The largest part of the U.S. economy grew in November at the fastest pace in nine months due to a flush of new orders, but the high cost of supplies and scattered shortages acted a"
       },
       {
-        "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-        "url": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-        "source": "CNBC World",
-        "published": "2026-12-02T14:40:14.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108562246-1796202272201-gettyimages-2307802889-ohv_7359_ehiitmkn.jpeg?v=1796205954&w=1920&h=1080",
-        "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls."
+        "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+        "url": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+        "source": "CNBC Markets",
+        "published": "2026-12-03T16:51:57.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108184328-1754934160177-gettyimages-2207845202-20090101250404-99-437465.jpeg?v=1796315353&w=1920&h=1080",
+        "summary": "Gold rallied Thursday as bitcoin slid once investors weighed fresh warnings regarding security risks surrounding encryption systems."
       },
       {
-        "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-        "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+        "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
         "source": "CNBC World",
-        "published": "2026-12-02T14:39:48.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108562447-1796220352983-108562447-1796220292436-gettyimages-2307294696-NVIDIA_CONGRESS.jpg?v=1796220359&w=1920&h=1080",
-        "summary": "Congress continues its investigation into Nvidia and CEO Jensen Huang, as the company's general counsel Tim Teter answers questions from House members."
+        "published": "2026-12-03T16:47:06.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108408835-1791987962972-gettyimages-2297261280-TRUMP_AMERICAGOV.jpeg?v=1791987994&w=1920&h=1080",
+        "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber."
       },
       {
-        "title": "Warren Buffett: 3 investing lessons I learned from covering the 'Oracle of Omaha'",
-        "url": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-dead-investing-lessons.html",
+        "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+        "url": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
         "source": "CNBC World",
-        "published": "2026-12-02T14:23:15.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108561975-17961675652026-12-01t232319z_919321280_rc2bzoanll73_rtrmadp_0_people-warren-buffett.jpeg?v=1796167605&w=1920&h=1080",
-        "summary": "The longtime chairman and CEO of Berkshire Hathaway was the one person whose wisdom our readers couldn't get enough of."
+        "published": "2026-12-03T16:44:25.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108471082-1793218589052-108471082-1793137958265-gettyimages-2300588268-AFP_D3UD8G4.jpeg?v=1795884525&w=1920&h=1080",
+        "summary": "Corporate employees across the economy should expect more frequent buyout offers as AI rebalances workforce economics. Microsoft is leading the way."
+      },
+      {
+        "title": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
+        "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-03T16:40:00.000Z",
+        "image": "https://images.mktw.net/im-94921694",
+        "summary": "The world’s largest cryptocurrency was getting hammered on Thursday after titans of the artificial-intelligence world warned that AI’s rapid advancement could leave bitcoin vulnera"
+      },
+      {
+        "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+        "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+        "source": "CNBC World",
+        "published": "2026-12-03T16:33:16.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108560243-1795801488919-gettyimages-2306576726-dsc04391.jpeg?v=1796147651&w=1920&h=1080",
+        "summary": "Data from Black Friday shows that AI agent purchases accounted for just \"a sliver\" of total sales."
       }
     ]
   }
