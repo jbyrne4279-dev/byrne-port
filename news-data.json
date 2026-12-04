@@ -1,325 +1,325 @@
 {
-  "generatedAt": "2026-12-04T09:41:18.076Z",
+  "generatedAt": "2026-12-04T20:51:14.834Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
-        "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
+        "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+        "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-04T20:33:25.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1313bd56e69-1796412349.jpg?resize=1920%2C1440",
+        "summary": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum."
+      },
+      {
+        "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+        "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-04T20:29:29.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b131a06-1796413958.jpg?resize=1920%2C1440",
+        "summary": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case."
+      },
+      {
+        "title": "Trump says order allowing Kennedy Center to close for two-year renovation is ‘a big win’ – US politics live",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/04/donald-trump-jensen-huang-nvidia-technology-chips-white-house-latest-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-04T20:25:55.000Z",
+        "image": "https://i.guim.co.uk/img/media/3da7b5df81965e5d2d2c1450d360acdb62418cda/651_0_6983_5587/master/6983.jpg?width=140&quality=85&auto=format&fit=max&s=95eb4629fa0d6ce957af37709390eabe",
+        "summary": "President says renovations will only begin once administration and others involved ‘are given recognition’ but judge upheld earlier injunction blocking adding Trump’s name Huang Se"
+      },
+      {
+        "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+        "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-04T20:21:51.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796414953.jpg?resize=1920%2C1080&quality=80",
+        "summary": "Intense negotiations to form a coalition government continue."
+      },
+      {
+        "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+        "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-04T20:19:52.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b130e9cb8-1796411036.jpg?resize=1920%2C1440",
+        "summary": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027."
+      },
+      {
+        "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+        "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-04T09:35:40.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee7a/live/ef82a0e0-efc4-11f1-a716-1bf9cf1a0445.jpg",
-        "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco."
+        "published": "2026-12-04T20:13:49.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
+        "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family."
       },
       {
-        "title": "Record rainfall in California triggers widespread flooding and mudslides",
-        "url": "https://www.theguardian.com/environment/2026/dec/04/record-rainfall-california-flooding-mudslides",
-        "source": "The Guardian",
-        "published": "2026-12-04T09:32:55.000Z",
-        "image": "https://i.guim.co.uk/img/media/6d1201a6c8d64fa4e0fcfb85d99409966c485e54/531_0_4267_3413/master/4267.jpg?width=140&quality=85&auto=format&fit=max&s=5d4c666fc7dc29c29f33ef6fa146aa0a",
-        "summary": "Some places receive up to 25cm of rain in 24 hours as US state feels impact of powerful low-pressure system At the start of this week, parts of California experienced significant f"
-      },
-      {
-        "title": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
-        "url": "https://www.aljazeera.com/sports/2026/12/4/blazers-rally-from-18-down-to-beat-jazz-in-nba-heat-and-cavaliers-also-win?traffic_source=rss",
+        "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+        "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-04T09:32:36.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2308181486-1796372209.jpg?resize=1200%2C675",
-        "summary": "Portland Trail Blazers beat Utah Jazz 118-109 in NBA as Deni Avdija shines. Miami Heat and Cleveland Cavaliers also win."
+        "published": "2026-12-04T20:05:19.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12c35f-1796391775.jpg?resize=1920%2C1440",
+        "summary": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US."
       },
       {
-        "title": "UK foreign secretary says Russia’s claims over ‘fake phone call’ are ‘ridiculous nonsense’ – Europe live",
-        "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates",
-        "source": "The Guardian",
-        "published": "2026-12-04T09:24:27.000Z",
-        "image": "https://i.guim.co.uk/img/media/7b9b501d9e626b963f7cc9b205c92269cfdad0e8/608_0_6361_5087/master/6361.jpg?width=140&quality=85&auto=format&fit=max&s=ab7e036e4db37a17ac7e34ce4574f4bc",
-        "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Meanwhile, five ⁠people died ⁠in ​an incident that sparke"
-      },
-      {
-        "title": "Philippine VP Sara Duterte testifies at impeachment trial",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-04T09:23:45.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796375776.jpg?resize=1920%2C1080&quality=80",
-        "summary": "Protesters gathered outside the Senate demanding Philippine Vice President's conviction."
-      },
-      {
-        "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-        "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+        "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+        "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-04T09:21:24.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d797/live/d1c5b040-efbc-11f1-a716-1bf9cf1a0445.jpg",
-        "summary": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern."
+        "published": "2026-12-04T20:03:12.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/138a/live/c34ae4b0-f019-11f1-9198-bb1a645c2481.jpg",
+        "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy."
       },
       {
-        "title": "UK to allow some countries fewer than 1,500 places on EU youth mobility scheme",
-        "url": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
+        "title": "Burnham delays water industry bill after demanding route to public ownership",
+        "url": "https://www.theguardian.com/business/2026/dec/04/burnham-delays-water-industry-bill-after-demanding-route-to-public-ownership",
         "source": "The Guardian",
-        "published": "2026-12-04T09:12:47.000Z",
-        "image": "https://i.guim.co.uk/img/media/b3ffef8f87b9a4229c9773f0b8478b386b68e72c/385_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=acf9407a292bcf83095a4384826e0e33",
-        "summary": "Exclusive: Only 15,000 young people from France to come to Britain under scheme – and just 1,400 from Bulgaria UK politics live – latest updates Europe live – latest updates Fewer "
+        "published": "2026-12-04T19:37:56.000Z",
+        "image": "https://i.guim.co.uk/img/media/e72b412ab0e0948a85b428302ae4f74aaaf813bb/143_0_2025_1620/master/2025.jpg?width=140&quality=85&auto=format&fit=max&s=f546c41144fe9a91e0dd2f11a8087ee7",
+        "summary": "Exclusive: PM demands more radical version of legislation that will reshape regulation in England and Wales and make it easier to take control of failing firms Ministers have delay"
       },
       {
-        "title": "Man rescued from railway tracks seconds before train passes in Vietnam",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss",
+        "title": "Pakistani female squash star: ‘Turn your deafness into a strength’",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-04T09:09:47.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796375339.jpg?resize=1920%2C1080&quality=80",
-        "summary": "A man in Vietnam risked his life to pull an unconscious motorcyclist from railway tracks seconds before a train passed."
+        "published": "2026-12-04T19:34:49.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796412779.jpg?resize=1920%2C1080&quality=80",
+        "summary": "Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back."
       },
       {
-        "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-        "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+        "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
+        "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-04T09:09:16.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1266a391fe1-1796368035.jpg?resize=1920%2C1440",
-        "summary": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas."
+        "published": "2026-12-04T19:28:06.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2305413900-1796407540.jpg?resize=1920%2C1440",
+        "summary": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn."
       },
       {
-        "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+        "title": "Chinese Princeton student ordered to be released from ICE detention facility",
+        "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release",
         "source": "The Guardian",
-        "published": "2026-12-04T09:02:39.000Z",
-        "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=140&quality=85&auto=format&fit=max&s=35c39a2ed5a4718460b819de51af248d",
-        "summary": "Firm, which has struggled to increase sales since September, under pressure before potential flotation Business live – latest updates OpenAI is missing its internal revenue targets"
-      },
-      {
-        "title": "Five staff killed in fire ‘incident’ at Russian nuclear research centre",
-        "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-04T08:54:56.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-15T084333Z_1290572051_RC24CHAQ6SER_RTRMADP_3_RUSSIA-ENERGY-1796374611.jpg?resize=1920%2C1440",
-        "summary": "Emergency services say radiation levels are within normal range after incident."
-      },
-      {
-        "title": "Russian nuclear research centre reports incident with ‘serious consequences’",
-        "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident",
-        "source": "The Guardian",
-        "published": "2026-12-04T08:46:49.000Z",
-        "image": "https://i.guim.co.uk/img/media/8af18a1211c1e28872163b467da5d17ff125ba4c/519_0_4371_3497/master/4371.jpg?width=140&quality=85&auto=format&fit=max&s=da8c26ce262d66f111eec1762963af0f",
-        "summary": "Facility in Nizhny Novgorod region says emergency incident poses no danger to the environment or public A serious emergency incident occurred on Thursday evening ⁠at Russia’s ⁠nucl"
+        "published": "2026-12-04T19:25:01.000Z",
+        "image": "https://i.guim.co.uk/img/media/ad14d93459ddc83320b32b34e7e9d5ae0968f250/308_0_3334_2667/master/3334.jpg?width=140&quality=85&auto=format&fit=max&s=e239303ed83eb690466073c4c7ae9428",
+        "summary": "A district judge ruled that Eva Yi Xie, who was detained at DC airport two weeks ago, to be freed A Chinese neuroscience researcher at Princeton University has been released from a"
       }
     ],
     "ai": [
       {
-        "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
-        "source": "The Guardian",
-        "published": "2026-12-04T09:02:39.000Z",
-        "image": "https://i.guim.co.uk/img/media/afa227f056660d072021f84c9ba658f3100733f4/441_141_2662_2131/master/2662.jpg?width=140&quality=85&auto=format&fit=max&s=35c39a2ed5a4718460b819de51af248d",
-        "summary": "Firm, which has struggled to increase sales since September, under pressure before potential flotation Business live – latest updates OpenAI is missing its internal revenue targets"
-      },
-      {
-        "title": "Plans for 140 datacentres in UK could see sector consume half country’s 2025 electricity use",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/04/rush-build-140-uk-datacentres-derail-net-zero-goals",
-        "source": "The Guardian",
-        "published": "2026-12-04T07:00:38.000Z",
-        "image": "https://i.guim.co.uk/img/media/d84a6bf908db0c0abc5013ac73fb7b4a7918c7c2/385_0_4819_3854/master/4819.jpg?width=140&quality=85&auto=format&fit=max&s=522302f51ca9e5069f1720088ad69ce0",
-        "summary": "The UK’s datacentre pipeline is the biggest in Europe and could consume 153TWh of electricity each year, analysis finds Plans to build 140 datacentres in the UK could leave the sec"
-      },
-      {
-        "title": "Trump seems more than willing to hand control to the Huang gang",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/trump-huang-nvidia-power",
-        "source": "The Guardian",
-        "published": "2026-12-04T07:00:37.000Z",
-        "image": "https://i.guim.co.uk/img/media/2d3832750b4e0b3435ab9c1da113cb94cdd8b8cf/253_0_3293_2633/master/3293.jpg?width=140&quality=85&auto=format&fit=max&s=afab7a805ce8671e9f7c2bf8858fb64b",
-        "summary": "The president has no problem with the Nvidia CEO – just another unelected billionaire with control over our future There were several weighty reasons for Donald Trump to demand the"
-      },
-      {
-        "title": "Silicon Valley, is this your king?",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
         "source": "The Verge",
-        "published": "2026-12-03T23:15:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was"
+        "published": "2026-12-04T18:45:03.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told re"
       },
       {
-        "title": "Rumors of the encryption AI apocalypse keep coming",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-        "source": "The Verge",
-        "published": "2026-12-03T22:59:14.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular"
-      },
-      {
-        "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-        "source": "The Verge",
-        "published": "2026-12-03T20:22:46.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human "
-      },
-      {
-        "title": "Has AI cracked encryption? - The Latest",
-        "url": "https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest",
+        "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
         "source": "The Guardian",
-        "published": "2026-12-03T18:33:23.000Z",
-        "image": "https://i.guim.co.uk/img/media/feb55202ad76bc2a8266dfe3008a8212d042508d/1925_0_4375_3500/master/4375.jpg?width=140&quality=85&auto=format&fit=max&s=f2ae1af45447a1d51c215a7cb30ae1fb",
-        "summary": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank ac"
+        "published": "2026-12-04T18:12:21.000Z",
+        "image": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=140&quality=85&auto=format&fit=max&s=c11c9babdd91aa1441e2e423d51c818e",
+        "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conferenc"
       },
       {
-        "title": "Google has a new game-making tool for ‘co-creation’ with AI",
-        "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-        "source": "The Verge",
-        "published": "2026-12-03T18:00:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini "
-      },
-      {
-        "title": "‘No longer a drill’: has AI cracked encryption? – The Latest",
-        "url": "https://www.theguardian.com/news/audio/2026/dec/03/no-longer-a-drill-has-ai-cracked-encryption-the-latest",
+        "title": "AI and the power to transform society",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
         "source": "The Guardian",
-        "published": "2026-12-03T17:48:00.000Z",
-        "image": "https://i.guim.co.uk/img/media/feb55202ad76bc2a8266dfe3008a8212d042508d/1925_0_4375_3500/master/4375.jpg?width=140&quality=85&auto=format&fit=max&s=f2ae1af45447a1d51c215a7cb30ae1fb",
-        "summary": "Tech companies and governments are warning that AI breakthroughs could pose a serious threat to the encryption systems that protect sensitive information such as passwords, bank ac"
+        "published": "2026-12-04T17:30:44.000Z",
+        "image": "https://i.guim.co.uk/img/media/43cd2c27bfe407c0fc63aad353b724a994d369a6/413_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a6122d6ecf1ec4981b299109abe80d22",
+        "summary": "Phil Godsiff and Cathy Mulligan say solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from Lewis M"
+      },
+      {
+        "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
+        "source": "The Guardian",
+        "published": "2026-12-04T17:12:59.000Z",
+        "image": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=140&quality=85&auto=format&fit=max&s=7f778f65270b6d667e6d0a4ede924ef9",
+        "summary": "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-y"
+      },
+      {
+        "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
+        "source": "The Guardian",
+        "published": "2026-12-04T16:45:03.000Z",
+        "image": "https://i.guim.co.uk/img/media/860c93dd8990b1664b009a85f905582f6a677106/126_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3b1dce4aa8b2e0abb61b1bc1bab02f3e",
+        "summary": "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity As marketing strategies go, it’s certai"
+      },
+      {
+        "title": "Martin Rowson on Trump and AI – cartoon",
+        "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
+        "source": "The Guardian",
+        "published": "2026-12-04T15:35:37.000Z",
+        "image": "https://i.guim.co.uk/img/media/406fb99baaf802b1977c7d71b7bbec5d91f08492/0_6_4127_3301/master/4127.jpg?width=140&quality=85&auto=format&fit=max&s=fe471864e59c8050c08b2c0f7e97d687",
+        "summary": "Continue reading..."
+      },
+      {
+        "title": "From global regulation to ‘kill switch’: five ways the world could rein in AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/04/ai-protests-global-regulation-kill-switch",
+        "source": "The Guardian",
+        "published": "2026-12-04T14:47:55.000Z",
+        "image": "https://i.guim.co.uk/img/media/526c6b45bf7f68f5930e4bb0f153ca40f4291cd3/560_0_4822_3857/master/4822.jpg?width=140&quality=85&auto=format&fit=max&s=d6a0fe2a0e939af5507ecfedbcf072cc",
+        "summary": "As protests against the technology grow around the globe, here are some of the options for curbing its development Protesters will lead a “march against the machines” in London on "
+      },
+      {
+        "title": "‘They’re all trying to outsmart each other’: how AI is distorting the jobs market for seekers and recruiters alike",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/how-ai-is-distorting-job-market-jobseekers-recruitment-applications-unemployment-australia",
+        "source": "The Guardian",
+        "published": "2026-12-04T14:00:56.000Z",
+        "image": "https://i.guim.co.uk/img/media/5c7de513e1be451948472c903b15c05a692c855a/1250_0_5622_4500/master/5622.jpg?width=140&quality=85&auto=format&fit=max&s=6f787b598836f5421b79b60d873d150e",
+        "summary": "From job advertisements to cover letters and interviews with faceless avatars, artificial intelligence is rewriting the world of job-seeking “Open different doors. You may find a ‘"
+      },
+      {
+        "title": "DoorDash systems were hacked using ‘automated AI tools’",
+        "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+        "source": "The Verge",
+        "published": "2026-12-04T13:57:34.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by "
       }
     ],
     "fashion": [
       {
-        "title": "Roberto Cavalli Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/roberto-cavalli",
+        "title": "Jamie Haller Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/jamiehaller",
         "source": "Vogue",
-        "published": "2026-12-04T09:36:22.000Z",
-        "image": "https://assets.vogue.com/photos/6b1170260c0fa351f9f3bccb/master/pass/00001-roberto-cavalli-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-04T20:49:38.000Z",
+        "image": "https://assets.vogue.com/photos/6b12c4debb0c9ada42da23a4/master/pass/00001-jamie-haller-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Dolce & Gabbana Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/dolce-gabbana",
+        "title": "Co Resort 2027",
+        "url": "https://www.vogue.com/fashion-shows/resort-2027/co",
         "source": "Vogue",
-        "published": "2026-12-04T09:36:22.000Z",
-        "image": "https://assets.vogue.com/photos/6b1172fcfe7a80c98f2f0846/master/pass/00001-dolce-and-gabbana-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-04T20:49:38.000Z",
+        "image": "https://assets.vogue.com/photos/6b11739022550ff9b5dccdc3/master/pass/00001-co-resort-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "LaPointe Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/sally-lapointe",
+        "title": "Sea Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/sea",
         "source": "Vogue",
-        "published": "2026-12-04T09:36:22.000Z",
-        "image": "https://assets.vogue.com/photos/6b104bc9a25be26cdcd55901/master/pass/00001-lapointe-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-04T20:49:38.000Z",
+        "image": "https://assets.vogue.com/photos/6b0fea1162777e20d5c64e25/master/pass/00001-sea-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Frederick Anderson Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/frederick-anderson",
+        "title": "Yigal Azrouël Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/yigal-azrouel",
         "source": "Vogue",
-        "published": "2026-12-04T09:36:22.000Z",
-        "image": "https://assets.vogue.com/photos/6b11864b6741cf44c15ebdf2/master/pass/00001-frederick-anderson-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-04T20:49:38.000Z",
+        "image": "https://assets.vogue.com/photos/6b12930705cc7740a29f2826/master/pass/00001-yigal-azrouel-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Veronica Beard Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/veronica-beard",
+        "title": "Christian Dior Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/christian-dior",
         "source": "Vogue",
-        "published": "2026-12-04T09:36:22.000Z",
-        "image": "https://assets.vogue.com/photos/6b1140772fe8401c7b8f5732/master/pass/00001-veronica-beard-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-04T20:49:38.000Z",
+        "image": "https://assets.vogue.com/photos/6b12ecd5696d37787f0aa46f/master/pass/ISI00015.jpg",
         "summary": ""
       },
       {
-        "title": "Cinq à Sept Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/cinq-a-sept",
+        "title": "Ulla Johnson Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ulla-johnson",
         "source": "Vogue",
-        "published": "2026-12-04T09:36:22.000Z",
-        "image": "https://assets.vogue.com/photos/6b118cf7f5a7f355b11086b3/master/pass/00001-cinq-a-sept-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-04T20:49:38.000Z",
+        "image": "https://assets.vogue.com/photos/6b1291646bf9a0c33aae6a51/master/pass/00001-ulla-johnson-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Lanvin Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/lanvin",
+        "title": "Partow Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/nellie-partow",
         "source": "Vogue",
-        "published": "2026-12-04T09:36:22.000Z",
-        "image": "https://assets.vogue.com/photos/6b1030bf183ea53be6f07de2/master/pass/00001-lanvin-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-04T20:49:38.000Z",
+        "image": "https://assets.vogue.com/photos/6b1294ad74484212a4861198/master/pass/00001-partow-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Etro Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/etro",
+        "title": "A.L.C. Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/a-l-c",
         "source": "Vogue",
-        "published": "2026-12-04T09:36:22.000Z",
-        "image": "https://assets.vogue.com/photos/6b0d5648883f71c5ab2620b7/master/pass/00001-etro-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-04T20:49:38.000Z",
+        "image": "https://assets.vogue.com/photos/6b129689bb0c9ada42da2373/master/pass/00001-alc-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Jennifer Lopez’s Triple French Tips Are the Perfect Party Manicure",
-        "url": "https://www.vogue.com/article/jennifer-lopez-triple-french-tips-perfect-party-manicure",
+        "title": "Jonathan Anderson’s Homecoming—The Dior Designer Brings His Pre-Fall 2027 Show to Dublin",
+        "url": "https://www.vogue.com/slideshow/jonathan-andersons-homecoming-the-dior-designer-brings-his-pre-fall-2027-show-to-dublin",
         "source": "Vogue",
-        "published": "2026-12-04T09:11:20.000Z",
-        "image": "https://assets.vogue.com/photos/6b127e7a74484212a4861106/master/pass/JLO%20Nails.jpg",
-        "summary": "Courtesy of manicurist Tom Bachik, Jennifer Lopez’s triple French manicure is ushering in party season without being too flashy."
+        "published": "2026-12-04T20:47:35.000Z",
+        "image": "https://assets.vogue.com/photos/6b1320e59513ddcd22a63277/master/pass/Dior_Fall27Dublin_backstage_Acielle_30.jpg",
+        "summary": "Photographer Acielle Tanbetova captures the best behind-the-scenes moments from the French label’s pre-fall 2027 show in Dublin."
       }
     ],
     "markets": [
       {
-        "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+        "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+        "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+        "source": "CNBC Markets",
+        "published": "2026-12-04T20:45:30.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108563771-1796317997524-gettyimages-2308100083-kbd27735_baiphn4f.jpeg?v=1796408880&w=1920&h=1080",
+        "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang."
+      },
+      {
+        "title": "AI isn’t coming for your job. It’s creating new ones instead.",
+        "url": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-04T20:22:00.000Z",
+        "image": "https://images.mktw.net/im-96184468",
+        "summary": "Maybe artificial intelligence has a human side after all: The new technology appears to creating more jobs for people than it’s destroying."
+      },
+      {
+        "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+        "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+        "source": "CNBC World",
+        "published": "2026-12-04T20:17:42.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108564957-1796414986021-AP26338725037944.jpg?v=1796415047&w=1920&h=1080",
+        "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion"
+      },
+      {
+        "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+        "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-04T20:16:00.000Z",
+        "image": "https://images.mktw.net/im-48727439",
+        "summary": "Fresh questions about OpenAI’s growth trajectory are hanging over Oracle’s stock and credit markets."
+      },
+      {
+        "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+        "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-04T20:15:00.000Z",
+        "image": "https://images.mktw.net/im-24809461",
+        "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents, is one area policymakers should look at closer"
+      },
+      {
+        "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+        "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+        "source": "CNBC World",
+        "published": "2026-12-04T20:12:02.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108303095-17780855902026-05-06t163753z_1896314310_rc2s3lasm42k_rtrmadp_0_musk-openai-court.jpeg?v=1783714584&w=1920&h=1080",
+        "summary": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year."
+      },
+      {
+        "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
         "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
         "source": "CNBC World",
-        "published": "2026-12-04T09:32:06.000Z",
+        "published": "2026-12-04T19:36:23.000Z",
         "image": "https://image.cnbcfm.com/api/v1/image/108260298-1777376883274-108260298-1770055713191-gettyimages-2255992809-boivin-notitle260116_npFWg.jpg?v=1779296408&w=1920&h=1080",
         "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO."
       },
       {
-        "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-        "url": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
-        "source": "CNBC World",
-        "published": "2026-12-04T09:07:43.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108272454-1772499704031-gettyimages-2263055386-20260225_bank_of_england_003.jpeg?v=1789542755&w=1920&h=1080",
-        "summary": "London's FTSE 100 has outpaced the Nasdaq-100 as investors look for a defense against market volatility."
-      },
-      {
-        "title": "Indonesia’s sovereign wealth fund courts global investors across strategic sectors",
-        "url": "https://www.cnbc.com/2026/12/04/indonesia-sovereign-wealth-fund-investment.html",
-        "source": "CNBC World",
-        "published": "2026-12-04T08:38:40.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108564345-1796371583269-gettyimages-2201144498-AFP_36YJ4KF.jpeg?v=1796371597&w=1920&h=1080",
-        "summary": "Indonesia's sovereign wealth fund Danantara is in talks over $20 billion worth of digital infrastructure projects, an executive told CNBC."
-      },
-      {
-        "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-        "url": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+        "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+        "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-04T08:11:00.000Z",
-        "image": "https://images.mktw.net/im-14673706",
-        "summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled."
+        "published": "2026-12-04T19:35:00.000Z",
+        "image": "https://images.mktw.net/im-48137762",
+        "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says."
       },
       {
-        "title": "South Korea's Kospi reverses course to plunge after flirting with bull market territory",
-        "url": "https://www.cnbc.com/2026/12/04/south-korea-kospi-bull-market-.html",
-        "source": "CNBC World",
-        "published": "2026-12-04T07:08:38.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108304939-1778505131249-gettyimages-2275069095-jung-southkor260511_npDS9.jpeg?v=1778505157&w=1920&h=1080",
-        "summary": "South Korea's Kospi jumped 2.6% Friday, and if intra-day gains hold, it will enter a bull market having gained over 20% from its November low."
-      },
-      {
-        "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-        "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-        "source": "CNBC World",
-        "published": "2026-12-04T06:57:20.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108564299-1796357481262-gettyimages-2282609966-AA_24062026_2846844.jpeg?v=1796357498&w=1920&h=1080",
-        "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could."
-      },
-      {
-        "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-        "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
-        "source": "CNBC World",
-        "published": "2026-12-04T06:55:42.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108560385-1795956509924-gettyimages-2306298440-hv1_4857_3vnd5kwi.jpeg?v=1795956550&w=1920&h=1080",
-        "summary": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information."
-      },
-      {
-        "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-        "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
-        "source": "CNBC World",
-        "published": "2026-12-04T06:50:38.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108564243-1796342818111-gettyimages-2305255438-China_APEC.jpeg?v=1796342853&w=1920&h=1080",
-        "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions."
-      },
-      {
-        "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-        "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-        "source": "CNBC World",
-        "published": "2026-12-04T06:19:31.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/101194995-173240121.jpg?v=1532564604&w=1920&h=1080",
-        "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years."
+        "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+        "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-04T19:30:00.000Z",
+        "image": "https://images.mktw.net/im-02343593",
+        "summary": "The company has an opportunity to delay the filing under SEC rules, although doing so could increase scrutiny of its accounting, according to an expert."
       }
     ]
   }
