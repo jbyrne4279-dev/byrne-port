@@ -1,113 +1,161 @@
 {
-  "generatedAt": "2026-12-05T11:57:30.064Z",
+  "generatedAt": "2026-12-05T20:29:28.965Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-        "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+        "title": "Greece tax site temporarily taken offline over cyber-attack",
+        "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-05T11:46:11.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-        "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan."
+        "published": "2026-12-05T20:16:36.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
+        "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems."
       },
       {
-        "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-        "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-        "source": "The Guardian",
-        "published": "2026-12-05T11:39:34.000Z",
-        "image": "https://i.guim.co.uk/img/media/cf0defc6e3597ab73c9962a23f2e951709ff625b/729_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=93b8afa66f79792dada08001d5d847a1",
-        "summary": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter The Iran-US conflict can be settled if Iran reopens the strait of Hor"
-      },
-      {
-        "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
-        "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-05T11:29:30.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b13cb0d7e-1796459277.jpg?resize=1920%2C1440",
-        "summary": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters."
-      },
-      {
-        "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-        "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-        "source": "The Guardian",
-        "published": "2026-12-05T11:28:06.000Z",
-        "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=140&quality=85&auto=format&fit=max&s=1a2c6e93095e374ba75c1b48873bc5f2",
-        "summary": "Blaise Metreweli says use of AI in warfare is bringing frontline of war ‘closer to home’ The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic r"
-      },
-      {
-        "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-        "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-        "source": "The Guardian",
-        "published": "2026-12-05T11:24:02.000Z",
-        "image": "https://i.guim.co.uk/img/media/851b45f3d8c484659d25bd1884590217b4e95dd1/787_77_2318_1856/master/2318.jpg?width=140&quality=85&auto=format&fit=max&s=cbd4c10097bba356242b2c2d6145eb3f",
-        "summary": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports Twenty-six people have died after being trapped in a burning tunne"
-      },
-      {
-        "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-        "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-05T11:20:56.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-        "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\"."
+        "published": "2026-12-05T20:08:19.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
+        "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle."
       },
       {
-        "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-        "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
+        "title": "Is Iran’s influence weakening in Iraq?",
+        "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-05T11:11:23.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13de43d1fa-1796464195.jpg?resize=1920%2C1440",
-        "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy."
+        "published": "2026-12-05T20:06:41.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796495390.jpg?resize=1920%2C1080&quality=80",
+        "summary": "Drive for state control of oil and arms rises tension with Tehran."
       },
       {
-        "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-        "url": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
+        "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13 - CBC",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE51MmNvc3pTV1pFMmlfcGZPcllrbDBZMEtHMzI0dHdoeC1VMkJVZUZsZTJHOXpnQmNjOE1FcDZyYVV0MzVDWXNkWDZ3T3FrMUlBNHhJUzM5WGxSdUhpaEV0Vy0xRFVROFdscmFsU1BwUy1TbTB4RkE?oc=5",
+        "source": "CBC",
+        "published": "2026-12-05T20:04:04.000Z",
+        "image": "",
+        "summary": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13 CBC"
+      },
+      {
+        "title": "BREAKING: US Army Executes Fort Hood Shooter By Firing Squad In First Military Execution Since World War II - TVC News",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSENyZW9fYnpnRGtZMGhNMmVwamktc2p2WWs2akxNWXR0bndneVpDSjQ1S1g5Y0xDNkZJS0pPY2JiX3FRTjkxTlRGa2R4eVVXSm1mT2hiUWRLTzhZT2xldDFvODExQ1liN0EwWklUblFmdTN2QjFkWEcyZ29GQk5EZzBFV05oUHFkekx0R0tKVmFfcVFjcnpFcVBPc0RxdXpRSFRRN3Npd2lMT1NMR2UxNkd3ZHpWMkNPNkhDSXF3?oc=5",
+        "source": "TVC News",
+        "published": "2026-12-05T19:57:00.000Z",
+        "image": "",
+        "summary": "BREAKING: US Army Executes Fort Hood Shooter By Firing Squad In First Military Execution Since World War II TVC News"
+      },
+      {
+        "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+        "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-05T11:08:45.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_4173-1796462823.jpeg?resize=1920%2C1440",
-        "summary": "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles."
+        "published": "2026-12-05T19:56:43.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/923175320_122404567784000888_6654977959792866373_n-1796401832-1796492314.webp?resize=1200%2C675",
+        "summary": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide."
       },
       {
-        "title": "US to execute Fort Hood shooter by military firing squad",
-        "url": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+        "title": "Two men die during Channel crossing, taking toll to three in two days",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
         "source": "The Guardian",
-        "published": "2026-12-05T11:00:25.000Z",
-        "image": "https://i.guim.co.uk/img/media/6235349fe3894b1504088a3c498c11ad9388f465/394_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=17c233891d6883dd81c7a58a986b2f0f",
-        "summary": "Nidal Hasan, convicted of killing 13 people in 2009 shooting spree, to be put to death after bid for stay rejected by courts Army marksmen are making final preparations for the fir"
+        "published": "2026-12-05T19:55:22.000Z",
+        "image": "https://i.guim.co.uk/img/media/741f12d0ecda5b8aa7df7bba5d6af954e930663b/815_0_2685_2149/master/2685.jpg?width=140&quality=85&auto=format&fit=max&s=65689971c515a85a2d24a250327eaf39",
+        "summary": "Girl, 11, died on Friday during ‘incident’ on small boat, while two men were pronounced dead in Dover on Saturday Three people, including an 11-year-old girl, have died during cros"
       },
       {
-        "title": "China’s electric vehicle price war is coming to Britain, Geely boss says",
-        "url": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+        "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+        "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-05T19:42:57.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1444fa-1796490490.jpg?resize=1200%2C675",
+        "summary": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate."
+      },
+      {
+        "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-05T19:40:40.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/thumb-1796499614.png?resize=1920%2C1080&quality=80",
+        "summary": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses."
+      },
+      {
+        "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+        "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-05T19:35:28.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1453dd66cdd-1796494301.jpg?resize=1920%2C1440",
+        "summary": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'."
+      },
+      {
+        "title": "Doha Forum 2026: Can global trust be rebuilt?",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-05T19:34:10.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/3_2-Website-1796499190.png?resize=1920%2C1080&quality=80",
+        "summary": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions."
+      },
+      {
+        "title": "Hegseth’s brutal firing-squad spectacle echoes cold worldview of Nidal Hasan",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
         "source": "The Guardian",
-        "published": "2026-12-05T11:00:24.000Z",
-        "image": "https://i.guim.co.uk/img/media/8216b25658d9bebac95c8536beeb1e69e8f8cc83/320_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=072d163d034c4198e107710aa3a3524a",
-        "summary": "Chinese exporters see UK as attractive because it is one of wealthiest car markets and has not imposed steep tariffs New Chinese entrants to the British car market could prompt man"
-      },
-      {
-        "title": "Fears grow that seized Russian tanker could spill oil on Jurassic Coast",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
-        "source": "The Guardian",
-        "published": "2026-12-05T11:00:24.000Z",
-        "image": "https://i.guim.co.uk/img/media/2e683f8addecb061fdb8d27672c59de4613eec71/623_0_6228_4983/master/6228.jpg?width=140&quality=85&auto=format&fit=max&s=b5cbbde6e6a944a9ef534830f54abebf",
-        "summary": "Exclusive: Dorset council tells ministers Unesco heritage site at risk amid storms and threat of retaliatory strike A fully laden Russia-linked oil tanker seized by Royal Marines i"
-      },
-      {
-        "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-        "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-05T10:59:40.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-        "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\"."
+        "published": "2026-12-05T19:32:56.000Z",
+        "image": "https://i.guim.co.uk/img/media/4e076fd305de889e5f218510097812cccce7fc3d/188_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=92b72d7767654ab36e362a2e3b6e096e",
+        "summary": "In pursuing his own religious vendetta for a death by firing squad, the self-styled secretary of war has affirmed terror and made all Americans less safe Pete Hegseth finally got w"
       }
     ],
     "ai": [
       {
+        "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+        "source": "The Verge",
+        "published": "2026-12-05T19:49:32.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into th"
+      },
+      {
+        "title": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards",
+        "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+        "source": "The Guardian",
+        "published": "2026-12-05T19:15:21.000Z",
+        "image": "https://i.guim.co.uk/img/media/835735b9461d2b7effcd304dc24b0fb9eb65d8ea/301_0_2501_2001/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=86ddf7ebef75ef97f599beb2b73f8c7a",
+        "summary": "The move comes after testing revealed weaknesses ⁠in the encoding that keeps data secure Anthropic and OpenAI said on Saturday they are speeding up implementation ⁠of safeguards on"
+      },
+      {
+        "title": "‘Unified across the political spectrum’: protesters march in London to demand AI regulation",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+        "source": "The Guardian",
+        "published": "2026-12-05T15:20:27.000Z",
+        "image": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=140&quality=85&auto=format&fit=max&s=508a37ae6f2271f6e93fa7e2585ff614",
+        "summary": "Campaign group Pull the Plug calls for ‘people-led’ legislation as others seek moratorium on new datacentres A rave in London or a packed-out working men’s club in Manchester may s"
+      },
+      {
+        "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+        "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+        "source": "The Verge",
+        "published": "2026-12-05T15:00:00.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as"
+      },
+      {
         "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
         "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
         "source": "The Guardian",
-        "published": "2026-12-05T11:28:06.000Z",
+        "published": "2026-12-05T13:49:14.000Z",
         "image": "https://i.guim.co.uk/img/media/dddb780d086f8ced458540dae4da4ea28cda19bb/2113_142_5278_4224/master/5278.jpg?width=140&quality=85&auto=format&fit=max&s=1a2c6e93095e374ba75c1b48873bc5f2",
-        "summary": "Blaise Metreweli says use of AI in warfare is bringing frontline of war ‘closer to home’ The head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic r"
+        "summary": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency Why has MI6 chief issued warnings about Russi"
+      },
+      {
+        "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+        "source": "The Guardian",
+        "published": "2026-12-05T13:31:47.000Z",
+        "image": "https://i.guim.co.uk/img/media/2a536cd93e646a63169f1ef1f41ba20df06d5099/720_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=00264b921c94f60c6278e41e32cac7c7",
+        "summary": "AI is being used to drive mistrust and escalate conflict between UK, France and Russia amid war in Ukraine, says Blaise Metreweli MI6 chief warns of ‘catastrophic risks’ of AI and "
+      },
+      {
+        "title": "Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need",
+        "url": "https://www.theguardian.com/technology/2026/dec/05/ai-artificial-intelligence-doctors-medical-influencers-hawking-supplements-dont-need",
+        "source": "The Guardian",
+        "published": "2026-12-05T12:00:27.000Z",
+        "image": "https://i.guim.co.uk/img/media/766a38635d87607e2422280cd629ca23150f1752/4_327_1871_1496/master/1871.jpg?width=140&quality=85&auto=format&fit=max&s=e3932c56880e07697f1e5ad2af222db3",
+        "summary": "That attractive and relatable nurse telling you about a must-have vitamin pill? She’s AI and I made her 20 minutes ago ‘I often recommend this to my patients,” says Dr Emma, offeri"
       },
       {
         "title": "There is a world in which we drown in AI slop, and one where we fight for the BBC. Now’s the time to decide | Gaby Hinsliff",
@@ -124,54 +172,6 @@
         "published": "2026-12-04T22:13:48.000Z",
         "image": "https://i.guim.co.uk/img/media/c50b1b4b0ecc6d088c1c7722e562781006b665aa/350_0_3540_2832/master/3540.jpg?width=140&quality=85&auto=format&fit=max&s=958183472531651579fb61d640698d87",
         "summary": "The scandal has brought about rare bipartisan unity and fury – this may only be the beginning of congressional action The six biggest moments from Jensen Huang’s grilling in Congre"
-      },
-      {
-        "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-        "source": "The Verge",
-        "published": "2026-12-04T18:45:03.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told re"
-      },
-      {
-        "title": "‘He has a very good bullshit detector’: how Kanishka Narayan got the PM to take AI seriously",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously",
-        "source": "The Guardian",
-        "published": "2026-12-04T18:12:21.000Z",
-        "image": "https://i.guim.co.uk/img/media/541b66888482d2ba7776b1e614fbfb69c39fe645/593_89_3552_2841/master/3552.jpg?width=140&quality=85&auto=format&fit=max&s=c11c9babdd91aa1441e2e423d51c818e",
-        "summary": "Minister has persuaded Andy Burnham to engage with how the technology can reshape government Kanishka Narayan had just landed back in the UK after an exhausting three-day conferenc"
-      },
-      {
-        "title": "AI and the power to transform society",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/ai-and-the-power-to-transform-society",
-        "source": "The Guardian",
-        "published": "2026-12-04T17:30:44.000Z",
-        "image": "https://i.guim.co.uk/img/media/43cd2c27bfe407c0fc63aad353b724a994d369a6/413_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=a6122d6ecf1ec4981b299109abe80d22",
-        "summary": "Phil Godsiff and Cathy Mulligan say solving the Riemann hypothesis and determining what constitutes a just society are fundamentally different endeavours. Plus letters from Lewis M"
-      },
-      {
-        "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
-        "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace",
-        "source": "The Guardian",
-        "published": "2026-12-04T17:12:59.000Z",
-        "image": "https://i.guim.co.uk/img/media/0479c38bf4febcfb1e54381c0f744217fd1635e6/377_0_3776_3020/master/3776.jpg?width=140&quality=85&auto=format&fit=max&s=7f778f65270b6d667e6d0a4ede924ef9",
-        "summary": "Issue rises to top of government agenda as King Charles calls for ‘real urgency’ at palace event with tech leaders Government officials are scrambling to update Andy Burnham’s 10-y"
-      },
-      {
-        "title": "Our future is in the hands of maniacal tech bros with God delusions. There is something we can do to restrain them | Jonathan Freedland",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/04/tech-bros-god-delusions-society-nuclear-risks-ai-medicine-airlines-ai",
-        "source": "The Guardian",
-        "published": "2026-12-04T16:45:03.000Z",
-        "image": "https://i.guim.co.uk/img/media/860c93dd8990b1664b009a85f905582f6a677106/126_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=3b1dce4aa8b2e0abb61b1bc1bab02f3e",
-        "summary": "Clear rules protect society from nuclear risks, bad medicine and dangerous airlines. That AI receives less oversight is a perilous absurdity As marketing strategies go, it’s certai"
-      },
-      {
-        "title": "Martin Rowson on Trump and AI – cartoon",
-        "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/04/martin-rowson-on-trump-and-ai-jensen-huang-nvidia-cartoon",
-        "source": "The Guardian",
-        "published": "2026-12-04T15:35:37.000Z",
-        "image": "https://i.guim.co.uk/img/media/406fb99baaf802b1977c7d71b7bbec5d91f08492/0_6_4127_3301/master/4127.jpg?width=140&quality=85&auto=format&fit=max&s=fe471864e59c8050c08b2c0f7e97d687",
-        "summary": "Continue reading..."
       }
     ],
     "fashion": [
@@ -179,7 +179,7 @@
         "title": "Kallmeyer Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/kallmeyer",
         "source": "Vogue",
-        "published": "2026-12-05T11:53:20.000Z",
+        "published": "2026-12-05T20:24:41.000Z",
         "image": "https://assets.vogue.com/photos/6b1320588f2487885c23337c/master/pass/00004a-kallmeyer-pre-fall-2027-details-credit-brand.jpg",
         "summary": ""
       },
@@ -187,7 +187,7 @@
         "title": "Jamie Haller Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/jamiehaller",
         "source": "Vogue",
-        "published": "2026-12-05T11:53:20.000Z",
+        "published": "2026-12-05T20:24:41.000Z",
         "image": "https://assets.vogue.com/photos/6b12c4debb0c9ada42da23a4/master/pass/00001-jamie-haller-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -195,7 +195,7 @@
         "title": "Co Resort 2027",
         "url": "https://www.vogue.com/fashion-shows/resort-2027/co",
         "source": "Vogue",
-        "published": "2026-12-05T11:53:20.000Z",
+        "published": "2026-12-05T20:24:41.000Z",
         "image": "https://assets.vogue.com/photos/6b11739022550ff9b5dccdc3/master/pass/00001-co-resort-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -203,7 +203,7 @@
         "title": "Sea Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/sea",
         "source": "Vogue",
-        "published": "2026-12-05T11:53:20.000Z",
+        "published": "2026-12-05T20:24:41.000Z",
         "image": "https://assets.vogue.com/photos/6b0fea1162777e20d5c64e25/master/pass/00001-sea-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -211,115 +211,115 @@
         "title": "Yigal Azrouël Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/yigal-azrouel",
         "source": "Vogue",
-        "published": "2026-12-05T11:53:20.000Z",
+        "published": "2026-12-05T20:24:41.000Z",
         "image": "https://assets.vogue.com/photos/6b12930705cc7740a29f2826/master/pass/00001-yigal-azrouel-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Christian Dior Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/christian-dior",
-        "source": "Vogue",
-        "published": "2026-12-05T11:53:20.000Z",
-        "image": "https://assets.vogue.com/photos/6b131e32a935ac8d3b0864e7/master/pass/00001-christian-dior-pre-fall-2027-credit-gorunway.jpg",
-        "summary": ""
+        "title": "Gwyneth Paltrow Elevates a Classic Knit-and-Jeans Combo With a Little Slim Belt",
+        "url": "https://www.harpersbazaar.com/celebrity/latest/a74620368/gwyneth-paltrow-elevates-timeless-knit-jeans-combo-photos/",
+        "source": "Harper's Bazaar",
+        "published": "2026-12-05T20:02:00.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/73af72a5-a864-4a5a-b05e-27fbc2d2bada.jpeg",
+        "summary": "Sleek and slouchy"
       },
       {
-        "title": "Ulla Johnson Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ulla-johnson",
+        "title": "Clémentine Vaughn Revives Mom Claudia Schiffer’s ’90s Off-Duty Uniform",
+        "url": "https://www.vogue.com/article/clementine-vaughn-revives-mom-claudia-schiffer-90s-off-duty-uniform-2026-12-05",
         "source": "Vogue",
-        "published": "2026-12-05T11:53:20.000Z",
-        "image": "https://assets.vogue.com/photos/6b1291646bf9a0c33aae6a51/master/pass/00001-ulla-johnson-pre-fall-2027-credit-brand.jpg",
-        "summary": ""
+        "published": "2026-12-05T19:05:37.000Z",
+        "image": "https://assets.vogue.com/photos/6b145ea2ac25c42147759809/master/pass/clementine_1794856140_4031867091110846873_1432621959.jpg",
+        "summary": "From a Cinderella-worthy Chloé gown to capri jeans and ballet flats, the 22-year-old is putting her own spin on her supermodel mother’s style."
       },
       {
-        "title": "Partow Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/nellie-partow",
-        "source": "Vogue",
-        "published": "2026-12-05T11:53:20.000Z",
-        "image": "https://assets.vogue.com/photos/6b1294ad74484212a4861198/master/pass/00001-partow-pre-fall-2027-credit-brand.jpg",
-        "summary": ""
+        "title": "Nike’s Classic Air Max Got a New ‘Mummy Safari’ Colorway — and It’s Available Right Now",
+        "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-90-safari-mummy-ix5026-030-1239482632/",
+        "source": "WWD",
+        "published": "2026-12-05T18:51:08.000Z",
+        "image": "",
+        "summary": "Here's where to find the new Air Max 90 style."
       },
       {
-        "title": "A.L.C. Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/a-l-c",
-        "source": "Vogue",
-        "published": "2026-12-05T11:53:20.000Z",
-        "image": "https://assets.vogue.com/photos/6b129689bb0c9ada42da2373/master/pass/00001-alc-pre-fall-2027-credit-brand.jpg",
-        "summary": ""
+        "title": "Emma Corrin’s Latest Pride and Prejudice Looks Include a Conner Ives Coat and a Statement Tee",
+        "url": "https://www.harpersbazaar.com/celebrity/latest/a74619913/emma-corrin-pride-prejudice-style-streak-conner-ives-bird-jacket-y2k-graphic-tee-photos/",
+        "source": "Harper's Bazaar",
+        "published": "2026-12-05T18:45:57.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/b17d3da7-5f5e-4862-ad7c-c76bfe22a4f8.png",
+        "summary": "“Mrs. Darcy” has arrived"
       }
     ],
     "markets": [
       {
-        "title": "Trump names Michael Waltz as White House press secretary",
-        "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-        "source": "CNBC World",
-        "published": "2026-12-05T06:23:33.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108061263-1731374616154-2024-11-06T094506Z_1948947253_RC2DX8A9QKS5_RTRMADP_3_USA-ELECTION-TRUMP-CABINET.JPG?v=1731374681&w=1920&h=1080",
-        "summary": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary."
-      },
-      {
-        "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-        "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-        "source": "CNBC World",
-        "published": "2026-12-05T06:00:01.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108564453-1796384896229-gettyimages-2206416206-AFP_37WF6NR.jpeg?v=1796384980&w=1920&h=1080",
-        "summary": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture."
-      },
-      {
-        "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
-        "url": "https://www.cnbc.com/2026/12/05/funflation-hobby-granny-core-gen-z.html",
-        "source": "CNBC World",
-        "published": "2026-12-05T06:00:01.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108562264-1796207479624-gettyimages-2255217250-jh_ct-genztathome_0007.jpeg?v=1796207486&w=1920&h=1080",
-        "summary": "Some consumers are opting in to \"granny core\" hobbies as a trade-off for more expensive leisure activities like traveling or eating at restaurants."
-      },
-      {
-        "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
-        "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-05T03:07:00.000Z",
-        "image": "https://images.mktw.net/im-97498503",
-        "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged delay of a key filing."
-      },
-      {
-        "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
-        "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-05T02:02:00.000Z",
-        "image": "https://images.mktw.net/im-88911176",
-        "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours."
-      },
-      {
         "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
         "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-05T01:45:00.000Z",
+        "published": "2026-12-05T20:00:00.000Z",
         "image": "https://images.mktw.net/im-90868481",
         "summary": "“I’ve read that this strategy is not always as successful as it sounds.”"
       },
       {
-        "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-        "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
-        "source": "CNBC World",
-        "published": "2026-12-05T00:09:30.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108565065-1796422729930-gettyimages-2308121663-090a3139_ltnucw7h.jpeg?v=1796422804&w=1920&h=1080",
-        "summary": "Nvidia said in a filing that it won’t be able to submit its quarterly earnings statement on time with the SEC."
+        "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+        "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-05T19:00:00.000Z",
+        "image": "https://images.mktw.net/im-59772288",
+        "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”"
       },
       {
-        "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
-        "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+        "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+        "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-04T23:38:00.000Z",
-        "image": "https://images.mktw.net/im-54949922",
-        "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec. 21."
+        "published": "2026-12-05T18:01:00.000Z",
+        "image": "https://images.mktw.net/im-08451814",
+        "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled."
       },
       {
         "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
         "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-04T23:30:00.000Z",
+        "published": "2026-12-05T18:00:00.000Z",
         "image": "https://images.mktw.net/im-88187690",
         "summary": "“She had unmonitored access to their entire estate but denied taking anything.”"
+      },
+      {
+        "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+        "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+        "source": "CNBC World",
+        "published": "2026-12-05T17:47:58.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108561975-17961675652026-12-01t232319z_919321280_rc2bzoanll73_rtrmadp_0_people-warren-buffett.jpeg?v=1796254912&w=1920&h=1080",
+        "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press."
+      },
+      {
+        "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
+        "url": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+        "source": "CNBC Markets",
+        "published": "2026-12-05T16:58:33.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108564970-1796416248594-gettyimages-2308125660-1r1_4332_npawjxit.jpeg?v=1796416295&w=1920&h=1080",
+        "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it."
+      },
+      {
+        "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+        "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-05T16:30:00.000Z",
+        "image": "https://images.mktw.net/im-50910665",
+        "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”"
+      },
+      {
+        "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+        "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-05T16:16:00.000Z",
+        "image": "https://images.mktw.net/im-35031093",
+        "summary": "“Between my pension and Social Security, we have an income of about $7,600 a month.”"
+      },
+      {
+        "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+        "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-05T16:01:00.000Z",
+        "image": "https://images.mktw.net/im-67672307",
+        "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market interest.”"
       }
     ]
   }
