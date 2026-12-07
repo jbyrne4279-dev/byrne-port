@@ -1,8 +1,16 @@
 {
-  "generatedAt": "2026-12-06T20:31:34.417Z",
+  "generatedAt": "2026-12-07T02:33:51.958Z",
   "total": 105,
   "buckets": {
     "catwalk": [
+      {
+        "title": "Pharrell Williams Designs a Louis Vuitton Wardrobe Ready for the Elements",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkZHSFZCdXNrUmVKb0tfaXE4ZEhMcERIeVFzMmxzZU1SSGR5aDhNdkk4Nk1DZENMU05Fa0dDcVVoQ0cxaVJPZ1FwSG51Y1RNVmRrVmlwakpLUHhhNGg1Y2xVV2pLMTRCcVRXSnRYd2xBTVlzeGRHTjZJYS05WUhEUnd4LXZtbVpBQVRjcTdqdGFJa1B3REhFcjZ1Yw?oc=5",
+        "source": "L'OFFICIEL HOMME Singapore",
+        "published": "2026-12-07T01:28:41.000Z",
+        "image": "",
+        "summary": "Pharrell Williams Designs a Louis Vuitton Wardrobe Ready for the Elements L'OFFICIEL HOMME Singapore"
+      },
       {
         "title": "Staff Favourites: 6 Things We Loved This Week (Dec 6, 2026)",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BcmdrOHVLUGZsY0lpbmxVRFM0SGl2TVVOVzNlMTRFQ3dKQnJUTmRORUVVeDVLWm9PYWR2WFAyUTJONE5peTV6NmlQbTBRUmZvcTViZEJmUExMb0hnMnhmQUpXVmRaMHMy?oc=5",
@@ -18,6 +26,14 @@
         "published": "2026-12-05T19:32:21.000Z",
         "image": "",
         "summary": "Runway fever The Pioneer"
+      },
+      {
+        "title": "Dublin Looks Good on Dior: Jonathan Anderson's Irish Homecoming",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMVdpUjIweE1FWWhSelJZWS04SzRfMDA4UzU4N0hFNUhDRzlDdWMzUEJYcklmNTJET180WjBOUG5qUXRDdi1yUTIxNmdDRHBoQmtjNVdlQmFQMGQtaktJcXpVLXQxZEIyYlgwelIwT1Q4N3lqVmtyWDh2ZWZQTFVtdTF0empxakgyRTR6TXU2TUs?oc=5",
+        "source": "Vanity Fair",
+        "published": "2026-12-05T17:59:02.000Z",
+        "image": "",
+        "summary": "Dublin Looks Good on Dior: Jonathan Anderson's Irish Homecoming Vanity Fair"
       },
       {
         "title": "Callum Turner Embodies the Steamer Bag of the Louis Vuitton Trunk Edition in a Reimagined Dandy Elegance",
@@ -82,22 +98,6 @@
         "published": "2026-12-04T22:04:27.000Z",
         "image": "",
         "summary": "Long Scarves, Irish Green & 4 More Things We Loved At Dior’s Fall 2027 Show NYLON"
-      },
-      {
-        "title": "IBA Fashion unveils new clothing collection inspired by boxing values at Global Boxing Forum",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYjh5aGItYlJNQ0U5Tk14MXFjSHZfWUY3NFNjYXpncmhaSUs2U2VzQlE0WllfdFJ3OUd0VC1GemVkZXVlRUZFWjV2M2RGRnNqZmVFZEppWDN6NXFqX182cVpDOUpmeXdVSHhaSF9HSVREZXFBN3FGc2E2MW9BTmFoWUNNYVFqMFEtS2hMaWJZLWNjR3kwQjBoM0ZwU3ZLTjI5alQwM3JuaU5RNnQwczRRbFJfRlFMZEx2aHg4?oc=5",
-        "source": "IBA - International Boxing Association",
-        "published": "2026-12-04T21:35:26.000Z",
-        "image": "",
-        "summary": "IBA Fashion unveils new clothing collection inspired by boxing values at Global Boxing Forum IBA - International Boxing Association"
-      },
-      {
-        "title": "Gemma Chan Sets Sail in Red Leather at the IndieWire Film Honors",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGVaVjVjUXk4TVVxbmNqbUtuSGd0VUNISVJYZnFTM2FNaEtOUXNvbGhRTXZ4akR2b01WUnZDa1JZSnF1QzB4NkZCOGZFNGVSRTNUdVAyVHJtWmxCanNMNlB5U1RVbks5SWhxQVRQUEkxVHh3Rjg1dHJkRmZvRXBCSlN6eHpjNGxPRHVVOVgzVUI3OTdNY3h0cXRHQUtHYXlGcV9mOGdMekQtb0I3WWRsMU9EWWN6dFE?oc=5",
-        "source": "Red Carpet Fashion Awards",
-        "published": "2026-12-04T21:07:39.000Z",
-        "image": "",
-        "summary": "Gemma Chan Sets Sail in Red Leather at the IndieWire Film Honors Red Carpet Fashion Awards"
       }
     ],
     "aspirational": [
@@ -166,12 +166,12 @@
         "summary": "Who Was Your Best Dressed This Week? Red Carpet Fashion Awards"
       },
       {
-        "title": "Shopping for Him? These Stocking Stuffers Are Smart, Stylish, and Useful",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObHZySEQ2WjltU2UyMWYzMjg1dHJHVjVRYkRoVzNzNDF4bVlRdEp3dTAxNGhVQm1KcG1VaTZkYzJqeW9RazU2M29uclZNcktQSC1BbVpjSS1RQWhsWkxKWU5nS0xHVU1uTGtzT2RYaThUeC1kNFUxQ0VVQ1c4T3M5TmVFeU1WUUFiaXRsdA?oc=5",
-        "source": "ELLE",
-        "published": "2026-12-04T22:25:13.000Z",
+        "title": "Ralph Lauren Brings Its Feel-Good Holiday Market Back to Melrose",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYTVLeDQtbGdqM2lVQVd6OWdqaTBQeHo2M3JjLUFUc29lRE8wclEyZDVQaGpTb1JienpmZVh0TXBCTGRMUlZZbTJtZ0t2YThuRmgxaVdWSUJueDFlNmJZLUxobTZpMFA0ZUgzb2tuOWhEUlZCOTU0MDJWSUVEYTJ5VnBLS1o1UkdQenk1dlRfY2lLMncxa1pYVUg0WmM0Y0JkSUxjZVB6UnBuemhLMVdpVUxNa1ZnUQ?oc=5",
+        "source": "TheWrap",
+        "published": "2026-12-05T00:01:01.000Z",
         "image": "",
-        "summary": "Shopping for Him? These Stocking Stuffers Are Smart, Stylish, and Useful ELLE"
+        "summary": "Ralph Lauren Brings Its Feel-Good Holiday Market Back to Melrose TheWrap"
       }
     ],
     "online": [
@@ -488,12 +488,28 @@
         "summary": "SHARP’s Style Gift Guide: Find the Best Fashion for Men Sharp Magazine"
       },
       {
+        "title": "Style Q&A: Tanya Huang’s Knot Theory receives international attention",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNVN5VTFCaHdyRmw3MzkxXzBHekFXdHR4QjZURFBtZTJ4OGsxSFltT1FjRjNRMGZfbW83NkhzMlhjenZkMTNIcFZaQ0pITUdja05pLUU5MkdsNElPWTI2T0hZT1RmdDdVUF9uSUllS1ZlTUJEbXpZYnR1VEF5aHd4MVdia2JHVnJQN3p5TUppUXRmVi05dG1YQzltcm5lcnNhdnJuYQ?oc=5",
+        "source": "Vancouver Sun",
+        "published": "2026-12-05T10:29:30.000Z",
+        "image": "",
+        "summary": "Style Q&A: Tanya Huang’s Knot Theory receives international attention Vancouver Sun"
+      },
+      {
         "title": "10 Global Stars Who Made Their Own Fashion Statement in 2026",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBSQk9mc2pRcmNmTnUxSHAzLUU2dmdSOUFocnNJZDViSEZpSUprZXpjOTcwOTItWHo5TEZYQm5VVUVuaFdCVkZFbjU1SG9BNnFmd2M3QWJsMGtPQVJVQ09qRXdnR29McktaTVU5RmNOWWFkOUZhZmYwcQ?oc=5",
         "source": "https://newsalert.com.pk/",
         "published": "2026-12-05T10:26:37.000Z",
         "image": "",
         "summary": "10 Global Stars Who Made Their Own Fashion Statement in 2026 https://newsalert.com.pk/"
+      },
+      {
+        "title": "Sleigh the season: 57 luxury gifts for men worth splurging on during the holidays",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvZURzRS1SS2dtV2JuT3dMVWo0cU9ycHFtUG92WVRoQ25ETjBZQVJ0TXJ5Q2ZzTHRRZjNyM0o2NTcxMDVqcGFaTDc2Zlc0aGNEMjJSRjlaa0M5RXpLajlIZWw2bnFCTUNrS2N6RGFyNEc?oc=5",
+        "source": "New York Post",
+        "published": "2026-12-05T02:16:00.000Z",
+        "image": "",
+        "summary": "Sleigh the season: 57 luxury gifts for men worth splurging on during the holidays New York Post"
       },
       {
         "title": "Top 10 Best Looking Jackets for Men That Turn Heads",
@@ -512,36 +528,20 @@
         "summary": "SHEIN Promo Code: Pipsule Launches Hand Verified Codes UUJ43, 9843S23 & 3 More The Manila Times"
       },
       {
+        "title": "Top 10 Best 3in1 Mens Parkas You Can’t Miss Today!",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0TWRXWVA2SDJfMXMwMnVJZDBKb1p6Sk5IaFQ5c3ptS3otWTFuYjhuZzJ5Vk5wR1dsUmxpcl9FcjhZR3FMTWpTRURHWk9kejkwY0dKZU5DVVg3Z2Zzc2FBR0xkWHg1OEU?oc=5",
+        "source": "capefearinvestigative.com",
+        "published": "2026-12-04T21:45:14.000Z",
+        "image": "",
+        "summary": "Top 10 Best 3in1 Mens Parkas You Can’t Miss Today! capefearinvestigative.com"
+      },
+      {
         "title": "100 Surefire Gifts for Men That'll Spoil Him Rotten",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBRajBoM0Z6QWhvNzd4d2dXdTVZSHFnSklXYkpmTFBOTGtGZkl4MlVhR0hycnBYMDJVTklrSUtpTk8xNzlYVU93TWFNMDhjQXVmNWQ3a1ZR?oc=5",
         "source": "GQ",
         "published": "2026-12-04T21:06:40.000Z",
         "image": "",
         "summary": "100 Surefire Gifts for Men That'll Spoil Him Rotten GQ"
-      },
-      {
-        "title": "The 19 Best New Menswear Items to Buy This Week",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PTndteC1LM1ZxMzdHQzVCM21TV3h3aU5FLThQZHZmUFFZU2l5WjE3ZTRFNHUzQVhiODFIOFlLUzM2b1d1ZE9Zakl4YnAzTmd5S0NzZHFLUm5Gelo0UlY4QVRVeUZnY1Q2dnJYT1pYMndRNmEtLU9vei1B?oc=5",
-        "source": "GQ",
-        "published": "2026-12-04T19:07:35.000Z",
-        "image": "",
-        "summary": "The 19 Best New Menswear Items to Buy This Week GQ"
-      },
-      {
-        "title": "10 Men’s Winter Jackets Worth Giving This Holiday Season",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9rSzQxVWhoTnFMaEJKeXludTI2TS1reVJETUxGcVVObWFSUjBTZExmb1VXeUdpOWthbG1OVkNuaXNLOFRkMGRMM3hSUGNnaFdlai15OXVjLVBEd1llSDZJ?oc=5",
-        "source": "Style Rave",
-        "published": "2026-12-04T18:21:58.000Z",
-        "image": "",
-        "summary": "10 Men’s Winter Jackets Worth Giving This Holiday Season Style Rave"
-      },
-      {
-        "title": "The best black overcoats are the classiest way to beat the chill",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zZHZTNmZaYVF0SDR0S2lSSDJfMGk0LThGSnpDbGxQZ3dXYkp0SDEwUDhBbk9IM0psWEZkaTlSX2R0MzU1T3dJZmF0cXlkYmlnNjF0bmFyQzF4WjlYdXBDMmdWT3ZUVWJZSFJ3d0hReTdYT0ot?oc=5",
-        "source": "British GQ",
-        "published": "2026-12-04T14:02:33.000Z",
-        "image": "",
-        "summary": "The best black overcoats are the classiest way to beat the chill British GQ"
       }
     ],
     "colour": [
@@ -646,10 +646,18 @@
     ],
     "drops": [
       {
+        "title": "SNS' Waterproof adidas Sneaker Puts on a New-Old Rain Coat After 10 Years",
+        "url": "https://www.highsnobiety.com/p/sneakersnstuff-adidas-stockholm-gore-tex/",
+        "source": "Highsnobiety",
+        "published": "2026-12-06T21:34:31.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1682705112-footpatrol-x-adidas-eqt-running-support-93-release-info-04.jpeg",
+        "summary": "Sneakersnstuff cooks up a blue & yellow Stockholm GORE-TEX sneaker inspired by an OG colorway."
+      },
+      {
         "title": "adidas’ Luxe Military Sneaker Even Looks Good as a \"Vintage\" Runner",
         "url": "https://www.highsnobiety.com/p/adidas-bw-army-trainer/",
         "source": "Highsnobiety",
-        "published": "2026-12-06T20:25:26.000Z",
+        "published": "2026-12-06T21:32:38.000Z",
         "image": "https://www.highsnobiety.com/static-assets/dato/1796574679-adidas-bw-army-trainer-0.jpg",
         "summary": "adidas introduces the BW Army Trainer, a vintage-style, retro runner-coded remix of the military sneaker."
       },
@@ -657,9 +665,17 @@
         "title": "Joe Freshgoods Turns a Denim Uniform Into Jean-ius New Balance Dad Shoes",
         "url": "https://www.highsnobiety.com/p/joe-freshgoods-new-balance-990v3-denim/",
         "source": "Highsnobiety",
-        "published": "2026-12-06T19:41:47.000Z",
+        "published": "2026-12-06T21:31:04.000Z",
         "image": "https://www.highsnobiety.com/static-assets/dato/1796574822-joe-freshgoods-new-balance-990v3-denim-0.jpg",
         "summary": "Joe Freshgoods reveals his latest New Balance 990v3 sneaker \"Uniform Clothes\" collaboration, which includes a full-denim dad shoe."
+      },
+      {
+        "title": "Nike's Gorpy Winterized Air Jordans Thrive in Bad Weather",
+        "url": "https://www.highsnobiety.com/p/jordan-1-element-low-gore-tex-dark-obsidian/",
+        "source": "Highsnobiety",
+        "published": "2026-12-06T21:22:39.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1796574448-jordan-1-element-low-gore-tex-dark-obsidian-0.jpg",
+        "summary": "The winter-ready Air Jordan 1 Element Low GORE-TEX sneaker lands in a new \"Dark Obsidian\" colorway just in time for the cold weather."
       },
       {
         "title": "Nike Made a Brogue Banger Out of Its Comfiest Air Max",
@@ -676,14 +692,6 @@
         "published": "2026-12-06T18:20:44.000Z",
         "image": "",
         "summary": "Nike’s Original Air Max Sneaker Is Getting New Limited-Edition ‘Tekken’ Collaborations WWD"
-      },
-      {
-        "title": "Nike's Gorpy Winterized Air Jordans Thrive in Bad Weather",
-        "url": "https://www.highsnobiety.com/p/jordan-1-element-low-gore-tex-dark-obsidian/",
-        "source": "Highsnobiety",
-        "published": "2026-12-06T18:01:17.000Z",
-        "image": "https://www.highsnobiety.com/static-assets/dato/1796574448-jordan-1-element-low-gore-tex-dark-obsidian-0.jpg",
-        "summary": "The winter-ready Air Jordan 1 Element Low GORE-TEX sneaker lands in a new \"Dark Obsidian\" colorway just in time for the cold weather."
       },
       {
         "title": "Sneaker Release Guide 12/1/26: SoleFly x Air Jordan 5",
@@ -708,14 +716,6 @@
         "published": "2026-12-06T14:00:00.000Z",
         "image": "https://www.highsnobiety.com/static-assets/dato/1796399814-1-23.png",
         "summary": "Accra-founded collective Free The Youth delivers the Free The Youth x Air Jordan 3 Desert Pink."
-      },
-      {
-        "title": "adidas' Marvel Play Is Set to Be a Collector's Dream",
-        "url": "https://www.highsnobiety.com/p/marvel-adidas-intimidation-dr-doom/",
-        "source": "Highsnobiety",
-        "published": "2026-12-06T11:12:02.000Z",
-        "image": "https://www.highsnobiety.com/static-assets/dato/1796292899-1-24.png",
-        "summary": "Leading into Marvel's blockbuster Avengers: Doomsday, the Three Stripes drops the ultra-scarce Marvel x adidas Intimidation Low Dr. Doom."
       }
     ],
     "trends": [
@@ -834,6 +834,14 @@
         "summary": "Velardi Returns With Men’s Collection Rooted in Modern Classics WWD"
       },
       {
+        "title": "Asos Adds Four Menswear Brands to Platform",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB4emlCVVpvYUVsRmgzcFlqaTZBTjlrVDVHLWdSU3U1enRQbEM2aFBZQXhlejVNWUdxdnJPTzRtU0l6ZVJ0UE0xNXpaY2ZDSktfUU1CdGFYbXNMOVZTX0tkeV8xbk10ZkJEeFlNeHlvUGVJc3BGdWEtOA?oc=5",
+        "source": "Wisevoter",
+        "published": "2026-12-04T16:38:03.000Z",
+        "image": "",
+        "summary": "Asos Adds Four Menswear Brands to Platform Wisevoter"
+      },
+      {
         "title": "Asos announces four new menswear brand partners",
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUNXVVNmdHFpLVJXbElVMjR3aXktUEZ4ci05Y3dZNk84RW5tMFJLUWw0ZlBnRGdoZVU3d1RmbjRaSl9mU1czd1lIUk5ZVlhzRWh4bjlaRGtrTXpxbkYxRTdkM1V6QU5OeVhnMHZsVlcwbGxkdjgtN3dMQV94YVhBa3RXQVF2SUFESkVjMWYzaU92ZlFjOS1hQzNadThjekR5?oc=5",
         "source": "Retail Week",
@@ -842,28 +850,20 @@
         "summary": "Asos announces four new menswear brand partners Retail Week"
       },
       {
+        "title": "Jaden Smith Thanks ‘Beautiful Parents’ Will and Jada While Accepting Award for Christian Louboutin",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON0pyXzZWdmtudkpWWkFNTmlkU2Y0eVEwdXlQTUR4WFZtajFqUkpGcWJIN09jVFhaa0xCTFVfaWwtUE90YUE0SjZxWmxWWlBieEhNdDRxQnBxY0VjWUZMdmlSdmJRNEdLVjRqb09IVWxPc095bVpjZlY1eHdLU0RRaTU5enNCLVIzeEs3ZUtwLTRTYTY5Z0NkUWlIaGgxc1RUTmxMTERmYnI3eE5MeVE0b21UbEFIUVJUYnNaWTZRVTBjQ00?oc=5",
+        "source": "People.com",
+        "published": "2026-12-04T16:28:27.000Z",
+        "image": "",
+        "summary": "Jaden Smith Thanks ‘Beautiful Parents’ Will and Jada While Accepting Award for Christian Louboutin People.com"
+      },
+      {
         "title": "If Our Men’s Fashion Shoot Was Directed by David Lynch",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPd3E4dEItTVFKbkU3UG1mVkowZU5ILVhYWVNXSm40em5XMmJSYllIdGNkSEdLTkExUHNpRzFTZFBKY0h6Z3ZxVkxVSjFEUUxrN3VGRGw5TVc4dXE0d2pjNkFwNlJBWHZ3MFRFMk11VG1LeHZPbE4zUmxTREFvRnRTanVjQQ?oc=5",
         "source": "WWD",
         "published": "2026-12-04T16:08:09.000Z",
         "image": "",
         "summary": "If Our Men’s Fashion Shoot Was Directed by David Lynch WWD"
-      },
-      {
-        "title": "I Test Skincare Products for a Living. These Are the Brands I Trust Most.",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5iMktteTdWcVphWTRRbmRBV0RQUEhwSHlfZEFOcURyczZNSG5PeUNlX2Q2X3VZMmRMWHcxMVNVcURzQXQtaVB0MjBrb0UzSVlnOUFqbnUyZ3RWRUNqa0pTcFY3ZkZRb1pMdEdaR0JxZGZVZ0FzSS1B?oc=5",
-        "source": "Men's Health",
-        "published": "2026-12-04T15:33:00.000Z",
-        "image": "",
-        "summary": "I Test Skincare Products for a Living. These Are the Brands I Trust Most. Men's Health"
-      },
-      {
-        "title": "ASOS adds four brands to menswear range in streetwear push",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBGb0Y2RDNKekNRSTVmRmtqWm5oeDc3YjdpeWR5eEtoQUJkNVBXdndBYXMtSXpxRENmRnZNY0hSUHY0YlBLMlc5cEl2cV84Tm94NXJsS1lvNDJ5TXlkWjB5RFRHRllUei1OOXFiV1JTaGRqT3VVLXl1Vm9WRQ?oc=5",
-        "source": "Retail Gazette",
-        "published": "2026-12-04T13:17:47.000Z",
-        "image": "",
-        "summary": "ASOS adds four brands to menswear range in streetwear push Retail Gazette"
       }
     ]
   }
