@@ -1,106 +1,170 @@
 {
-  "generatedAt": "2026-12-07T02:33:42.211Z",
+  "generatedAt": "2026-12-07T13:25:50.075Z",
   "total": 39,
   "buckets": {
     "interiors": [
       {
-        "title": "Ali MacGraw’s Anti-Perfection 1971 Living Room Was a Study in Cozy Vintage Decorating – It an Antidote to Minimalism",
-        "url": "https://www.homesandgardens.com/celebrity-homes/ali-macgraw-anti-perfection-living-room",
-        "source": "Homes & Gardens",
-        "published": "2026-12-07T02:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/vQffLAvM2oUnpJQmWkiKxZ-1920-80.jpg",
-        "summary": "Decades before anti-perfection interiors became fashionable, the actress mastered the art of decorating with meaningful keepsakes"
+        "title": "One thing you must do if your bird feeder freezes over – or risk the spread of deadly finch disease",
+        "url": "https://www.idealhome.co.uk/garden/garden-advice/what-to-do-if-a-bird-feeder-freezes",
+        "source": "Ideal Home",
+        "published": "2026-12-07T13:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/NXHqSZGAjNCdmFXZnRSLRZ-1920-80.png",
+        "summary": "It's really important to follow this advice during winter"
       },
       {
-        "title": "'When I Look at My Designs From Back Then, They Were Horrible!' – Nina Magon Charts Her Evolution From HGTV Star to Interior Design Genius",
-        "url": "https://www.homesandgardens.com/decor/layered-lives-with-nina-magon",
+        "title": "Lee Radziwill’s 1990s Eat-In Kitchen is a Blueprint for Anti-Island Living – It’s Intimate and Timeless",
+        "url": "https://www.homesandgardens.com/celebrity-homes/lee-radziwill-eat-in-kitchen",
         "source": "Homes & Gardens",
-        "published": "2026-12-07T01:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/Rhidbd7Q8nVuYZDQ5K8LB6-1920-80.jpg",
-        "summary": "In this Layered Lives interview, Nina Magon explains how she went from lingerie to interiors, with a confidence boost from Nate Berkus along the way"
+        "published": "2026-12-07T12:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/m7E4eCTLdCpT3cGKECkRHM-1920-80.jpg",
+        "summary": "With anti-luxury cabinetry and a freestanding table at its center, this Paris apartment predicted 2027’s biggest kitchen trend decades early"
       },
       {
-        "title": "3 Gen Z Home Decor Trends You’re About to See Everywhere in 2027, According to Designers",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zV1U0ZDB3SW9ITnJiQXlEY2JDdEpiUkJaazB4MEl2c2V2WTlfUVhzUjNpd1pIT1BXTVpOQmx3MWlCRFlYYzhpYm5oSHFicEk2Nm1KLWZMQVh3Qzg2UnV4VTQtbVI2ZFVhUVhuYUJIRkNmUQ?oc=5",
-        "source": "Real Simple",
-        "published": "2026-12-06T22:40:00.000Z",
+        "title": "Curated Finds for Jess | Hallway Sconces",
+        "url": "https://www.livingetc.com/features/curated-finds-for-jess-hallway-sconces",
+        "source": "Livingetc",
+        "published": "2026-12-07T11:48:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/66mkyLsRUWwxaHoLbCEMXi-1920-80.jpg",
+        "summary": "Curated Finds for Jess | Hallway Sconces"
+      },
+      {
+        "title": "5 things that should be in your shopping basket to keep your home warm this Christmas",
+        "url": "https://www.idealhome.co.uk/house-manual/heating/buys-i-swear-by-to-keep-warm-over-christmas",
+        "source": "Ideal Home",
+        "published": "2026-12-07T11:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/cAYjJdNYBFX2RH57da8yZH-1920-80.jpg",
+        "summary": "Don’t want your central heating on constant over Christmas? These are the buys I’d recommend"
+      },
+      {
+        "title": "What To Do With A Monstera In December for Glossy, Healthy Leaves All Winter",
+        "url": "https://www.homesandgardens.com/gardens/what-to-do-with-a-monstera-in-december",
+        "source": "Homes & Gardens",
+        "published": "2026-12-07T11:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/fnCTvgfguG7XwctVtVWjxC-1920-80.jpg",
+        "summary": "Keep monstera leaves shiny and bright with proper care and dusting"
+      },
+      {
+        "title": "24 Christmas Throw Pillows That Bring Holiday Spirit to Every Corner of Your Home – No Effort Needed",
+        "url": "https://www.homesandgardens.com/collection/decor/seasonal/christmas-throw-pillows",
+        "source": "Homes & Gardens",
+        "published": "2026-12-07T10:30:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/FEJU7e79Wmyh2Heq9icnu-1920-80.png",
+        "summary": "Forget the cumbersome Christmas decor – with just a few of these throw pillows, your home will look warm, inviting, and holiday-ready in no time"
+      },
+      {
+        "title": "The Opulence Interior Design Studio Explores Emerging Interior Design Trends Set To Shape Modern Homes In 2027.",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWlJuWW5HenNVRk5DcE5ZczAyaWRTa3FGblQ2cDQ4LWo1V1JpVm80VHBDWWxSVngyZnkzYUd0MHluWjFkdWhiUFpaN0hWb1hpNDBPb2EzSURSSVhySERxRVBnMWhzM1FlWmE3ZjlCMUZxLWdMYkpaa3BHaGxPYUFvUWR3d3I3OVJFbm94VVRoWnFDUk1xLTN1ZWxKX1d3eUFsOGpxeU1CNkFCckRqeHh2MEZNLVM0STdWV25UZFRoN1dUWTdmeDAyTExsZ01JQ3Vub1hzd3ppUnZoWFk?oc=5",
+        "source": "TRIPURA STAR NEWS",
+        "published": "2026-12-07T10:21:24.000Z",
         "image": "",
-        "summary": "3 Gen Z Home Decor Trends You’re About to See Everywhere in 2027, According to Designers Real Simple"
+        "summary": "The Opulence Interior Design Studio Explores Emerging Interior Design Trends Set To Shape Modern Homes In 2027. TRIPURA STAR NEWS"
       },
       {
-        "title": "Martha Stewart’s Gift Guide Includes Vintage-Inspired Tableware, Hotel-Style Bedding, and The Cozy PJs I'm Getting My Hardest-to-Please Friend",
-        "url": "https://www.homesandgardens.com/celebrity-homes/martha-stewart-christmas-gift-guide",
-        "source": "Homes & Gardens",
-        "published": "2026-12-06T20:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/8Xx9wnTrECgynN3w37Q4qY-1920-80.jpg",
-        "summary": "The icon's gift guide is full of clever ideas for the home and garden, and these are our team's top picks for everyone on your list"
+        "title": "Which 2027 Interior Trends Can You Try With AI Room Design?",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODdlSWhsX3hGNmFSOEM1ODRmaF9jaEVlM01mWGdKSm5Mbm45Q1d5TjJpc0JCZWhRQU1jdEtXWDFVcmEzMzdkSF8yUjJQeW0xaWo1eVR5U3FTT0c4Rk5IYjZGWEdEWnJ4QjNHVm5CUi1TWVFGNmdnUXlVTXZObml1aTJWak11dXZna3lj?oc=5",
+        "source": "TechBullion",
+        "published": "2026-12-07T09:38:04.000Z",
+        "image": "",
+        "summary": "Which 2027 Interior Trends Can You Try With AI Room Design? TechBullion"
       },
       {
-        "title": "Ikebana Scissors Are a Flawless Mix of Style and Substance – Reviews Say These Cut Through Tough Stems ‘Like Butter’",
-        "url": "https://www.homesandgardens.com/gardens/wazakura-ikebana-scissors",
-        "source": "Homes & Gardens",
-        "published": "2026-12-06T19:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/3TwSsnv9HKEfW5zcc3RQbK-1920-80.jpg",
-        "summary": "They are a perfect gift for the flower lovers in your life"
-      },
-      {
-        "title": "Richard Gere and Alejandra Silva’s Wood-Paneled Christmas Living Room Is a Study in Rustic Warmth – It’s So Cozy",
-        "url": "https://www.homesandgardens.com/celebrity-homes/richard-gere-alejandra-silva-christmas-living-room",
-        "source": "Homes & Gardens",
-        "published": "2026-12-06T16:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/BxH4KRc7CtxAFmticjKqaR-1920-80.jpg",
-        "summary": "In their Spanish retreat, their 2026 arrangement pairs timber walls with red poinsettias and gold accents for a lesson in heritage charm"
-      },
-      {
-        "title": "See Inside a London Apartment Where Entertaining Is Everything, and Guests Are Like the Actors in a Show",
-        "url": "https://www.homesandgardens.com/houses/pierre-brouder-london-apartment",
-        "source": "Homes & Gardens",
-        "published": "2026-12-06T15:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/Eg6aVPWtut573TDsmmNPRe-1920-80.jpg",
-        "summary": "Pierre Brouder made sure that this apartment was built for entertaining, from the wine display in the kitchen to the dining display in the living space"
-      },
-      {
-        "title": "The 60-minute rule I use to decide which type of heater will be cheaper to run",
-        "url": "https://www.idealhome.co.uk/house-manual/energy-saving/oil-filled-radiator-vs-electric-heater-cheapest-to-run",
+        "title": "A new house, a big renovation, and why I’m playing the long game (against every instinct in my body)",
+        "url": "https://www.idealhome.co.uk/open-house/grace-h-a-new-house-a-big-renovation",
         "source": "Ideal Home",
-        "published": "2026-12-06T13:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/KyguY2KMfQvd7KfpaPuCPH-1920-80.jpg",
-        "summary": "Whether it's an oil-filled radiator or electric heater, the answer will depend on how long you plan on using it"
+        "published": "2026-12-07T09:30:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/dwAbkURFgu2WqcDKYkEPyj-1920-80.jpg",
+        "summary": "For someone with terminal impatience, this is nothing short of a miracle!"
       },
       {
-        "title": "'A Poetic Reinterpretation of the Woodland' – This Vancouver Garden Invites the Forest In, Softening the Boundaries Between Architecture and Nature",
-        "url": "https://www.homesandgardens.com/gardens/paul-sangha-creative-forests-edge",
+        "title": "The biggest home decor trends of 2027 – these are the 12 styles that are set to define your home come the new year",
+        "url": "https://www.idealhome.co.uk/all-rooms/home-decor-trends-2027",
+        "source": "Ideal Home",
+        "published": "2026-12-07T09:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/ohwmQvhZZeKToeVtSvmJKM-1920-80.gif",
+        "summary": "From the overall mood to the biggest material trend, this is what interiors will look like next year"
+      },
+      {
+        "title": "The 3 Tableware Pieces Designers Say Are Worth Spending More On – and What You Can Buy for Less",
+        "url": "https://www.homesandgardens.com/decor/best-investment-tableware",
         "source": "Homes & Gardens",
-        "published": "2026-12-06T12:30:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/hUJdvyoUDFU5gofDrf9JvA-1920-80.jpg",
-        "summary": "Landscape architects Paul Sangha Creative worked with the natural landscape to transform this lush woodland garden into an extension of the home"
+        "published": "2026-12-07T08:30:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/vLeL9g6e5JF25BDeS4PLd5-1920-80.png",
+        "summary": "You can spend $400 on a cake stand. Whether you should is another question. Designers weigh in on the tableware that actually deserves your money"
       },
       {
-        "title": "20 under £20 great value gifts for Christmas, hand-picked by Ideal Home's Deputy Editor",
-        "url": "https://www.idealhome.co.uk/collection/all-rooms/20-under-20-christmas-gifts-december-2026",
+        "title": "Prestige's £58 Ceramic Multipan rivals pricey all-in-one toxin-free cookware – it's the pan I wouldn't be without for midweek meals",
+        "url": "https://www.idealhome.co.uk/all-rooms/cookware/prestige-ceramic-non-stick-multipan",
         "source": "Ideal Home",
-        "published": "2026-12-06T12:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/JzsJMp5fYTFLMo7pQ2xiEb-1920-80.gif",
-        "summary": "Secret Santa or stocking fillers, check out these fabulously affordable treats"
-      },
-      {
-        "title": "How to use the Pomodoro method to clean your home quickly and efficiently at Christmas",
-        "url": "https://www.idealhome.co.uk/house-manual/cleaning/how-to-use-the-pomodoro-method-to-clean",
-        "source": "Ideal Home",
-        "published": "2026-12-06T11:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/EBYfaGU9vWYSYF6mTYaYPE-1920-80.jpg",
-        "summary": "This productivity method could be the answer to Christmas cleaning fatigue"
-      },
-      {
-        "title": "JTX Sprint-9 Pro review: a powerful, easy-to-use treadmill – with punishing programmes",
-        "url": "https://www.theguardian.com/thefilter/2026/dec/06/jtx-sprint-9-pro-treadmill-review",
-        "source": "The Guardian Homes",
-        "published": "2026-12-06T10:00:52.000Z",
-        "image": "https://i.guim.co.uk/img/media/2dbe4ba6be0b7cb69551f98b2f8cb8fb6fc102b0/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7b3b86e517b383a23467805d742bc100",
-        "summary": "What this running machine lacks in entertainment and touchscreens, it makes up for in power • The best treadmills for your home JTX has long offered reasonably priced home fitness "
+        "published": "2026-12-07T08:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/i2gN7zmzBchgH4wBVCKgVf-1920-80.jpg",
+        "summary": "It might be free from forever chemicals, but it is deserving of a permanent place in my small cupboard"
       }
     ],
     "decor": [
+      {
+        "title": "Mouse decorations are the unexpected standout Christmas trend of 2026: Designers share 3 reasons for their surge",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnlsQjNkbTNfT2FkdzhibWJrZFBNUV96VndMTGdYTlVGNHU5UDRuVGdSZ05kQXF6dVF5SGhrdmxQeFRsWU9GZUcxQXY0UTZlNkpQR0tFSFZrNnlUbmVfZ3hrYTFHbjY5MGlnWGJ3YnBaR2hGWnl2S2dISlhBemMxTjZSQ1NiN21QNzd0aEJVOEctT051RnF3NnIzVVJ4WDVVNkxaRnhyQjNBanJnOEFMUkVyRlo?oc=5",
+        "source": "Country Living Magazine",
+        "published": "2026-12-07T12:43:27.000Z",
+        "image": "",
+        "summary": "Mouse decorations are the unexpected standout Christmas trend of 2026: Designers share 3 reasons for their surge Country Living Magazine"
+      },
+      {
+        "title": "NYTimes Reporter Throws Cold Water on This Post-Trump Narrative",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUk1jS05Ld0JLY1BocE5nU2lSYzRyNkNKQWZadTRPaWJKa3A0VHZfaHNOSzdXSlVWWlpjOUVWZklKd0oyUFNmUUl5YlNXS05McExvOGRsb0paVVhSdGNvY2Vza2duOGpqNEM4RVBfd0Y5REx3VU4wWi1hUWJSTTRjZWlsc2RkQm9saG5fVW5YckRJNzBDZVNES1lIT3ZWWFJvaTh2Wk5sajBPZUt1S2IyWkh5NXR5QQ?oc=5",
+        "source": "Townhall",
+        "published": "2026-12-07T11:30:00.000Z",
+        "image": "",
+        "summary": "NYTimes Reporter Throws Cold Water on This Post-Trump Narrative Townhall"
+      },
+      {
+        "title": "Mother Agri Food IPO GMP Today with Trend",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5UZlBiZ0c4cGY0SWVFb2I1b0pkQWVnbzZQWFA2MVg5UU5WRFl2WDJ5QVczVnhnRjNJV1lIZ00tUGFPX1NJVUFjUFgtcTczUkJHNnJGSjREZUs?oc=5",
+        "source": "IPO Watch",
+        "published": "2026-12-07T10:44:20.000Z",
+        "image": "",
+        "summary": "Mother Agri Food IPO GMP Today with Trend IPO Watch"
+      },
+      {
+        "title": "‘After Christmas pa’: Seller’s response to Christmas tree inquiry amuses Pinoys",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV1ZxaXRmb3I1YkJVU2tMT0NkVXdPT2NwX0hESk84RmFYdmRFSGU0Tkx5c2g0d0ZMSi1SVC1SWXU0dEJlTVdhano1ajFVYXVrWFgzT1k5ckpGWHcwUlpnXzRlTE1zT2JwY285djNvMFpXbFJ0VUhjekVIeWx5cWl2cEhkVHVPWWdkV211MVVodWNqdkN1cUJtZjJ5OHhyQnNJckJGMUZ6MmlZdjJrM2xfeDZWUHNuNU5ORjBFVk9URHBtcE1jYW5sRDZYN3VDcDdCTXZv0gHTAUFVX3lxTE1XVnFpdGZvcjViQlVTa0xPQ2RVd09PY3BfSERKTzhGYVh2ZEVIZTROTHlzaDR3RkxKLVJULVJZdTR0QmVNV2FqejVqMVVhdWtYWDNPWTlySkZYdzBSWmdfNGVMTXNPYnBjbzl2M28wWldsUnRVSGN6RUh5bHlxaXZwSGRUdU9ZZ2RXbXUxVWh1Y2p2Q3VxQm1mMnk4eHJCc0lyQkYxRnoyaVl2MmszbF94NlZQc241Tk5GMEVWT1REcG1wTWNhbmxENlg3dUNwN0JNdm8?oc=5",
+        "source": "Interaksyon",
+        "published": "2026-12-07T10:03:11.000Z",
+        "image": "",
+        "summary": "‘After Christmas pa’: Seller’s response to Christmas tree inquiry amuses Pinoys Interaksyon"
+      },
+      {
+        "title": "InCred Holdings IPO GMP Today with Trend",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MTjNOb1JMV014V3Zsd1h6OVo2VTJlc2l6bTBGOUQzQjVTYlluQUlYVmRhbjMzTUJ0TERDUmxOTFZNVjVxcmpNTDhBSkRYLVJhRGl6QmZhWQ?oc=5",
+        "source": "IPO Watch",
+        "published": "2026-12-07T09:46:08.000Z",
+        "image": "",
+        "summary": "InCred Holdings IPO GMP Today with Trend IPO Watch"
+      },
+      {
+        "title": "Gujarat Victory Forgings IPO GMP Today with Trend",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zeWtQQzROR0EwSWdUUVVydllkS1hoWm5rMmhDTmE5dGM1UEtsNE1vd2ZYR0ZxeVhybllySDVwSi1tVlpMaE5uem1UcmlKc3EzcHdOSzRSS3N5X3F2RDZRR2VLdw?oc=5",
+        "source": "IPO Watch",
+        "published": "2026-12-07T09:30:05.000Z",
+        "image": "",
+        "summary": "Gujarat Victory Forgings IPO GMP Today with Trend IPO Watch"
+      },
+      {
+        "title": "How a Design Pro Decorates for the Holidays With a Toddler in the House",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb1FKRmZJSjd0by1ZY1BaSTdOMXFxbVV2OWE0aExXQnhVTUZDbkRVZHF6Ql9Xc2pCVkl4eHU5VFlQd09zbjhfY2hSZkJMRkstZjFyckJEdHMzekdzYlhGc0tvSkVGVlJzOEhFT2RJN2cwMUxuaG1sV2M0V3ZoaDNnbGsxZExCUQ?oc=5",
+        "source": "domino",
+        "published": "2026-12-07T09:14:00.000Z",
+        "image": "",
+        "summary": "How a Design Pro Decorates for the Holidays With a Toddler in the House domino"
+      },
+      {
+        "title": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTExvV3kxcGxnUTV5RXV5bXhTalZsWFhpX2xoLThDLUhUVTF3QVR3S0Q1S0h3Z0dNTlYxdXZBbTl2a1BFOGJRUW0tNVpVc2hfcGlzeUpFTWJxamtkMkdSTkdGd1Z1R2xPaFJ1bDdlempUOXZwVzZCTzJRaHRMZWdrZ0dWa2k2aVZfVHlHZndZVXQ5YlNsei1XWkNuV1FIWkhMeFhNMnZBS3pHclU3MkJGaGduSHNlYkdmdldjazVtakRIMHZRaGgtcHdLaUZBX2txU3NDYmE1RQ?oc=5",
+        "source": "WKMG",
+        "published": "2026-12-07T04:39:58.000Z",
+        "image": "",
+        "summary": "DeVito throws 2 TD passes, Patriots stuff Allen at goal line to preserve 26-24 win over Bills WKMG"
+      },
       {
         "title": "Missed Penalty Hurts Bills After Josh Allen Throws Interception",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hR01uUW00dFZPSTlkYlhYTkduS2l5b19xQTFmeEpkNFVsdlhZdWo2eHVvS1ZyWDQ0UTY1MXdWM0lqYXllaFdzNlBVS2lEaTRZazdreTZPeWUtZHo5ZTBUN20wd2k3YUxWZURWVDdSMA?oc=5",
@@ -108,73 +172,65 @@
         "published": "2026-12-06T23:46:00.000Z",
         "image": "",
         "summary": "Missed Penalty Hurts Bills After Josh Allen Throws Interception cwibc.co.id"
-      },
-      {
-        "title": "Emmanuel Acho Doesn’t Mince Words on Justin Herbert’s Alarming Interception Trend",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOODRTZnpKYTdHQjJCVndiNTNQZjNjRzd3MzJjU0pSSGc5REE3ZGJybjlPY21oUlhOdFpVcmJoXzN3Y3hiTERfUDNTTTVYSGJRQkNKcndhem5rSUgyaFVBamdrNGFPNXdLeS1PdU1fTUJLT2VsckM0TGlWMlhCRlVlUmtZRQ?oc=5",
-        "source": "Pro Football Network",
-        "published": "2026-12-06T22:31:11.000Z",
-        "image": "",
-        "summary": "Emmanuel Acho Doesn’t Mince Words on Justin Herbert’s Alarming Interception Trend Pro Football Network"
-      },
-      {
-        "title": "Gujarat Victory Forgings IPO GMP Today with Trend",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zeWtQQzROR0EwSWdUUVVydllkS1hoWm5rMmhDTmE5dGM1UEtsNE1vd2ZYR0ZxeVhybllySDVwSi1tVlpMaE5uem1UcmlKc3EzcHdOSzRSS3N5X3F2RDZRR2VLdw?oc=5",
-        "source": "IPO Watch",
-        "published": "2026-12-06T20:40:23.000Z",
-        "image": "",
-        "summary": "Gujarat Victory Forgings IPO GMP Today with Trend IPO Watch"
-      },
-      {
-        "title": "Texans vs. Steelers prediction, best bet: Houston’s rolling offense will outpace Mason Rudolph on ‘SNF’",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSXZyb2dmSGpkLVl3Yy04cXFOb083QkQ5eVZpblFaZG9qWklzQVFPYlZmM1dEZW9zVVdyUDBIZk9ncTdfN0U1R2IyVUFvWVc2eFIxRWRRVFRObFRfaTVGWWQ0aWRjZEtXRFdib3pfQXJLSU5CSHdOemxtVlNwN19oYS1tS0lzNUpleTJpT3pvd0dnOUd1eWxNR1N3enlmWHJQaEpORDROU0pwTE8ySUxMN3dOUlhXeDRIaUJCbWZiNA?oc=5",
-        "source": "New York Post",
-        "published": "2026-12-06T20:00:00.000Z",
-        "image": "",
-        "summary": "Texans vs. Steelers prediction, best bet: Houston’s rolling offense will outpace Mason Rudolph on ‘SNF’ New York Post"
-      },
-      {
-        "title": "Mehta Hitech IPO GMP Today with Trend",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9oT2lzWEluNHpfdmNYUXVibDJ1Q2tyOFlzZXF0X2RMdk9lSTg4ZHFJaVg5T3pPVU16MmdjcmsyeEJwTm9TalFFZ2E0akYtX2hiQnFxVEZuOVBUMG9KNmpaWktR?oc=5",
-        "source": "IPO Watch",
-        "published": "2026-12-06T18:57:58.000Z",
-        "image": "",
-        "summary": "Mehta Hitech IPO GMP Today with Trend IPO Watch"
-      },
-      {
-        "title": "InCred Holdings IPO GMP Today with Trend",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MTjNOb1JMV014V3Zsd1h6OVo2VTJlc2l6bTBGOUQzQjVTYlluQUlYVmRhbjMzTUJ0TERDUmxOTFZNVjVxcmpNTDhBSkRYLVJhRGl6QmZhWQ?oc=5",
-        "source": "IPO Watch",
-        "published": "2026-12-06T17:15:34.000Z",
-        "image": "",
-        "summary": "InCred Holdings IPO GMP Today with Trend IPO Watch"
-      },
-      {
-        "title": "Red Sox received perfect pitching staff fit from Padres in Jarren Duran trade",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdFdhSjBXa0dnUURYeU5sc28tdF9FRkIybVB5RzdiZDBQNjRuc2UzdGd3Ulc3UllEY1h3MjVRbjlEX0dYeXZ4NktUd0NjUllvanFsZnFZLWdRQjVIZFk2NGZCOFZ2VXBhcGdhbndUS1N5eVNsMU9QQlB4Ukp1QmJEemVjVFAtVkFsYTFhUkgta05aS01nbnZ6NW45OGJKdEJjZUNYaWZCdw?oc=5",
-        "source": "BoSox Injection",
-        "published": "2026-12-06T16:42:37.000Z",
-        "image": "",
-        "summary": "Red Sox received perfect pitching staff fit from Padres in Jarren Duran trade BoSox Injection"
-      },
-      {
-        "title": "9 Vintage Holiday Decorating Trends Designers Love For A Classic, Nostalgic Christmas",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNY3BaRUxmbVJYZXVOdS1vQVM3Z2g5TnB2TTFaX08wdDNJTTh1MERfSXhTZ2psTXR2MnlONXZHV1NEdGxfa19DaHEybTRiVThBR2lrZXFCU1lNN0J1UmJYdnBUQ0p6UFRtdGJSc1FEbnhrQUVUcmdZOEJYOTlNSm5PMDU1SzdJQTBlZ3c?oc=5",
-        "source": "Southern Living",
-        "published": "2026-12-06T16:10:00.000Z",
-        "image": "",
-        "summary": "9 Vintage Holiday Decorating Trends Designers Love For A Classic, Nostalgic Christmas Southern Living"
-      },
-      {
-        "title": "Furniture Industry Sees 'Lipstick Effect' as Interior Accessory Sales Rise",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONUlodmYzNU5oSUN2LUtuUHAzS0tjX3VRMGNXYjg2c29Cb2lNUzd2TFNOeXEyQVNWWjdhUDdHWFdQdXJDWDVGVmVMbk9IcUNTdHFwTjBONWVVdjA4ZUxvRW1ldmdyN0Z1TFFkOFpUVTVzTnpMVGFfMU5oZkx5MjB3TFg0c2E5eC1o?oc=5",
-        "source": "조선일보",
-        "published": "2026-12-06T15:41:12.000Z",
-        "image": "",
-        "summary": "Furniture Industry Sees 'Lipstick Effect' as Interior Accessory Sales Rise 조선일보"
       }
     ],
     "shows": [
+      {
+        "title": "Mozambique: New 505.3 m² fish market opens in Chinamacondo, Savane — Photos",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT3hVMi1UVWdySkNYdlhLN3JHNjVpeW1GeDNSb2xUVkV1LVV5VmxEYmR4WmtvQ0F5ZnY1WER3UXBsNjg0VXB5a21IbFlDUDJDaHNCcTNKUXJlLUdqZzZoZWVlaUlOWG9wUHJ2bmNtZWs3WXB1UXdoNk5ocnVMRlk1UWpRT3huc3ZBc3BVSzRaQ2hzbnB3UGlFa0ZPeVUtaWZTd0swSGppMlJJaTVfd0YtMA?oc=5",
+        "source": "Club of Mozambique",
+        "published": "2026-12-07T12:03:40.000Z",
+        "image": "",
+        "summary": "Mozambique: New 505.3 m² fish market opens in Chinamacondo, Savane — Photos Club of Mozambique"
+      },
+      {
+        "title": "Sen. Tammy Duckworth on budget talks and funding for the Iran war",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSndydF9PdmY5TUZjZE5GVGcxcDVodVVrMnY1cEVFRnhaRHNpcUJJNjl0ZkU0Q0ZNenc2YVJPNGJYRi1FWU9TbHA5Q0JrVVpBTVhxOGJSRzFLY0ExTGk5d0hIdzVrSW92LXU3bkM5VFZiQTlQRXB4NzVJbGljWXNpNDVialVQVjZTT1poNDE2dTlkNm4wcXJSNXpQbjhuSVBNdU1FM1h4VmlfWXU0azU3cQ?oc=5",
+        "source": "Northern Public Radio",
+        "published": "2026-12-07T11:40:54.000Z",
+        "image": "",
+        "summary": "Sen. Tammy Duckworth on budget talks and funding for the Iran war Northern Public Radio"
+      },
+      {
+        "title": "Erykah Badu & The Alchemist: Tiny Desk Concert",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcHlEX2xmVE9zbVNkMUR2TmppbU1vZjJ0cWp6TlpWSnRDUlFOMk9tdi1wVXMwc1VBYk12Ym81Nk5YVkZYdjZYZ1RlZHpnWlFXRWtlZ2ZkUElNel91a0l1WnBndE9LM280ZVVhRkZZd1lFTXJEaFJ3Nm9VWFdraHhKTmw5T0hMdjJiUDlUYkF6QVl0NWd4?oc=5",
+        "source": "Northern Public Radio",
+        "published": "2026-12-07T10:06:20.000Z",
+        "image": "",
+        "summary": "Erykah Badu & The Alchemist: Tiny Desk Concert Northern Public Radio"
+      },
+      {
+        "title": "Illinois General Assembly honors former DeKalb County sheriff with highway dedication",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcms0cWRPcVpJYmwxeTk1Ny1wZ19OVm9wU3ZndlhmdFhuRnVhSk1BQXVKNHZSTFdnY2RIZGEza3pMNlpVUHhxOFZNUWJ1RUliVDdQb2RGWThPX3RuaXFRRE5RckZoNjQtQnBGTjRTeHNxc1RXTHBaYTRqS3ptRkp4YUN0Q1Jzc2pfVXZVSWN3WWprWDg5UEd2NGYyWS1iTllybGp6RkplYnJHMVUxV2FXMk8wUFUwMlJFV0xIU240d3h5MzZxUkNnbmNYZ1Y4dHlMSXYtM3FuV0gxZw?oc=5",
+        "source": "Northern Public Radio",
+        "published": "2026-12-07T10:05:16.000Z",
+        "image": "",
+        "summary": "Illinois General Assembly honors former DeKalb County sheriff with highway dedication Northern Public Radio"
+      },
+      {
+        "title": "Paladone WeCool announces 2027 trade show line-up",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OMzVpWUc1ZWdKLW52Y2w4Q3N2LUd0TW9PbHlnS0RHaUxrU1dMN001M3d4RmhhajVMbEVFMDJHUGVQUVN2X0MyT1F5bjBHcFNJS2toUlQxVGNWcVJfX3RPZnNzcmFuTnVSZWFWT09Fb1RzMFg4UDhXZUNBMEU?oc=5",
+        "source": "Licensing.biz",
+        "published": "2026-12-07T09:28:36.000Z",
+        "image": "",
+        "summary": "Paladone WeCool announces 2027 trade show line-up Licensing.biz"
+      },
+      {
+        "title": "CLOISOO Brings Korea’s Royal Chilbo Tradition to the Global Luxury Market",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBuaFhETzJLS0hqdmZHd0YxeFl4S2ItTDVMSkMwbHZISGNNQktLd2FWLVBjOWdiZ1hUamxqX1JGQ0NtM0M2Z0hoeUJ6ZzdobFJHeVJQNjJIbXhkMzMzYXlKWUxyR3dwdw?oc=5",
+        "source": "동아일보",
+        "published": "2026-12-07T05:25:11.000Z",
+        "image": "",
+        "summary": "CLOISOO Brings Korea’s Royal Chilbo Tradition to the Global Luxury Market 동아일보"
+      },
+      {
+        "title": "SALONE DEL MOBILE.MILANO AT ART BASEL MIAMI 2026: BRINGING ITALIAN DESIGN INTO THE GLOBAL CULTURAL CONVERSATION",
+        "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPMUVfZF90UE04WjZmMHI5T2xPU3hWZVpWamlYLVFvV3lUQTJGd0RBSWlWczVMVmk4aTNkXy1nZHNvX3JhYUlSWmk2eVItOU1QQ0o3Mnc3TEZDNzZtSENaR2tsbWpVRDI1WjBROUpMXzk3RkNicTFuUHU4bjktaGt6ZTVTWnBXLW95cm1rU0VQS3ZhNzZnc2Y0TTh0akRTWGtIMEhpMFdnVzdCTldBZFl4TWhMclRrZndSWEZUTEREZ01uYXQ1U1Y4UGtCN2UxcmNrdVlxMWU1d0VlTmVlZ1lxT0lXdTlUcW5ZNXJfYWFLcnVMMHdhbEFUNkNFQzV1ckpsVEVXRHFNamVSWUdZMHBSSi02Z1c1dWVLSm1ZTVplekhOR2dnaEU4N2Fmd2tTcF9DVllRNWxMSWNnTkIxcjUtcl9TRGQtcmM?oc=5",
+        "source": "Sugar & Cream",
+        "published": "2026-12-07T01:04:58.000Z",
+        "image": "",
+        "summary": "SALONE DEL MOBILE.MILANO AT ART BASEL MIAMI 2026: BRINGING ITALIAN DESIGN INTO THE GLOBAL CULTURAL CONVERSATION Sugar & Cream"
+      },
       {
         "title": "heated glass molds around collected natural stones in michal ben david’s vessel series",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVlB1VVZGTDBKYVpheTlsNVlvSHhsYWx1YkZfV2dvbXJsU2VUMTNtX1NKUlZ4VnJqME9YYXlmM0x3RmlXTmNoTFY1MHhnMmhHZnhtQlFXZ1RQZG1vM3JVeXh3c0ZWdlJJWnF4RXA0enViOTdJT0R5enhYNE1VRUN6ZmtFeWZTZ0RLNmdfYUtDNXROeTF2SnhsOXVhRDFQVnVVa3RtdjZB?oc=5",
@@ -190,136 +246,80 @@
         "published": "2026-12-06T17:15:22.000Z",
         "image": "",
         "summary": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis Northern Public Radio"
-      },
-      {
-        "title": "Jamie Young Co. builds its furniture business one piece at a time",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPazdXZW9Cc040VC1YR2RDcTNkcmpSTE9ZQ1drOWY4NVcxQVh3bFpsM1E2NUdZWS13bjZOU3pzakRTa2I2NTVIZzBwOWVVR1d4S0tIN1p5SDgwUkozTmhJSzZTbDVqczkxZnFXVU9mYy1PRzNvcW5JaFo1dWdOc2VTY1pRcDRBclRoWEVFTEVydTJwb1FmQnVSelBRRUd5TTlJTUR2ZXA3SE9KTDkzMWs5aWozTnlHUHhqQzMzb2diQnJDSHVf?oc=5",
-        "source": "Home Accents Today",
-        "published": "2026-12-06T14:29:12.000Z",
-        "image": "",
-        "summary": "Jamie Young Co. builds its furniture business one piece at a time Home Accents Today"
-      },
-      {
-        "title": "Christmas Gift Fair returns to Randles Hotel in Killarney this December",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVFPa2hkcldqcUVpYzJvVHN3c0s0cjBIc3Y4cVJYdWNYR0cyM1M5VmZrbjAwTnNDci1qdlpkeGhzQmdyajhRSWp0cHBNTlg3aVpqNVlpdERyR3dPU1hHUFlDeFA4cmtWV1hNek5oMkJnV2RoWW9wVkl0c1V4bmdNbENodlpNRWZwRXJEcGZaTHNNTDV2STlTb3lCR0tHZGYybVJjQ3gtYWxrcGhqd2JOM01nSzdCVWVReEtoX2pYVnd3VTZITUpr?oc=5",
-        "source": "Irish Independent",
-        "published": "2026-12-06T05:00:00.000Z",
-        "image": "",
-        "summary": "Christmas Gift Fair returns to Randles Hotel in Killarney this December Irish Independent"
-      },
-      {
-        "title": "The 2026 Christmas Table Abandons Red and Gold for Five Bold Choices That Change Everything",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUEtTV09KRHlMVnctRGt4THpvWE14QVZBYjgzVGlIWk9fT29OT1ZraW8yWW5kNS1lM3daZHhzbkxQVHlkSzFNdEoxVkRQRjBqRlMxWldEVmJEckdqSkFJLXdhbjdIQXloR19QckJkZDdFa1JYTEM1a3I1QTFRSGRnTTM2MTdQMmJvVHpkREMyVTZ3ZDZLRHlIaHRWQ0M1RjMteVVtOWJFS3lfbnFfcWVTbVJOMTRPYzFQSVpFVTBwTDZEQzYxYUNGSEFQQ3NmalFwbTV4TQ?oc=5",
-        "source": "Paris Select Book",
-        "published": "2026-12-05T20:04:19.000Z",
-        "image": "",
-        "summary": "The 2026 Christmas Table Abandons Red and Gold for Five Bold Choices That Change Everything Paris Select Book"
-      },
-      {
-        "title": "Paris Jackson scores $1m win in father's estate battle",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUlp5NjRVcmVCcXlMcU81Q0hndnF0c1l5cXR0NEZzOTYxb0tyeGo5VHBSMzJRTFFwM2FpYS1BU1I2WnZLRU5adW00SE93NUhxZkdmM1Btc2oxX2NPbjl6Q0E4UDZQVkZDd0Vua2o1Mm1OWmkydmpmVHYwVi1fNmhhc0sxNVJ2dDhWX0V2QnlB?oc=5",
-        "source": "Geo News",
-        "published": "2026-12-05T17:39:00.000Z",
-        "image": "",
-        "summary": "Paris Jackson scores $1m win in father's estate battle Geo News"
-      },
-      {
-        "title": "A warehouse and shelter for the homeless: an abandoned van on Via Olanda in Quartu Sant'Elena has been removed.",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbFlpVm1VY3lXb0lwR3VxM2xPcU5oSjYwSHJlOWpKZGNFWEg0aTd2Y1dITjdHVU5XdmZVSEJVRnVSa3l2Tzd2WThRdWhTd0lTTW1rT29rWWZ0Y0s4WC1QOHM1dEk3RFVkdjBRajlXc0tSQm16aGVBS2VyNEg2NXhzQmFKX21UNEZkR1FTYVBKbnphYncwVk1fTjhmUmRMSUt6dXl6TFRBR3Z2QUh3V1VWSkZ1MUc2V3NKX0pSV0ZMQ1ZIcWdxb01IaXNUUFVjM0dUdDNNUDhpRE11Y3J5UXVla0xBS3dzelBJZE13MWh5Rkd0MW9rNzFYVNIB-AFBVV95cUxPbFlpVm1VY3lXb0lwR3VxM2xPcU5oSjYwSHJlOWpKZGNFWEg0aTd2Y1dITjdHVU5XdmZVSEJVRnVSa3l2Tzd2WThRdWhTd0lTTW1rT29rWWZ0Y0s4WC1QOHM1dEk3RFVkdjBRajlXc0tSQm16aGVBS2VyNEg2NXhzQmFKX21UNEZkR1FTYVBKbnphYncwVk1fTjhmUmRMSUt6dXl6TFRBR3Z2QUh3V1VWSkZ1MUc2V3NKX0pSV0ZMQ1ZIcWdxb01IaXNUUFVjM0dUdDNNUDhpRE11Y3J5UXVla0xBS3dzelBJZE13MWh5Rkd0MW9rNzFYVA?oc=5",
-        "source": "L'Unione Sarda",
-        "published": "2026-12-05T14:23:13.000Z",
-        "image": "",
-        "summary": "A warehouse and shelter for the homeless: an abandoned van on Via Olanda in Quartu Sant'Elena has been removed. L'Unione Sarda"
-      },
-      {
-        "title": "New Mexico Makes Statement Toward College Football Playoff",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWFZKYnhBRTZKMTI4UTRnZDN1dE5XZHZsbUpjY3J5R3VkU1Z4d2xYRWxZWldIeXBSUkZKUXVtaDZTNE9OcHVFa2FIejUzZFBZdkJaWHlzVGRnXzFVbWUyaVc3d3B1UDNkMk96ZW95d1UwVWpLTm9Cd01NU0gzTHp2UU1vdDdkRUNXMHNGLTdSUDJHVFZ3Z3V5X2ZB?oc=5",
-        "source": "Heavy.com",
-        "published": "2026-12-05T13:41:58.000Z",
-        "image": "",
-        "summary": "New Mexico Makes Statement Toward College Football Playoff Heavy.com"
-      },
-      {
-        "title": "Why Did Sonni Pacheco and Jeremy Renner Break Up? Is She Dating Someone?",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11TVM1LUZoWHhVRlNFUURudU9aZDFBTHBPRVJRU2pMMEhxYjNzbE1adWFOZDRFRm9IcEpIMk44eTBqR09HakswRGFyOFdONHdSMHNFR2p0S190UlBuRzRERkZxdVUyUQ?oc=5",
-        "source": "The Cinemaholic",
-        "published": "2026-12-05T12:11:03.000Z",
-        "image": "",
-        "summary": "Why Did Sonni Pacheco and Jeremy Renner Break Up? Is She Dating Someone? The Cinemaholic"
       }
     ],
     "retail": [
       {
-        "title": "Mayor Baraka: Why Newark should be the next home of the ESSENCE Festival",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb2JMYVJ6aVEzLVZCb1YxWW9oZVVCYlM1UnFtcFJTbm9vVlBOekNNZVpqanFmVHBXU3ZjS3pHZ2FnWnlGTE9kblk3bWZiZElYTDhoeEp6M3lvUURJZDhycjZScWVLNVE0YVYyb2ZwVUZZT3pxMUdQWWM3aC0waWU0ZjF5M3hfSkJUbEhBem5XTUFVakc5dXl2QTBKYU1oQ0staktfSUpfZG4yUHJaLVJTaHFxZjVNY2l1ajgwLWRB0gHSAUFVX3lxTE5ORUdQak05aURfS3JMWkwwdmZCZUhJcjV1dWdmMWdRRmlqRWRCUXMwUDdzd2xOQl9pemhXOVNYZXpXR3VQUEZ4T2pEazlFV2V0V0dSdTdVazlxMFd2cDBCTU9rcDhQZlVCVXRIRmxtSmNtem1hendNek5nbXFLakNod2J2TWRwOURKRWJWX2JkYkFzeEVPUjdzbkRMX1ZaeU5Jci1GTGtGOXdiNnd5YWI4OGZ6a2k5X0xyRVREWnhGRXFxRjJiWHVCbXZaQ0tQWXVnQQ?oc=5",
-        "source": "NJ.com",
-        "published": "2026-12-06T18:00:00.000Z",
+        "title": "Inside Ariat’s landmark two-week London bricks and mortar trial",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWVBvdC02WEhFVUFtMTMwQkpsRk9talRkd1JOWFVQSkJxY0RRMElhcm9lZ01SdUYxZDJLTHhzWHB1bHQ0emxFZmhvcGVsaldBR2V4THJlLVZnZlY2VDJ5WFNwa2N3RGxNUDUyZDZVcnMzMHJhSGQxNHp4aF8zdzhhLTBqcndHN19idUszWWRVY2JzaGhVMDRSSHo4aGQ0cUtxN1VIaWJKNW9hTnlw?oc=5",
+        "source": "Retail Gazette",
+        "published": "2026-12-07T12:38:40.000Z",
         "image": "",
-        "summary": "Mayor Baraka: Why Newark should be the next home of the ESSENCE Festival NJ.com"
+        "summary": "Inside Ariat’s landmark two-week London bricks and mortar trial Retail Gazette"
       },
       {
-        "title": "Approved bill could keep the Bears in state | Los Angeles Times - newspaper",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNREdRREwzMjB0TlJfSWh5c0dIYXg4Rjl4WHNtMVUwM2ladDU1cXA0Qmg1OTVBM19QUDFZQjNGR0k2WWw1N2dvY3ozaTdtdEVqUGZVNTFkOGRqQllNVVlDVXlJZzE2cmNzM3RZeW9WeUlIOW9JQmRDdHUtaW1rSzFSZkRFMWpvZ3dCMEV0QjJfTWhqZ19XZXg4ZUZxVmVxbEJQQVRpRTJB?oc=5",
-        "source": "Magzter",
-        "published": "2026-12-06T16:01:28.000Z",
+        "title": "No Problemo Launches John Lewis Drop Shop Bedding",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VWVFHQ0hQa3NOWkgxWmYwcXJYNkFlTFZFWU4zbVppcldtbDNoZlVHTHBVdnZkM0xBUHFDUnhnLVEtM1h4eXVSNmYyRUNGN3lOQlk1QjFiTnJkYWFkNDBDODFocl9PTmtaOER6TGZ1eTVqWmM?oc=5",
+        "source": "365 Retail",
+        "published": "2026-12-07T12:25:37.000Z",
         "image": "",
-        "summary": "Approved bill could keep the Bears in state | Los Angeles Times - newspaper Magzter"
+        "summary": "No Problemo Launches John Lewis Drop Shop Bedding 365 Retail"
       },
       {
-        "title": "New future emerges for former Market Harborough WHSmith store",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQ3I2al9jSjlJbmNMZ0pZX09idHhjOU9Ea0NVcnFKdGgzd2JvNTZLSFRZa2xucklWYXJXZmVSZV9pVlNwNkRfQzNWY09mSEtqVGhFME1tX1g2dGY2VmE5cnlqakFoUkpQcWRYallISGs5U1k2YjdVYXFLYXIyTG4wTTMyZlMyQnhacEpZSU1KMGxKWHg5bWRqc2Vlc291d24t0gGmAUFVX3lxTE9rYk13YzZWTjRaN2JiMmJTdE53eTBEaW5Hb2kyNTVmc2dGel9rcDBlVmhUQkZqS2dhQ1NmanQ2SEYxYXA5SjhXeENtU0RTOFRTVVdTaGZKOXUtbngzUmYzZE1DaktreElTbGpOSURidUpVMzVzRnY2ZmRSOVFaWkxoQjhIMmxpYlFaeHI5OGNMMEM4ek5Nb2MwczFMU1g5VjhERGZOa0E?oc=5",
-        "source": "Leicester Mercury",
-        "published": "2026-12-06T14:44:00.000Z",
+        "title": "Lush, Currys and Ikea join speaker line-up for RG’s In-store Horizons",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTUZwVzY1VzJHNWZvWUU5Ml96NDBoNFNUckdpLVEyVkJyOS1VMi1KSTEwWlcxRGs1VWlKWWFQaWI0STdscDFORm5ZSHRBZnZnd1J4T1ZLSnB4MUtZREthNE5MYkd4Y0tNdnAtcGRJaW16NGMwX281Y2dPSlFjQTNKeDN5WkMzRm1EcTJodg?oc=5",
+        "source": "Retail Gazette",
+        "published": "2026-12-07T11:54:28.000Z",
         "image": "",
-        "summary": "New future emerges for former Market Harborough WHSmith store Leicester Mercury"
+        "summary": "Lush, Currys and Ikea join speaker line-up for RG’s In-store Horizons Retail Gazette"
       },
       {
-        "title": "FOX Business Rundown - \"His Days Are Numbered\": What Nvidia's Senate Grilling Means for Wall Street",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMTRpdm5oU2JuZEJXZTB2VThwdzVqcWFWWFJYalNZc0FzekNUSjV2UDJ5Mm9lUWxWTEhNRi1RTlpua2ZDQm11UzNaSUoyVGo1SnpsNm96dmhQOE4wSXk2Z1ZodnkzLWNjU0NWWXp5QTUtY2dNU2x5TzFuWWhGVE1wUHlUOWRibWVDV1VFTTV1NWpOcG1yTkZIZ3JFU0VwclFoUVJQUURwOEd1RjZ1NTdjdEN2RzhTTUg3bEtHZm1hNXFKbVJjdTU0?oc=5",
-        "source": "FOX One",
-        "published": "2026-12-05T22:15:00.000Z",
+        "title": "The Cotswold Company to open 18th UK showroom",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORXNwOElTUTA3VnpTLTZCa0pXcEhCX09oMnlTeklYS1l2OEoybXN1aE5JeVR4S2Y2c0QyVFQ1WHI4VVZOend5YjhIcVNYbUtaLWZLQXFXbnZEQlN3MEQwT0pYeGl2OXh6ZUtGQWNGMWc1QVZONlVzNFFVWDFJN09tRnNvMDExY1IxNHQ4T08walp3VmRPMXdWMk90TmVFY2c?oc=5",
+        "source": "Punchline-Gloucester.com",
+        "published": "2026-12-07T11:50:10.000Z",
         "image": "",
-        "summary": "FOX Business Rundown - \"His Days Are Numbered\": What Nvidia's Senate Grilling Means for Wall Street FOX One"
+        "summary": "The Cotswold Company to open 18th UK showroom Punchline-Gloucester.com"
       },
       {
-        "title": "Somerset outlet shopping village to welcome four new shops for Christmas",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPM1kzMnpQZ003ekZZa2N2ekh5Q3RqMlFKRVNnWkxNa3NKQWR3bzU0NUp4cEx6WldNQkpwNG5aTDl1QUlUMzIwWHh2RkVHTkFPazhWY0lGMGUxWVNORXlyaFpQUTVvX3EzcWNuZXU0VC1uQzNUNDg4ejROTWM5SjB3ZmFXSjJtVElGdmI1d1QwM0F4UDcwc1Vjclhjdlg3aDZZQm8ydA?oc=5",
-        "source": "Somerset County Gazette",
-        "published": "2026-12-05T05:00:00.000Z",
+        "title": "The long-lost department stores that once dominated Hertfordshire shopping",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMHVtRW5BXy1wZWIzQzJyMlFGYzZEb2wxN1g5Tk5DTlRfdmhXQUdhdk1MWEg3elBWX0liVVh1SGdFT1Z0aVRxaEhubzE2NWtFQzZuTTF2S0xTQVdvZVVsNjMzTGt0dVpPdnZKbHVnSUQzYVFsYnctck9lMFMtbkRGckRqNHhoeXZ4QkVOUy0wQURaa01xVTI1VmxJZw?oc=5",
+        "source": "Herts Advertiser",
+        "published": "2026-12-07T11:06:59.000Z",
         "image": "",
-        "summary": "Somerset outlet shopping village to welcome four new shops for Christmas Somerset County Gazette"
+        "summary": "The long-lost department stores that once dominated Hertfordshire shopping Herts Advertiser"
       },
       {
-        "title": "The South Yorkshire street that's a 'hub' for finding bargain designer and antique items",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd3JERGluNWJsRVR5ejB3ZGNuZFVuay1ORmV3QVFhUjNwWVdTUE9XbzY5eTZQaVYxU3k4Xy00SDcwbm5yWm03U1Z0b1FfVWR1Q0N0V05NSTE1c2g3QjJ2a3VMclIwbDY1ZGNtckpRSTZJcU42Q216ZWp0S0x1TzBscjBUNUhtTmZ1UU1OdDlhQ2lKWW5uV3V1d2xRSQ?oc=5",
-        "source": "Yorkshire Live",
-        "published": "2026-12-05T04:00:00.000Z",
+        "title": "Fashion’s missing layer: why brands are easy to find and hard to understand",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPV0gwbm1oWl9xX2Q2Z0hibTBid1duSXlNM3Z2XzRaazA0aTZRcFJUSUU0LTVOdEF4UjVNa09kdFJpN19vWDU2UlQ2U1o5Z21sXy1nSFJrY29ZWENJV3ZhTmpLWTdiUkl4emY5VFJlSHljdWQ1YUYzM3RWUHlocjJpZGVyZzJNcDFNMnplT3hWMzkzVTBNMVhZdTgtbjJZYlJMWS1hdGE4eWtYMHhTaExnUzJzQ1JUZno0WHBJ?oc=5",
+        "source": "Retail Gazette",
+        "published": "2026-12-07T09:58:05.000Z",
         "image": "",
-        "summary": "The South Yorkshire street that's a 'hub' for finding bargain designer and antique items Yorkshire Live"
+        "summary": "Fashion’s missing layer: why brands are easy to find and hard to understand Retail Gazette"
       },
       {
-        "title": "Top Houston developer says Trader Joe's may be coming to Rice Village",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYXliSVNHNzluX1hXR2pzdEhqWVFLQ3JGNXROM1Z1aHBMTGpCcGNmUUFtYjE0bTB0endWckw2cGhZSW5MZkNSeEJFVEJ4Z2dJSGNQVHE4QlZZYk5CaHBRc2w5dU4xU0hKVFB4WVhuQ0N3Tk1ReXE4OGplbG0tY2RQaF9NQ1psZw?oc=5",
-        "source": "Chron",
-        "published": "2026-12-04T17:23:18.000Z",
+        "title": "Major British homeware chain shuts 33 stores in latest blow to high street",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdkthdU1PSXluX3dLTlhLYjdobmo4Z3V2bWh2dE5OMUdHUk9Remt1Z3hYMmdQdXc4MEFzSzYxUTdXeThlcERDQ21wUW9RUk9rZjBoT3B5RjN2aGRqQjR3OGhPd2IwdVpsRFdIRnM0eGptWkZMNWtHU2JES0FONG9aeE53RUdwSGUxUUZTUzZrZTJSeW9WX3c?oc=5",
+        "source": "The Sun",
+        "published": "2026-12-07T09:11:00.000Z",
         "image": "",
-        "summary": "Top Houston developer says Trader Joe's may be coming to Rice Village Chron"
+        "summary": "Major British homeware chain shuts 33 stores in latest blow to high street The Sun"
       },
       {
-        "title": "Ross County vs Rangers Scottish Cup fixture details & TV pick confirmed",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUEF2dVBqc1VmbmMySkw1YmRLT1ltVFlOUGU3TVJ0czZKc20tNEktQ01jc05iT2pfMlFZNDg0N2hFd2F3bEpwdkNfQUFQcmVRaHFCZG9DMkxNMlhRaW1vSm1CS0NkZ2JBRk9IcVZwTGZrdlZqT2o3NmJNZ1pWOUxTSnlVX0xJa2xHYW81elJNZ0J0QXBjMVlETXVsMlpuU2ZiWU13NXN3QmU3NUJKTmFZaVJrZw?oc=5",
-        "source": "The Rangers Review",
-        "published": "2026-12-04T16:02:36.000Z",
+        "title": "Topps Tiles profit falls 89 per cent as store closures hit sales",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY0lzRFd5SldmelN3SWRMR3hrTm9lNVUteG1jemdfUXFsdWNyMXJDekdNelZFTUlIY2lhMVVxNzFpSkJFaWlKeGxBZkZhUmJtUk5LSDhyT2ltaTBrS011Y3M0NzE3ZG5Nc3JxZGdZQlktZlVqdndnaHVmdE95aGFQZ29XUXpJTWxjT2lUZmF4WGFaODA0XzV0T2NVS21sTFpYRlF0bVlDTGNYRmxDQ1lr?oc=5",
+        "source": "Retail Gazette",
+        "published": "2026-12-07T08:50:49.000Z",
         "image": "",
-        "summary": "Ross County vs Rangers Scottish Cup fixture details & TV pick confirmed The Rangers Review"
+        "summary": "Topps Tiles profit falls 89 per cent as store closures hit sales Retail Gazette"
       },
       {
-        "title": "NEXT plc (NXGPF) Seasonal returns chart",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pTm45VGZkU3N0WDFJSjduMzJvMW5sZjg3UnpqYWViYmRzc0RCdlRGX3BfMDhPM2VQTEdZY0hodjZNQWt0SGxNazg0Tk5MOXl1aGtmMFY4VUhMbEkxVGpnS0VSTQ?oc=5",
-        "source": "Yahoo Finance Australia",
-        "published": "2026-12-04T15:05:33.000Z",
+        "title": "John Lewis sells a Pop Mart collectable every 90 seconds at Christmas launch",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNHdmeXNMYkpONGlPSXVRaUtOTzNYNktjeW5mck9jeXZzSDlEVDBBRUpzenRaWDVvSDlsOWc0Um5uU1NFOEw5d0FEVEZyTU5fLVpwSDMtY0xBaVp0eU1FVlZMUnl3RXA2bXZHUXd5LUppSVJCb01Nek8zUll0RXRBQWpYQ0xtWDRraXVTd3h4c01EWUxQQkRtM1RXV2twa0hVbWUyMlUtNTNCaEtCZzBhM01BNVRoWjJ0MWpCa0ZnZw?oc=5",
+        "source": "Retail Gazette",
+        "published": "2026-12-07T08:46:42.000Z",
         "image": "",
-        "summary": "NEXT plc (NXGPF) Seasonal returns chart Yahoo Finance Australia"
+        "summary": "John Lewis sells a Pop Mart collectable every 90 seconds at Christmas launch Retail Gazette"
       }
     ]
   }
