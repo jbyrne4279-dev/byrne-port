@@ -1,106 +1,138 @@
 {
-  "generatedAt": "2026-12-11T23:30:38.539Z",
+  "generatedAt": "2026-12-12T14:48:14.172Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "Women’s World Cup Draw: Breaking Down the USWNT’s Group Stage Opponents - Sports Illustrated",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWG5nYkJrSWNPODRjTGl3clFrX1dkOHdOQm9QV0UtSzBTVXg4TlR5aThxTVYxOXI2Z1pTUXRWUlhJaG9kVHdxdmwtYTVzSTFQeWY2THdiS3ExZnRqRXRNbFVWbFduWG9xQ3E4d2toMmxlMElSWlRvTW1fN1BQWUdXa1JpbC1BbmNDOXNubFV6eUcwNk0?oc=5",
-        "source": "Sports Illustrated",
-        "published": "2026-12-11T23:25:16.000Z",
-        "image": "",
-        "summary": "Women’s World Cup Draw: Breaking Down the USWNT’s Group Stage Opponents Sports Illustrated"
-      },
-      {
-        "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
-        "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
+        "title": "Eleven dead and 1,600 injured after huge blasts at Serbian explosives factory – live",
+        "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates",
         "source": "The Guardian",
-        "published": "2026-12-11T23:13:16.000Z",
-        "image": "https://i.guim.co.uk/img/media/5b68776fcac2fe47004f94d146159b4869daf3d3/529_0_4200_3360/master/4200.jpg?width=140&quality=85&auto=format&fit=max&s=6a27a681e489c34bdf1c3c2fe7da1206",
-        "summary": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked to Manchest"
+        "published": "2026-12-12T14:33:00.000Z",
+        "image": "https://i.guim.co.uk/img/media/438e6ef45486b8c4206bc4b6f733d6231e04545b/265_0_3327_2661/master/3327.jpg?width=140&quality=85&auto=format&fit=max&s=f5f234bde79ec692018d91d6ac569cd8",
+        "summary": "Authorities say they are investigating all possible causes, including ‘sabotage’ Full report from Serbia In pictures: scenes of devastation after the blasts This drone footage show"
       },
       {
-        "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
-        "url": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+        "title": "Incoming Los Angeles mayor appoints all-women leadership team",
+        "url": "https://www.theguardian.com/us-news/2026/dec/12/nithya-raman-los-angeles-mayor-women-team",
         "source": "The Guardian",
-        "published": "2026-12-11T23:12:29.000Z",
-        "image": "https://i.guim.co.uk/img/media/4eb92fa0525ec9a775168e79ed519d0a43d07587/60_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=ae47bc028dd17e4ed4f47d70a7b9a110",
-        "summary": "This live blog is now closed. Our full report on the shooting can be read here: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on "
+        "published": "2026-12-12T14:30:37.000Z",
+        "image": "https://i.guim.co.uk/img/media/de0553be8f1e9959d7a8cc2b36c929f7d7aa7bef/1044_0_5609_4488/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=39ce0e3185ed1ebd0ed2d144509f9c93",
+        "summary": "Nithya Raman named seven women to senior roles in her administration, including leaders overseeing homelessness policies and housing development Nithya Raman, the Los Angeles mayor"
       },
       {
-        "title": "At least one killed in shooting at Milwaukee Islamic centre",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published": "2026-12-12T14:21:38.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+        "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it."
+      },
+      {
+        "title": "Huge blast at Serbian explosives factory kills at least 11 people",
+        "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
+        "source": "The Guardian",
+        "published": "2026-12-12T14:17:52.000Z",
+        "image": "https://i.guim.co.uk/img/media/094f5bc9fcf490e9be907df8d0d584a68594c5c9/836_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=c85702d46220357eb900f79406a90d8d",
+        "summary": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade Europe live – latest updates A powerful blast at a Serbian explosives factory has killed"
+      },
+      {
+        "title": "Manchester City vs Chelsea LIVE: Premier League",
+        "url": "https://www.aljazeera.com/sports/liveblog/2026/12/12/manchester-city-vs-chelsea-live-premier-league?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-11T23:04:02.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1c8137-1797030199.jpg?resize=1920%2C1440",
-        "summary": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin."
+        "published": "2026-12-12T14:15:40.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-29T170658Z_1689537644_UP1EMBT1BJLM0_RTRMADP_3_SOCCER-ENGLAND-ARS-MCI-1797086011.jpg?resize=1920%2C1440",
+        "summary": "Follow updates with live build-up and team news coverage from our text commentary stream as Erling Haaland stars."
       },
       {
-        "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-        "url": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+        "title": "Palestinian triathlete chases Olympic dream in brother’s memory",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/palestinian-triathlete-chases-olympic-dream-in-brothers-memory?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-12T14:14:53.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/triathelte-horizontal-thumb-1797084808.jpg?resize=1920%2C1080&quality=80",
+        "summary": "Palestinian triathlete chases Olympic dream in brother’s memory"
+      },
+      {
+        "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+        "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published": "2026-12-12T13:56:31.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+        "summary": "Carles Puigdemont fled to Belgium to avoid arrest after his regional government organised an independence referendum in 2017."
+      },
+      {
+        "title": "Man arrested on suspicion of trying to kidnap three-year-old girl in south London",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/12/man-arrested-on-suspicion-of-trying-to-kidnap-three-year-old-girl-in-south-london",
         "source": "The Guardian",
-        "published": "2026-12-11T23:00:09.000Z",
-        "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&quality=85&auto=format&fit=max&s=66baa3398af86ccc3b2ad118ff089bc0",
-        "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Bre"
+        "published": "2026-12-12T13:56:21.000Z",
+        "image": "https://i.guim.co.uk/img/media/56024dcc14d32892a6a3629d01aa0f920f87414e/24_0_4640_3712/master/4640.jpg?width=140&quality=85&auto=format&fit=max&s=4765116213932320bfb049321c357a01",
+        "summary": "The 24-year-old was detained under Mental Health Act after CCTV footage showed man trying to abduct child in Streatham A 24-year-old man has been detained under the Mental Health A"
       },
       {
-        "title": "One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center",
-        "url": "https://www.theguardian.com/us-news/2026/dec/11/milwaukee-shooting-islamic-center",
+        "title": "UK downplays China’s suggestions of new military ties: What that means",
+        "url": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-12T13:51:50.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2025/08/13249940-1755931504.jpg?resize=1920%2C1440",
+        "summary": "Several pain points remain between the two despite former Prime Minister Keir Starmer's efforts to mend ties."
+      },
+      {
+        "title": "‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties",
+        "url": "https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-12T13:42:38.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Al-Jazeera-Carney-Modi-7-1797018031.jpg?resize=1920%2C1440",
+        "summary": "Indo-Canadians in Surrey renew debate over the security and the safety of people who criticise the Indian government."
+      },
+      {
+        "title": "£90bn of water firms’ debts could be reclassified as UK government’s",
+        "url": "https://www.theguardian.com/business/2026/dec/12/90bn-of-water-firms-debts-could-be-reclassified-as-uk-governments",
         "source": "The Guardian",
-        "published": "2026-12-11T22:57:20.000Z",
-        "image": "https://i.guim.co.uk/img/media/2f6f8b4c006276b8713d0db13610f853f2ed3907/416_0_1965_1574/master/1965.jpg?width=140&quality=85&auto=format&fit=max&s=f56b545d2e00b62928fe5685003ec316",
-        "summary": "Videos circulating online show a man wearing tactical gear lying still on the ground as people surround him Milwaukee Islamic center shooting – latest updates One person was killed"
+        "published": "2026-12-12T13:30:47.000Z",
+        "image": "https://i.guim.co.uk/img/media/bcb42e80498ce4584408c4ca5cef1b858895e86a/259_0_4529_3624/master/4529.jpg?width=140&quality=85&auto=format&fit=max&s=8692b9db988ce313a5d19cb801b565c2",
+        "summary": "Move would remove reason for avoiding full-blown nationalisation of sector in England and Wales, say campaigners The UK’s statistics agency is considering whether to reclassify mor"
       },
       {
-        "title": "Fatal shooting at US mosque 'targeted attack on Muslim community' - Sky News",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNGwwWmpHd283M1lPNWF2elhWT3RjcHJpUzVsZ0FhM3B3UHpaYXJVNFFxazZRdVZfa0EtVHZUOGZPVV9MMGRtN0plNzhTS0c2WWRxTnhQMXRhUHp6RTdnQ1NNWVByN1FPRnRTZ0MzVld6a2dPZFctWVVBRWVXT2ZVWHpISnpBOXFDSm1uNm5jdDNHUkFQekNQYUpkNXZxaWFD?oc=5",
-        "source": "Sky News",
-        "published": "2026-12-11T22:51:58.000Z",
-        "image": "",
-        "summary": "Fatal shooting at US mosque 'targeted attack on Muslim community' Sky News"
+        "title": "Palestinian triathlete Abdelrahman Tantish sets sights on 2028 Olympics",
+        "url": "https://www.aljazeera.com/sports/2026/12/12/palestinian-triathlete-abdelrahman-tantish?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-12T13:25:42.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Abelrahman-Tantish-Palestinian-triathlete-2-1797081061.jpg?resize=1800%2C1075",
+        "summary": "'I don't want to be famous; I just want to be an Olympian,' Abdelrahman Tantish, from Gaza, tells Al Jazeera."
+      }
+    ],
+    "ai": [
+      {
+        "title": "What did China get out of the Jensen Huang affair? The looming questions that need answers",
+        "url": "https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry",
+        "source": "The Guardian",
+        "published": "2026-12-12T12:00:35.000Z",
+        "image": "https://i.guim.co.uk/img/media/603d729143d79bae0c428604347a01a6c3a3f419/514_0_4773_3819/master/4773.jpg?width=140&quality=85&auto=format&fit=max&s=43f9b8a2dfe890dc0af28f32e4945e89",
+        "summary": "Lawmakers have promised more scrutiny into Nvidia, but even after two Senate hearings, answers remain evasive Nvidia’s CEO Jensen Huang sat with lawmakers once again this week to f"
       },
       {
-        "title": "The Rondo: USWNT's Sweden nightmare revisited, England face tricky tests and Spain emerge as early favorites - breaking down the 2027 Women's World Cup draw - Goal.com",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEhyM2VMNzlkd2NiR0hkbWtFc2tLckktWnpFYnZ2NzlmcU5PVXZLSkxPSmZVSkloU2lCLWFJbjFYdFRRQUs5S05hNGRyRk5YcVpDTFJPS1VaNXo0QTFoLXdCWGpjMnF3Ul9PdEhVVVFqMlp3a3RvVlpPblczT2hid21TX04ySzlCVDBnd19KNkVYNW02bWkzcFNiSjhyOWVvekFZQg?oc=5",
-        "source": "Goal.com",
-        "published": "2026-12-11T22:49:11.000Z",
-        "image": "",
-        "summary": "The Rondo: USWNT's Sweden nightmare revisited, England face tricky tests and Spain emerge as early favorites - breaking down the 2027 Women's World Cup draw Goal.com"
+        "title": "AI fan films have none of their low-budget predecessors’ human charm",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+        "source": "The Verge",
+        "published": "2026-12-12T12:00:00.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174",
+        "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were "
+      },
+      {
+        "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
+        "url": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
+        "source": "The Guardian",
+        "published": "2026-12-12T11:22:22.000Z",
+        "image": "https://i.guim.co.uk/img/media/9f3c8916439dab776da1fa9b46d95e6591956c47/346_0_2886_2309/master/2886.jpg?width=140&quality=85&auto=format&fit=max&s=a97e9ed627c6ee66e7fd9f421a86cf99",
+        "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches has hit companies including Wizz Air, Jet2, Premier Inn a"
       },
       {
         "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
         "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
         "source": "The Guardian",
-        "published": "2026-12-11T22:48:21.000Z",
+        "published": "2026-12-12T03:13:27.000Z",
         "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f",
         "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wav"
       },
-      {
-        "title": "Kerr states case for Sports Personality of the Year after 'one heck of a year' - BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NUDlNOXZnQ2VwaEZQRlNWTFV0M21aS0p0OTlJU1RvZk1kd1ZGenFKZWZ4enUtWjBkUGdXQjFTVDBjNEp0TjlNaURDSEh3a0kyZFdqOVZoVnBVUHc?oc=5",
-        "source": "BBC",
-        "published": "2026-12-11T22:47:07.000Z",
-        "image": "",
-        "summary": "Kerr states case for Sports Personality of the Year after 'one heck of a year' BBC"
-      },
-      {
-        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-        "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-11T22:21:56.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
-        "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv"
-      },
-      {
-        "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-        "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-11T22:08:16.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
-        "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals."
-      }
-    ],
-    "ai": [
       {
         "title": "Google’s SynthID Detector is checking for C2PA metadata now",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
@@ -108,14 +140,6 @@
         "published": "2026-12-11T23:13:05.000Z",
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&strip=all&crop=0,0,100,100",
         "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is "
-      },
-      {
-        "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-        "url": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-        "source": "The Guardian",
-        "published": "2026-12-11T22:48:21.000Z",
-        "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&quality=85&auto=format&fit=max&s=d1955b0903febf713bde9fe2360d671f",
-        "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wav"
       },
       {
         "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
@@ -148,30 +172,6 @@
         "published": "2026-12-11T16:07:57.000Z",
         "image": "https://i.guim.co.uk/img/media/bf7f505dc4e3ee9edf079b8e7b293be400dc9b1f/499_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=90a1d17489631f3688130eeeeef66c99",
         "summary": "SpaceXSI has been able to sidestep regulations by claiming gas turbines are ‘mobile sources’ of pollution Elon Musk ’s huge artificial intelligence datacenter in Tennessee is being"
-      },
-      {
-        "title": "The minimalist phones are starting to figure it out",
-        "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-        "source": "The Verge",
-        "published": "2026-12-11T15:00:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/Light-Phone-III-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this on"
-      },
-      {
-        "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
-        "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks",
-        "source": "The Guardian",
-        "published": "2026-12-11T14:00:10.000Z",
-        "image": "https://i.guim.co.uk/img/media/8c379c465b09f3b2941c4d170089bcd2642dfaf3/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=f69cf38664ca8b4e32e2b42adaadd72a",
-        "summary": "Experts point the finger at AI for enabling rapid cyber disruption across multiple fronts, but Anthony Albanese’s government also does not escape blame Australian government says ‘"
-      },
-      {
-        "title": "Meta’s Muse Charm is a little too cute",
-        "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-        "source": "The Verge",
-        "published": "2026-12-11T13:00:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04428_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark "
       }
     ],
     "fashion": [
@@ -179,7 +179,7 @@
         "title": "Heirlome Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/heirlome",
         "source": "Vogue",
-        "published": "2026-12-11T23:29:32.000Z",
+        "published": "2026-12-12T14:44:36.000Z",
         "image": "https://assets.vogue.com/photos/6b19679459932bb77e6b2c57/master/pass/00001-heirlome-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -187,7 +187,7 @@
         "title": "Ashlyn Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ashlyn",
         "source": "Vogue",
-        "published": "2026-12-11T23:29:32.000Z",
+        "published": "2026-12-12T14:44:36.000Z",
         "image": "https://assets.vogue.com/photos/6b1811686e2329982520464e/master/pass/00001-ashlyn-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -195,7 +195,7 @@
         "title": "LoveShackFancy Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/loveshackfancy",
         "source": "Vogue",
-        "published": "2026-12-11T23:29:32.000Z",
+        "published": "2026-12-12T14:44:36.000Z",
         "image": "https://assets.vogue.com/photos/6b1a76a2a8152bd9e73e3ec7/master/pass/00001-loveshackfancy-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -203,123 +203,123 @@
         "title": "Fforme Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/fforme",
         "source": "Vogue",
-        "published": "2026-12-11T23:29:32.000Z",
+        "published": "2026-12-12T14:44:36.000Z",
         "image": "https://assets.vogue.com/photos/6b1936690607ea9c9f7aeb33/master/pass/00001-fforme-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "8 Best Brightening Serums of 2026 to Deliver Radiant Skin",
-        "url": "https://www.vogue.com/article/brightening-serums",
+        "title": "The Place We Carry by Mehrdad Mosaferi",
+        "url": "https://www.vogue.com/article/the-place-we-carry-by-mehrdad-mosaferi",
         "source": "Vogue",
-        "published": "2026-12-11T23:22:53.000Z",
-        "image": "https://assets.vogue.com/photos/67f0447018f2e7a2426a18eb/master/pass/GS12081052.jpg",
-        "summary": "The best brightening serums use both pigment-reducing and hydrating ingredients to lend skin a luminous look. Shop editor- and dermatologist-approved picks now."
+        "published": "2026-12-12T14:00:00.000Z",
+        "image": "https://assets.vogue.com/photos/6b1c20346c6903134d4c5080/master/pass/29.jpg",
+        "summary": "Iranian photographer Mehrdad Mosaferi turns his analogue camera toward his own family in Bandar Abbas, offering a personal and intimate perspective on life in a region often seen t"
       },
       {
-        "title": "Claire Foy on the Timely Messages Inscribed in Danny Boyle’s ‘Ink’",
-        "url": "https://www.vogue.com/article/claire-foy-ink-interview",
+        "title": "Skip Cherry or Burgundy, This Is the Perfect Holiday Red Nail Polish",
+        "url": "https://www.vogue.com/article/brickhouse-red-nails-trend",
         "source": "Vogue",
-        "published": "2026-12-11T23:00:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b1c68b129a63ff10fe18fde/master/pass/2307498951",
-        "summary": "Adapted by playwright James Graham from his Tony-winning drama of the same name, “Ink” considers how, under Rupert Murdoch, the British tabloid The Sun transformed modern journalis"
+        "published": "2026-12-12T12:18:09.000Z",
+        "image": "https://assets.vogue.com/photos/6942d8acc0608dccc7d34282/master/pass/Selena%20Gomez%20brick%20red%20nails%20by%20Tom%20Bachik.jpg",
+        "summary": "A vampy red is a Christmas go-to at the nail salon—consider the understated and chic shade in town for the holidays, which Selena Gomez has down. Enter: brick red nails."
       },
       {
-        "title": "Statement Earrings, Little Silk Pouches and Shimmer! What Vogue Editors Are Wearing to Their Holiday Parties",
-        "url": "https://www.vogue.com/article/vogue-editors-holiday-party-dressing",
+        "title": "The Bride Wore The Row and Phoebe Philo for Her Intimate Roman Wedding in a 16th-Century Cloister",
+        "url": "https://www.vogue.com/slideshow/olivia-lugarini-and-alexander-shoukas-wedding",
         "source": "Vogue",
-        "published": "2026-12-11T22:42:47.000Z",
-        "image": "https://assets.vogue.com/photos/6b180cdd6e23299825204636/master/pass/73-%202026.53.SL.183.jpg",
-        "summary": "What do Vogue editors wear to a holiday party? 16 editors share their go-to outfits for the festive season."
+        "published": "2026-12-12T12:14:30.000Z",
+        "image": "https://assets.vogue.com/photos/6b11df307584a535604abb7a/master/pass/OLIVIA&ALEXANDER143.png",
+        "summary": "Olivia Lugarini and Alexander Shoukas chose Rome for their wedding weekend, which included a welcome lunch at an authentic trattoria and a ceremony within an old convent overlookin"
       },
       {
-        "title": "Brooks Nader Gets Sharp in Versace Slice Pumps for ‘Baywatch’ Premiere",
-        "url": "https://wwd.com/footwear-news/shoe-trends/brooks-nader-versace-pumps-baywatch-premiere-1239491706/",
-        "source": "WWD",
-        "published": "2026-12-11T22:36:16.000Z",
-        "image": "",
-        "summary": "The model and actress' shoes stood out against a black dress at the Los Angeles event."
+        "title": "Meghan Markle Puts a Royal Spin on Pumpkin Spice Latte Dressing",
+        "url": "https://www.vogue.com/article/meghan-markle-puts-a-royal-spin-on-pumpkin-spice-latte-dressing-2026-12-12",
+        "source": "Vogue",
+        "published": "2026-12-12T12:00:00.000Z",
+        "image": "https://assets.vogue.com/photos/6b1d315cf2268c77d3d6e3c9/master/pass/2309351066",
+        "summary": "For an Invictus Games event with Prince Harry in England, the Duchess of Sussex added a little cinnamon to her winter wardrobe."
       },
       {
-        "title": "We Shopped the Barneys New York Costco Partnership",
-        "url": "https://www.vogue.com/article/barneys-new-york-costco",
+        "title": "Nobody Does High-Low Dressing Quite Like Crown Princess Victoria of Sweden",
+        "url": "https://www.vogue.com/article/high-low-dressing-crown-princess-victoria-of-sweden-2026-12-12",
         "source": "Vogue",
-        "published": "2026-12-11T22:28:02.000Z",
-        "image": "https://assets.vogue.com/photos/6b1c68fe2c60ddaf5880584c/master/pass/F3C3F01E-2934-492C-8FB6-477F10BBCB61_1_105_c.jpeg",
-        "summary": "When rumors of a Barney New York rack at Costco began been circulating, we decided to check it out for ourselves."
+        "published": "2026-12-12T11:53:50.000Z",
+        "image": "https://assets.vogue.com/photos/6b1d32ae57935ddfbaf44eca/master/pass/GettyImages-2309210084.jpg",
+        "summary": "For the Nobel Prize ceremony in Stockholm, Swedish royal Princess Victoria paired recycled sequins from the high street with a tiara of Napoleonic provenance."
       }
     ],
     "markets": [
       {
+        "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+        "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-12T14:45:00.000Z",
+        "image": "https://images.mktw.net/im-83587290",
+        "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.”"
+      },
+      {
+        "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+        "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-12T14:30:00.000Z",
+        "image": "https://images.mktw.net/im-56326553",
+        "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”"
+      },
+      {
+        "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+        "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-12T14:23:00.000Z",
+        "image": "https://images.mktw.net/im-69424786",
+        "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump."
+      },
+      {
         "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
         "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-11T23:20:00.000Z",
+        "published": "2026-12-12T14:22:00.000Z",
         "image": "https://images.mktw.net/im-30592843",
         "summary": "Netflix is paying at least $3.5 billion for U.S. broadcast rights for upcoming men’s World Cup tournaments, according to reports. Some analysts wonder if that’s too much."
       },
       {
-        "title": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
-        "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-        "source": "CNBC World",
-        "published": "2026-12-11T22:52:25.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108569455-1797011544517-gettyimages-2309374276-_s019409_yd1clf92.jpeg?v=1797011845&w=1920&h=1080",
-        "summary": "Sen. Rick Scott, R-Fla., wants a nationwide daylight saving time standard and had threatened not to stall government funding without a vote on his measure."
+        "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+        "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-12T14:16:00.000Z",
+        "image": "https://images.mktw.net/im-63496897",
+        "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”"
+      },
+      {
+        "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+        "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-12T14:00:00.000Z",
+        "image": "https://images.mktw.net/im-75736016",
+        "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”"
+      },
+      {
+        "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
+        "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-12T13:32:00.000Z",
+        "image": "https://images.mktw.net/im-93027223",
+        "summary": "“I finally decided on two separate brokerage accounts.”"
+      },
+      {
+        "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
+        "url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-12T13:30:00.000Z",
+        "image": "https://images.mktw.net/im-65262644",
+        "summary": "Three corners of the market are showing surprising strength during the technology selloff"
       },
       {
         "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
         "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-11T22:33:00.000Z",
+        "published": "2026-12-12T13:17:00.000Z",
         "image": "https://images.mktw.net/im-54717112",
         "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase."
-      },
-      {
-        "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-        "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-        "source": "CNBC World",
-        "published": "2026-12-11T22:29:18.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108568469-1796927729133-US-POLITICS-CONGRESS-NVIDIA-HUANG-2308599899-Getty.jpg?v=1796927818&w=1920&h=1080",
-        "summary": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO."
-      },
-      {
-        "title": "Nvidia is changing the way it supplies its new chips. Here’s what that could mean for revenue.",
-        "url": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-11T22:27:00.000Z",
-        "image": "https://images.mktw.net/im-09631159",
-        "summary": "The chip maker is aiming to crack down on chip diversion, and one analyst expects a “modest” hit for fiscal year 2028."
-      },
-      {
-        "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-        "url": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-        "source": "CNBC World",
-        "published": "2026-12-11T22:25:40.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108567690-1796847870177-gettyimages-2309059853-kbd28478_hni7uphr.jpeg?v=1796847902&w=1920&h=1080",
-        "summary": "A Supreme Court ruling could affect the Trump administration's maneuvers to keep appointees without Senate approval in charge of U.S. attorneys' offices."
-      },
-      {
-        "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-        "url": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-11T22:23:00.000Z",
-        "image": "https://images.mktw.net/im-24989464",
-        "summary": "A cybersecurity incident at one of the biggest retirement-plan providers in the U.S. has left customers locked out of their 401(k) accounts for a ninth day as of Friday, disrupting"
-      },
-      {
-        "title": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-        "url": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-11T22:08:00.000Z",
-        "image": "https://images.mktw.net/im-32629220",
-        "summary": "While some S&P 500 stocks saw increased volumes during the new ‘overnight’ session, most of the investors who traded were based in Asia."
-      },
-      {
-        "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-        "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-11T22:00:00.000Z",
-        "image": "https://images.mktw.net/im-14093576",
-        "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t call or email us back.”"
       }
     ]
   }
