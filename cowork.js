@@ -4,9 +4,9 @@
   // ── CHANGE THIS before sharing the link anywhere ──
   const PASSCODE = '2468';
 
-  const LS_UNLOCK = 'trk_unlocked_v1';
-  const LS_TASKS  = 'trk_tasks_v1';
-  const LS_LOGS   = 'trk_logs_v1';
+  const LS_UNLOCK = 'cw_unlocked_v1';
+  const LS_TASKS  = 'cw_tasks_v1';
+  const LS_LOGS   = 'cw_logs_v1';
 
   const $ = sel => document.querySelector(sel);
 
@@ -26,11 +26,11 @@
 
   // ───────────────── LOCK SCREEN ─────────────────
   function initLock() {
-    const lock = $('#trkLock');
-    const app = $('#trkApp');
-    const form = $('#trkLockForm');
-    const input = $('#trkPasscode');
-    const err = $('#trkLockError');
+    const lock = $('#cwLock');
+    const app = $('#cwApp');
+    const form = $('#cwLockForm');
+    const input = $('#cwPasscode');
+    const err = $('#cwLockError');
 
     if (localStorage.getItem(LS_UNLOCK) === '1') {
       lock.hidden = true;
@@ -54,7 +54,7 @@
       }
     });
 
-    $('#trkLockOut')?.addEventListener('click', () => {
+    $('#cwLockOut')?.addEventListener('click', () => {
       localStorage.removeItem(LS_UNLOCK);
       location.reload();
     });
@@ -65,13 +65,13 @@
     if (appInited) return;
     appInited = true;
 
-    $('#trkLockOut').addEventListener('click', () => {
+    $('#cwLockOut').addEventListener('click', () => {
       localStorage.removeItem(LS_UNLOCK);
       location.reload();
     });
 
-    $('#trkAddBtn').addEventListener('click', addTask);
-    $('#trkNewTask').addEventListener('keydown', e => { if (e.key === 'Enter') addTask(); });
+    $('#cwAddBtn').addEventListener('click', addTask);
+    $('#cwNewTask').addEventListener('keydown', e => { if (e.key === 'Enter') addTask(); });
 
     renderToday();
     renderHeatSelect();
@@ -80,7 +80,7 @@
   }
 
   function addTask() {
-    const input = $('#trkNewTask');
+    const input = $('#cwNewTask');
     const name = input.value.trim();
     if (!name) return;
     tasks.push({ id: 't' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), name, createdAt: todayKey() });
@@ -130,9 +130,9 @@
 
   // ───────────────── TODAY LIST ─────────────────
   function renderToday() {
-    const wrap = $('#trkToday');
+    const wrap = $('#cwToday');
     if (!tasks.length) {
-      wrap.innerHTML = '<p class="trk-empty">No tasks yet — add one above to start tracking.</p>';
+      wrap.innerHTML = '<p class="cw-empty">No tasks yet — add one above to start tracking.</p>';
       return;
     }
     const k = todayKey();
@@ -140,24 +140,24 @@
       const done = !!(logs[t.id] && logs[t.id][k]);
       const streak = streakFor(t.id);
       return `
-        <div class="trk-row" data-id="${t.id}">
-          <button class="trk-row__check${done ? ' is-done' : ''}" aria-label="Toggle ${t.name} for today" data-action="toggle">
+        <div class="cw-row" data-id="${t.id}">
+          <button class="cw-row__check${done ? ' is-done' : ''}" aria-label="Toggle ${t.name} for today" data-action="toggle">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
           </button>
-          <span class="trk-row__name">${escapeHtml(t.name)}</span>
-          <span class="trk-row__streak">${streak > 0 ? `🔥 ${streak}d streak` : 'no streak yet'}</span>
-          <button class="trk-row__del" aria-label="Delete ${t.name}" data-action="delete">
+          <span class="cw-row__name">${escapeHtml(t.name)}</span>
+          <span class="cw-row__streak">${streak > 0 ? `🔥 ${streak}d streak` : 'no streak yet'}</span>
+          <button class="cw-row__del" aria-label="Delete ${t.name}" data-action="delete">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
           </button>
         </div>`;
     }).join('');
 
     wrap.querySelectorAll('[data-action="toggle"]').forEach(btn => {
-      btn.addEventListener('click', () => toggleToday(btn.closest('.trk-row').dataset.id));
+      btn.addEventListener('click', () => toggleToday(btn.closest('.cw-row').dataset.id));
     });
     wrap.querySelectorAll('[data-action="delete"]').forEach(btn => {
       btn.addEventListener('click', () => {
-        const row = btn.closest('.trk-row');
+        const row = btn.closest('.cw-row');
         if (confirm(`Delete "${tasks.find(t => t.id === row.dataset.id)?.name}" and all its history?`)) {
           removeTask(row.dataset.id);
         }
@@ -171,11 +171,11 @@
 
   // ───────────────── HEATMAP TASK SELECTOR ─────────────────
   function renderHeatSelect() {
-    const wrap = $('#trkHeatSelect');
+    const wrap = $('#cwHeatSelect');
     const opts = [{ id: 'all', name: 'All tasks' }, ...tasks];
     if (!opts.find(o => o.id === selectedTaskId)) selectedTaskId = 'all';
     wrap.innerHTML = opts.map(o =>
-      `<button class="trk-heat-select__btn${o.id === selectedTaskId ? ' is-active' : ''}" data-id="${o.id}">${escapeHtml(o.name)}</button>`
+      `<button class="cw-heat-select__btn${o.id === selectedTaskId ? ' is-active' : ''}" data-id="${o.id}">${escapeHtml(o.name)}</button>`
     ).join('');
     wrap.querySelectorAll('button').forEach(btn => {
       btn.addEventListener('click', () => {
@@ -209,7 +209,7 @@
   }
 
   function renderHeat() {
-    const el = $('#trkHeat');
+    const el = $('#cwHeat');
     const WEEKS = 53;
     const today = new Date();
     today.setHours(0, 0, 0, 0);
@@ -226,14 +226,14 @@
       const key = todayKey(cursor);
       const isFuture = cursor > today;
       if (isFuture) {
-        html += `<div class="trk-heat-cell is-future"></div>`;
+        html += `<div class="cw-heat-cell is-future"></div>`;
       } else {
         const { done, total } = doneCountFor(key);
         const level = levelFor(done, total);
         const label = selectedTaskId === 'all'
           ? `${done}/${total} tasks done on ${key}`
           : `${done ? 'Done' : 'Not done'} on ${key}`;
-        html += `<div class="trk-heat-cell" data-level="${level}" title="${label}"></div>`;
+        html += `<div class="cw-heat-cell" data-level="${level}" title="${label}"></div>`;
       }
       cursor.setDate(cursor.getDate() + 1);
     }
@@ -260,7 +260,7 @@
   }
 
   function renderStats() {
-    const wrap = $('#trkStats');
+    const wrap = $('#cwStats');
     if (!tasks.length) { wrap.innerHTML = ''; return; }
 
     if (selectedTaskId === 'all') {
@@ -292,7 +292,7 @@
   }
 
   function stat(num, label) {
-    return `<div class="trk-stat"><div class="trk-stat__num">${num}</div><div class="trk-stat__label">${label}</div></div>`;
+    return `<div class="cw-stat"><div class="cw-stat__num">${num}</div><div class="cw-stat__label">${label}</div></div>`;
   }
 
   document.addEventListener('DOMContentLoaded', initLock);
