@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0C0D10">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="author" content="Joseph Byrne">
+
+  <title>Cowork | Private</title>
+  <meta name="description" content="Private consistency tracker for one.">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Helvetica,Arial,sans-serif' font-weight='700' font-size='34' fill='%23ff002e'%3EJB%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=65">
+  <link rel="stylesheet" href="cowork.css?v=1">
+</head>
+<body class="cw-light">
+
+  <!-- ── LOCK SCREEN ── -->
+  <div class="cw-lock" id="cwLock">
+    <form class="cw-lock__card" id="cwLockForm" autocomplete="off">
+      <p class="cw-lock__eyebrow">Private</p>
+      <h1 class="cw-lock__title">Enter passcode</h1>
+      <input class="cw-lock__input" id="cwPasscode" type="password" inputmode="numeric" placeholder="••••" aria-label="Passcode" autofocus>
+      <button class="cw-lock__btn" type="submit">Unlock</button>
+      <p class="cw-lock__error" id="cwLockError" hidden>Wrong passcode.</p>
+    </form>
+  </div>
+
+  <!-- ── APP ── -->
+  <main class="cw-page" id="cwApp" hidden>
+    <div class="cw-container">
+
+      <header class="cw-hero">
+        <a href="/#portfolio" class="cw-back-btn" id="cwBackBtn">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M15 8H1M7 2L1 8l6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          Back to Portfolio
+        </a>
+        <p class="cw-hero__eyebrow">Just for me</p>
+        <h1 class="cw-hero__title"><span>Cowork</span></h1>
+        <p class="cw-hero__sub">Log a task every day it happens and watch the consistency build up.</p>
+        <button class="cw-lock-btn" id="cwLockOut" title="Lock">Lock</button>
+      </header>
+
+      <!-- ADD TASK -->
+      <section class="cw-add">
+        <input class="cw-add__input" id="cwNewTask" type="text" placeholder="Add a task to track (e.g. Gym, Read, Deep work)…" maxlength="40">
+        <button class="cw-add__btn" id="cwAddBtn">Add</button>
+      </section>
+
+      <!-- TASK LIST + TODAY TOGGLES -->
+      <section class="cw-today" id="cwToday"></section>
+
+      <!-- HEATMAP -->
+      <section class="cw-heat-section">
+        <div class="cw-heat-head">
+          <h2 class="cw-section-title">Consistency heatmap</h2>
+          <div class="cw-heat-select" id="cwHeatSelect"></div>
+        </div>
+        <div class="cw-heat-scroll">
+          <div class="cw-heat" id="cwHeat"></div>
+        </div>
+        <div class="cw-heat-legend">
+          <span>Less</span>
+          <span class="cw-heat-cell" data-level="0"></span>
+          <span class="cw-heat-cell" data-level="1"></span>
+          <span class="cw-heat-cell" data-level="2"></span>
+          <span class="cw-heat-cell" data-level="3"></span>
+          <span class="cw-heat-cell" data-level="4"></span>
+          <span>More</span>
+        </div>
+        <div class="cw-stats" id="cwStats"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <script src="cowork.js?v=1"></script>
+</body>
+</html>

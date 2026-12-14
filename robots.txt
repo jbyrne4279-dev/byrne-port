@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /cowork
 
 Sitemap: https://josephbyrne.org/sitemap.xml
