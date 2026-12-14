@@ -83,6 +83,7 @@
     initTabs();
     initSchedForm();
     initDayModal();
+    initMonthNav();
 
     renderToday();
     renderHeatSelect();
@@ -90,6 +91,7 @@
     renderStats();
     renderWeek();
     renderYear();
+    renderMonth();
   }
 
   // ───────────────── TABS ─────────────────
@@ -101,6 +103,7 @@
         $$('.cw-tab').forEach(p => { p.hidden = p.dataset.tabPanel !== tab; });
         if (tab === 'week') renderWeek();
         if (tab === 'year') renderYear();
+        if (tab === 'month') renderMonth();
       });
     });
   }
@@ -356,6 +359,7 @@
       $$('#cwSchedDays .cw-day-pill').forEach(p => p.classList.remove('is-active'));
       renderWeek();
       renderYear();
+      renderMonth();
     });
   }
 
@@ -369,6 +373,7 @@
     saveEvents(events);
     renderWeek();
     renderYear();
+    renderMonth();
     if (dayModalDate) openDayModal(dayModalDate);
   }
 
@@ -496,6 +501,7 @@
       $('#cwDayModalAddTime').value = '';
       renderWeek();
       renderYear();
+      renderMonth();
       openDayModal(dayModalDate);
     });
   }
@@ -517,6 +523,70 @@
   function closeDayModal() {
     $('#cwDayModal').hidden = true;
     dayModalDate = null;
+  }
+
+  // ───────────────── MONTH VIEW (Google Calendar-style) ─────────────────
+  let monthCursor = new Date(); // first-of-month tracked via getFullYear()/getMonth()
+
+  function initMonthNav() {
+    $('#cwMonthPrev').addEventListener('click', () => { monthCursor.setMonth(monthCursor.getMonth() - 1); renderMonth(); });
+    $('#cwMonthNext').addEventListener('click', () => { monthCursor.setMonth(monthCursor.getMonth() + 1); renderMonth(); });
+    $('#cwMonthToday').addEventListener('click', () => { monthCursor = new Date(); renderMonth(); });
+
+    // swipe left/right to change month on touch devices
+    const grid = $('#cwMonthGrid');
+    let touchStartX = null;
+    grid.addEventListener('touchstart', e => { touchStartX = e.touches[0].clientX; }, { passive: true });
+    grid.addEventListener('touchend', e => {
+      if (touchStartX === null) return;
+      const dx = e.changedTouches[0].clientX - touchStartX;
+      if (Math.abs(dx) > 50) {
+        monthCursor.setMonth(monthCursor.getMonth() + (dx < 0 ? 1 : -1));
+        renderMonth();
+      }
+      touchStartX = null;
+    }, { passive: true });
+  }
+
+  function renderMonth() {
+    const y = monthCursor.getFullYear(), m = monthCursor.getMonth();
+    const today = new Date();
+    const todayKeyStr = todayKey(today);
+    $('#cwMonthLabel').textContent = `${MONTH_NAMES[m]} ${y}`;
+
+    const firstDay = new Date(y, m, 1);
+    const startOffset = (firstDay.getDay() + 6) % 7; // Monday-first
+    const daysInMonth = new Date(y, m + 1, 0).getDate();
+    const prevMonthDays = new Date(y, m, 0).getDate();
+    const totalCells = Math.ceil((startOffset + daysInMonth) / 7) * 7;
+
+    let html = '';
+    for (let i = 0; i < totalCells; i++) {
+      const dayNum = i - startOffset + 1;
+      let cellDate, isOtherMonth = false;
+      if (dayNum < 1) { cellDate = new Date(y, m - 1, prevMonthDays + dayNum); isOtherMonth = true; }
+      else if (dayNum > daysInMonth) { cellDate = new Date(y, m + 1, dayNum - daysInMonth); isOtherMonth = true; }
+      else cellDate = new Date(y, m, dayNum);
+
+      const key = todayKey(cellDate);
+      const dayEvents = eventsForDate(key);
+      const isToday = key === todayKeyStr;
+
+      const chips = dayEvents.slice(0, 2).map(ev =>
+        `<span class="cw-month-chip">${ev.time ? `<b>${formatTime(ev.time).replace(' ', '')}</b> ` : ''}${escapeHtml(ev.title)}</span>`
+      ).join('');
+      const more = dayEvents.length > 2 ? `<span class="cw-month-chip cw-month-chip--more">+${dayEvents.length - 2} more</span>` : '';
+
+      html += `
+        <div class="cw-month-day${isOtherMonth ? ' is-other-month' : ''}${isToday ? ' is-today' : ''}${dayEvents.length ? ' has-events' : ''}" data-key="${key}">
+          <span class="cw-month-day__num">${cellDate.getDate()}</span>
+          <div class="cw-month-day__chips">${chips}${more}</div>
+        </div>`;
+    }
+    $('#cwMonthGrid').innerHTML = html;
+    $$('#cwMonthGrid .cw-month-day').forEach(cell => {
+      cell.addEventListener('click', () => openDayModal(cell.dataset.key));
+    });
   }
 
   document.addEventListener('DOMContentLoaded', initLock);

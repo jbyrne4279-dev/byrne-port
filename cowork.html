@@ -45,19 +45,74 @@
         </a>
         <p class="cw-hero__eyebrow">Just for me</p>
         <h1 class="cw-hero__title"><span>Cowork</span></h1>
-        <p class="cw-hero__sub">Track daily habits, schedule tasks for certain times or days, and see the whole year at a glance.</p>
+        <p class="cw-hero__sub">Your own simple, mobile-friendly calendar — schedule tasks for certain times or days, browse by month, week or year, and track daily habits.</p>
         <button class="cw-lock-btn" id="cwLockOut" title="Lock">Lock</button>
       </header>
 
       <!-- TABS -->
       <nav class="cw-tabs" id="cwTabs">
-        <button class="cw-tabs__btn is-active" data-tab="habits">Habits</button>
-        <button class="cw-tabs__btn" data-tab="week">Week Ahead</button>
-        <button class="cw-tabs__btn" data-tab="year">Year Ahead</button>
+        <button class="cw-tabs__btn is-active" data-tab="month">Month</button>
+        <button class="cw-tabs__btn" data-tab="week">Week</button>
+        <button class="cw-tabs__btn" data-tab="year">Year</button>
+        <button class="cw-tabs__btn" data-tab="habits">Habits</button>
       </nav>
 
+      <!-- ── MONTH TAB (Google Calendar-style month grid) ── -->
+      <div class="cw-tab" data-tab-panel="month">
+
+        <!-- QUICK ADD -->
+        <section class="cw-sched">
+          <form class="cw-sched-form" id="cwSchedForm">
+            <input class="cw-add__input" id="cwSchedTitle" type="text" placeholder="Task title (e.g. Dentist, Call Mum, Submit report)…" maxlength="60">
+            <div class="cw-sched-row">
+              <label class="cw-sched-field">
+                <span>Time (optional)</span>
+                <input id="cwSchedTime" type="time">
+              </label>
+              <label class="cw-sched-field">
+                <span>Date</span>
+                <input id="cwSchedDate" type="date">
+              </label>
+            </div>
+            <div class="cw-sched-repeat">
+              <span class="cw-sched-field__label">Repeats</span>
+              <div class="cw-sched-days" id="cwSchedDays">
+                <button type="button" class="cw-day-pill" data-day="1">Mon</button>
+                <button type="button" class="cw-day-pill" data-day="2">Tue</button>
+                <button type="button" class="cw-day-pill" data-day="3">Wed</button>
+                <button type="button" class="cw-day-pill" data-day="4">Thu</button>
+                <button type="button" class="cw-day-pill" data-day="5">Fri</button>
+                <button type="button" class="cw-day-pill" data-day="6">Sat</button>
+                <button type="button" class="cw-day-pill" data-day="0">Sun</button>
+              </div>
+              <p class="cw-sched-hint">Pick weekdays to repeat weekly, or leave none selected for a one-off task on the date above.</p>
+            </div>
+            <button class="cw-add__btn" type="submit">Schedule task</button>
+          </form>
+        </section>
+
+        <!-- MONTH NAV -->
+        <div class="cw-month-nav">
+          <button class="cw-month-nav__btn" id="cwMonthPrev" aria-label="Previous month">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <div class="cw-month-nav__mid">
+            <span class="cw-month-nav__label" id="cwMonthLabel">—</span>
+            <button class="cw-month-nav__today" id="cwMonthToday">Today</button>
+          </div>
+          <button class="cw-month-nav__btn" id="cwMonthNext" aria-label="Next month">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+
+        <div class="cw-month-weekdays">
+          <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+        </div>
+        <div class="cw-month-grid" id="cwMonthGrid"></div>
+      </div>
+
       <!-- ── HABITS TAB ── -->
-      <div class="cw-tab" data-tab-panel="habits">
+      <div class="cw-tab" data-tab-panel="habits" hidden>
 
         <!-- ADD TASK -->
         <section class="cw-add">
@@ -91,47 +146,12 @@
 
       </div>
 
-      <!-- ── WEEK AHEAD TAB ── -->
+      <!-- ── WEEK TAB ── -->
       <div class="cw-tab" data-tab-panel="week" hidden>
-
-        <!-- SCHEDULE A TASK -->
-        <section class="cw-sched">
-          <h2 class="cw-section-title">Schedule a task</h2>
-          <form class="cw-sched-form" id="cwSchedForm">
-            <input class="cw-add__input" id="cwSchedTitle" type="text" placeholder="Task title (e.g. Dentist, Call Mum, Submit report)…" maxlength="60">
-            <div class="cw-sched-row">
-              <label class="cw-sched-field">
-                <span>Time (optional)</span>
-                <input id="cwSchedTime" type="time">
-              </label>
-              <label class="cw-sched-field">
-                <span>Date</span>
-                <input id="cwSchedDate" type="date">
-              </label>
-            </div>
-            <div class="cw-sched-repeat">
-              <span class="cw-sched-field__label">Repeats</span>
-              <div class="cw-sched-days" id="cwSchedDays">
-                <button type="button" class="cw-day-pill" data-day="1">Mon</button>
-                <button type="button" class="cw-day-pill" data-day="2">Tue</button>
-                <button type="button" class="cw-day-pill" data-day="3">Wed</button>
-                <button type="button" class="cw-day-pill" data-day="4">Thu</button>
-                <button type="button" class="cw-day-pill" data-day="5">Fri</button>
-                <button type="button" class="cw-day-pill" data-day="6">Sat</button>
-                <button type="button" class="cw-day-pill" data-day="0">Sun</button>
-              </div>
-              <p class="cw-sched-hint">Pick weekdays to repeat weekly, or leave none selected for a one-off task on the date above.</p>
-            </div>
-            <button class="cw-add__btn" type="submit">Schedule task</button>
-          </form>
-        </section>
-
-        <!-- WEEK LIST -->
         <section class="cw-week-section">
           <h2 class="cw-section-title">Next 7 days</h2>
           <div class="cw-week" id="cwWeek"></div>
         </section>
-
       </div>
 
       <!-- ── YEAR AHEAD TAB ── -->
