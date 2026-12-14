@@ -45,43 +45,128 @@
         </a>
         <p class="cw-hero__eyebrow">Just for me</p>
         <h1 class="cw-hero__title"><span>Cowork</span></h1>
-        <p class="cw-hero__sub">Log a task every day it happens and watch the consistency build up.</p>
+        <p class="cw-hero__sub">Track daily habits, schedule tasks for certain times or days, and see the whole year at a glance.</p>
         <button class="cw-lock-btn" id="cwLockOut" title="Lock">Lock</button>
       </header>
 
-      <!-- ADD TASK -->
-      <section class="cw-add">
-        <input class="cw-add__input" id="cwNewTask" type="text" placeholder="Add a task to track (e.g. Gym, Read, Deep work)…" maxlength="40">
-        <button class="cw-add__btn" id="cwAddBtn">Add</button>
-      </section>
+      <!-- TABS -->
+      <nav class="cw-tabs" id="cwTabs">
+        <button class="cw-tabs__btn is-active" data-tab="habits">Habits</button>
+        <button class="cw-tabs__btn" data-tab="week">Week Ahead</button>
+        <button class="cw-tabs__btn" data-tab="year">Year Ahead</button>
+      </nav>
 
-      <!-- TASK LIST + TODAY TOGGLES -->
-      <section class="cw-today" id="cwToday"></section>
+      <!-- ── HABITS TAB ── -->
+      <div class="cw-tab" data-tab-panel="habits">
 
-      <!-- HEATMAP -->
-      <section class="cw-heat-section">
-        <div class="cw-heat-head">
-          <h2 class="cw-section-title">Consistency heatmap</h2>
-          <div class="cw-heat-select" id="cwHeatSelect"></div>
-        </div>
-        <div class="cw-heat-scroll">
-          <div class="cw-heat" id="cwHeat"></div>
-        </div>
-        <div class="cw-heat-legend">
-          <span>Less</span>
-          <span class="cw-heat-cell" data-level="0"></span>
-          <span class="cw-heat-cell" data-level="1"></span>
-          <span class="cw-heat-cell" data-level="2"></span>
-          <span class="cw-heat-cell" data-level="3"></span>
-          <span class="cw-heat-cell" data-level="4"></span>
-          <span>More</span>
-        </div>
-        <div class="cw-stats" id="cwStats"></div>
-      </section>
+        <!-- ADD TASK -->
+        <section class="cw-add">
+          <input class="cw-add__input" id="cwNewTask" type="text" placeholder="Add a task to track (e.g. Gym, Read, Deep work)…" maxlength="40">
+          <button class="cw-add__btn" id="cwAddBtn">Add</button>
+        </section>
+
+        <!-- TASK LIST + TODAY TOGGLES -->
+        <section class="cw-today" id="cwToday"></section>
+
+        <!-- HEATMAP -->
+        <section class="cw-heat-section">
+          <div class="cw-heat-head">
+            <h2 class="cw-section-title">Consistency heatmap</h2>
+            <div class="cw-heat-select" id="cwHeatSelect"></div>
+          </div>
+          <div class="cw-heat-scroll">
+            <div class="cw-heat" id="cwHeat"></div>
+          </div>
+          <div class="cw-heat-legend">
+            <span>Less</span>
+            <span class="cw-heat-cell" data-level="0"></span>
+            <span class="cw-heat-cell" data-level="1"></span>
+            <span class="cw-heat-cell" data-level="2"></span>
+            <span class="cw-heat-cell" data-level="3"></span>
+            <span class="cw-heat-cell" data-level="4"></span>
+            <span>More</span>
+          </div>
+          <div class="cw-stats" id="cwStats"></div>
+        </section>
+
+      </div>
+
+      <!-- ── WEEK AHEAD TAB ── -->
+      <div class="cw-tab" data-tab-panel="week" hidden>
+
+        <!-- SCHEDULE A TASK -->
+        <section class="cw-sched">
+          <h2 class="cw-section-title">Schedule a task</h2>
+          <form class="cw-sched-form" id="cwSchedForm">
+            <input class="cw-add__input" id="cwSchedTitle" type="text" placeholder="Task title (e.g. Dentist, Call Mum, Submit report)…" maxlength="60">
+            <div class="cw-sched-row">
+              <label class="cw-sched-field">
+                <span>Time (optional)</span>
+                <input id="cwSchedTime" type="time">
+              </label>
+              <label class="cw-sched-field">
+                <span>Date</span>
+                <input id="cwSchedDate" type="date">
+              </label>
+            </div>
+            <div class="cw-sched-repeat">
+              <span class="cw-sched-field__label">Repeats</span>
+              <div class="cw-sched-days" id="cwSchedDays">
+                <button type="button" class="cw-day-pill" data-day="1">Mon</button>
+                <button type="button" class="cw-day-pill" data-day="2">Tue</button>
+                <button type="button" class="cw-day-pill" data-day="3">Wed</button>
+                <button type="button" class="cw-day-pill" data-day="4">Thu</button>
+                <button type="button" class="cw-day-pill" data-day="5">Fri</button>
+                <button type="button" class="cw-day-pill" data-day="6">Sat</button>
+                <button type="button" class="cw-day-pill" data-day="0">Sun</button>
+              </div>
+              <p class="cw-sched-hint">Pick weekdays to repeat weekly, or leave none selected for a one-off task on the date above.</p>
+            </div>
+            <button class="cw-add__btn" type="submit">Schedule task</button>
+          </form>
+        </section>
+
+        <!-- WEEK LIST -->
+        <section class="cw-week-section">
+          <h2 class="cw-section-title">Next 7 days</h2>
+          <div class="cw-week" id="cwWeek"></div>
+        </section>
+
+      </div>
+
+      <!-- ── YEAR AHEAD TAB ── -->
+      <div class="cw-tab" data-tab-panel="year" hidden>
+        <section class="cw-year-section">
+          <div class="cw-heat-head">
+            <h2 class="cw-section-title">The year ahead</h2>
+            <span class="cw-year-label" id="cwYearLabel"></span>
+          </div>
+          <p class="cw-sched-hint">Tap a day to see what's scheduled, or add a one-off task for it.</p>
+          <div class="cw-year" id="cwYear"></div>
+        </section>
+      </div>
 
     </div>
   </main>
 
-  <script src="cowork.js?v=1"></script>
+  <!-- DAY DETAIL MODAL -->
+  <div class="cw-modal" id="cwDayModal" role="dialog" aria-modal="true" hidden>
+    <div class="cw-modal__panel">
+      <div class="cw-modal__head">
+        <h3 class="cw-modal__title" id="cwDayModalTitle">—</h3>
+        <button class="cw-modal__close" id="cwDayModalClose" aria-label="Close">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="cw-modal__body" id="cwDayModalBody"></div>
+      <form class="cw-modal__add" id="cwDayModalAddForm">
+        <input id="cwDayModalAddTitle" type="text" placeholder="Add a one-off task for this day…" maxlength="60">
+        <input id="cwDayModalAddTime" type="time">
+        <button class="cw-add__btn" type="submit">Add</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="cowork.js?v=2"></script>
 </body>
 </html>
