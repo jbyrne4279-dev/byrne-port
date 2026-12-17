@@ -1,106 +1,154 @@
 {
-  "generatedAt": "2026-12-17T05:52:10.909Z",
+  "generatedAt": "2026-12-17T13:04:29.733Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-        "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-        "source": "The Guardian",
-        "published": "2026-12-17T05:43:29.000Z",
-        "image": "https://i.guim.co.uk/img/media/6b961e4f8c3531e975953297286215ec3918a213/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=e19d07c550889f09a9c5abea2ef61a46",
-        "summary": "Who and what has been hacked, and how many companies have been affected? Everything we know so far as businesses including Woolworths and Bunnings targeted, along with multiple gov"
-      },
-      {
-        "title": "Cyber-attack live updates: Australians urged to only ‘buy what you need’ and resist panic-buying amid ‘challenging’ shortages",
-        "url": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-        "source": "The Guardian",
-        "published": "2026-12-17T05:38:40.000Z",
-        "image": "https://i.guim.co.uk/img/media/5d9f491e680c3ece2638cac68d15609a8083b239/1066_428_5904_4723/master/5904.jpg?width=140&quality=85&auto=format&fit=max&s=d3bb12fe709c650ad6defda4ecd5b0f9",
-        "summary": "Follow the latest news about data breaches today Australia cyber-attacks: what we know so far Reader callout: tell us your experience with the Woolworths online outage and other cy"
-      },
-      {
-        "title": "Australians should ‘only buy what they require’ to avoid shortages after cyber-attacks, Tony Burke says",
-        "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-        "source": "The Guardian",
-        "published": "2026-12-17T05:32:49.000Z",
-        "image": "https://i.guim.co.uk/img/media/9eda8e25ed1ec2e5f1c8601b2f960f951677e002/634_0_5753_4605/master/5753.jpg?width=140&quality=85&auto=format&fit=max&s=09a81ee11cb87026a9d0645dbd8a3818",
-        "summary": "Woolworths sheds more than $7bn after cyber security breaches as government warns ‘supply lines are stretched’ LIVE: Australia cyber-attack –latest news and updates Australia cyber"
-      },
-      {
-        "title": "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
-        "url": "https://www.aljazeera.com/news/2026/12/17/iraqs-al-zaidi-wins-support-with-bid-to-tackle-corruption-and-armed-groups?traffic_source=rss",
+        "title": "CAS throws out Morocco’s appeal over Senegal AFCON title decision",
+        "url": "https://www.aljazeera.com/sports/2026/12/17/cas-throws-out-moroccos-appeal-over-senegal-afcon-title-decision?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-17T05:31:23.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b22ca3713bd-1797442103.jpg?resize=1920%2C1440",
-        "summary": "Sworn in this year, 41-year-old PM is viewed by many as ambitious and capable, but political divisions cast a shadow."
+        "published": "2026-12-17T12:52:44.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b23d6d2956fb-1797510866.jpg?resize=1920%2C1440",
+        "summary": "Morocco fails in bid to challenge CAS arbitrator's impartiality in dispute over Senegal's reinstated 2025 AFCON title."
       },
       {
-        "title": "US House rejects defense policy bill, raising prospect of its first-ever failure",
-        "url": "https://www.theguardian.com/us-news/2026/dec/17/us-house-rejects-defense-policy-bill-raising-prospect-of-its-first-ever-failure",
+        "title": "CPS releases new guidance on gangs and drill music to prevent racial bias in trials",
+        "url": "https://www.theguardian.com/law/2026/dec/17/cps-new-guidance-gangs-drill-music-prevent-racial-bias",
         "source": "The Guardian",
-        "published": "2026-12-17T05:24:42.000Z",
-        "image": "https://i.guim.co.uk/img/media/abfa7463200dcb6a433342ce9a71d52941bd3f11/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=23aed0016b5473b13118254d9a6a63bd",
-        "summary": "NDAA that has passed every year since 1961 could fall foul of opposition to Iran war spending from Democrats and some Republicans US lawmakers are scrambling to find a way to pass "
+        "published": "2026-12-17T12:42:08.000Z",
+        "image": "https://i.guim.co.uk/img/media/3bb076ab6e65cc34a0fcb54ca10109799b3b2812/0_0_4526_3621/master/4526.jpg?width=140&quality=85&auto=format&fit=max&s=5f7f53094942c76d78a14501fc70ede2",
+        "summary": "Campaigners welcome development but say further ‘statutory safeguards’ requiring expert evidence are needed Criminal prosecutors have announced a shake-up of how they deal with gan"
       },
       {
-        "title": "Australian net migration figures fall to lowest point in four years",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years",
+        "title": "House of Lords to be replaced by an elected senate, Burnham tells MPs as he sets out his 10-year plan – UK politics live",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
         "source": "The Guardian",
-        "published": "2026-12-17T05:18:05.000Z",
-        "image": "https://i.guim.co.uk/img/media/87d68dfe6a9229def04175e828a97d2d7c6e6d74/391_0_4229_3383/master/4229.jpg?width=140&quality=85&auto=format&fit=max&s=ddb6f2305e91911ec31c278abe748d74",
-        "summary": "Net overseas migration could fall ‘even lower’ than Labor’s target of 245,000 this financial year, economists say Get our daily political email , free app or daily news podcast Net"
+        "published": "2026-12-17T12:41:56.000Z",
+        "image": "https://i.guim.co.uk/img/media/3cc10d36cb0f2de2caf517ce40d6bc6d4c89413e/491_0_3338_2671/master/3338.jpg?width=140&quality=85&auto=format&fit=max&s=a0ab270ba3d23ce812bd13e8539e126a",
+        "summary": "Prime minister addresses Commons on his 10-year plan and says an elected senate of the nations and regions will replace the upper chamber Another care worker follows Sam. Gracie sa"
       },
       {
-        "title": "Trump vetoes Epstein Bill minutes before midnight deadline",
-        "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss",
+        "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
+        "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-17T05:09:15.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2161f9a3f16-1797349881.jpg?resize=1920%2C1440",
-        "summary": "The bill would have allowed victims of Epstein the right to obtain full records about themselves, including FBI reports."
+        "published": "2026-12-17T12:30:24.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b23c5823857-1797506434.jpg?resize=1920%2C1440",
+        "summary": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say."
       },
       {
-        "title": "Trump vetoes Epstein files bill minutes before deadline",
-        "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+        "title": "House moves to override Trump’s last-minute veto of Epstein bill – live",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-17T12:29:28.000Z",
+        "image": "https://i.guim.co.uk/img/media/849371e57aa3329faefe99570cb76223f075c0ff/858_0_6253_5002/master/6253.jpg?width=140&quality=85&auto=format&fit=max&s=5670f7e4acb86936fc6c8b83c23002ed",
+        "summary": "Republican House speaker to call vote to override Trump’s veto; president called bill ‘unconstitutional’ in a statement as he denied the measure from becoming law Sign up for the B"
+      },
+      {
+        "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+        "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-17T05:07:15.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
-        "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender."
+        "published": "2026-12-17T12:29:05.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+        "summary": "The social media platform said it strongly disagreed with the decision and would be appealing."
       },
       {
-        "title": "California police recover $200m in stolen Nvidia chips in freeway chase",
-        "url": "https://www.aljazeera.com/news/2026/12/17/california-police-recover-200m-in-stolen-nvidia-chips-in-freeway-chase?traffic_source=rss",
+        "title": "‘Streets on fire’: Political violence grips Israel for another night",
+        "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-17T05:01:19.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2341788a92f-1797472632.jpg?resize=1200%2C675",
-        "summary": "Police say they are investigating if cases of Nvidia chips going missing in California are related."
+        "published": "2026-12-17T12:27:16.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b20eea91026-1797320361.jpg?resize=1920%2C1440",
+        "summary": "Critics claim Israel's history of racial policies fuels the ongoing protests and tensions within its society."
       },
       {
-        "title": "UK mosques warned to stay vigilant after emailed bomb threats",
-        "url": "https://www.theguardian.com/society/2026/dec/17/uk-mosques-warned-to-stay-vigilant-after-emailed-bomb-threats",
-        "source": "The Guardian",
-        "published": "2026-12-17T05:00:06.000Z",
-        "image": "https://i.guim.co.uk/img/media/8076f4251243d5acb0c02914cc00bc6b67e3f06e/975_0_5602_4480/master/5602.jpg?width=140&quality=85&auto=format&fit=max&s=a2c66562bfc3043d7a215d46e6bf6dc2",
-        "summary": "Dozens of threatening messages claim links to recent attempted mass shooting in Milwaukee Mosques around Britain have been warned to be vigilant after dozens received threats of im"
-      },
-      {
-        "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
-        "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
-        "source": "The Guardian",
-        "published": "2026-12-17T05:00:05.000Z",
-        "image": "https://i.guim.co.uk/img/media/334e4edd2b3406dee47ad8ca2c0cfb9dfc4abde9/570_0_5840_4672/master/5840.jpg?width=140&quality=85&auto=format&fit=max&s=370be0d366615f25927589490f828ae6",
-        "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier me"
-      },
-      {
-        "title": "Former marine extradited to US over China pilot training allegations",
-        "url": "https://www.aljazeera.com/news/2026/12/17/former-marine-extradited-to-us-over-china-pilot-training-allegations?traffic_source=rss",
+        "title": "Why have Belgian police raided property linked to DRC President Tshisekedi?",
+        "url": "https://www.aljazeera.com/news/2026/12/17/why-have-belgian-police-raided-property-linked-to-drc-president-tshisekedi?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-17T04:47:38.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261217__E2R86ZQ__v1__HighRes__FilesAustraliaUsChinaDefence-1797472741.jpg?resize=1920%2C1440",
-        "summary": "Daniel Duggan has been held in custody in Australia for four years while fighting his extradition."
+        "published": "2026-12-17T12:25:37.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b23c21049-1797505552_c294db-1797506391.jpg?resize=1200%2C630&quality=80",
+        "summary": "A group of NGOs has filed a complaint in Brussels over alleged misappropriation ‌of ⁠mining revenues and resources."
+      },
+      {
+        "title": "My Brother, the Stasi and I: A Family’s Story of Betrayal and Surveillance",
+        "url": "https://www.aljazeera.com/video/witness/2026/12/17/my-brother-the-stasi-and-i-a-familys-story-of-betrayal-and-surveillance?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-17T12:23:30.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Witness-Thumbnail-1796886752.jpg?resize=1920%2C1080&quality=80",
+        "summary": "A Cold War survivor confronts former East German Stasi officers to uncover why his brother became an informant."
+      },
+      {
+        "title": "Blair knew war on Taliban likely unlawful after 9/11: Official UK papers",
+        "url": "https://www.aljazeera.com/news/2026/12/17/blair-knew-war-on-taliban-likely-unlawful-after-9-11-official-uk?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-17T12:20:40.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/01/reuters_696aba95-1768602261.jpg?resize=1920%2C1440",
+        "summary": "UK lawyers cautioned then-PM Blair about the legality of war in Afghanistan, newly released government documents reveal."
+      },
+      {
+        "title": "Danish police seize seven reindeer from van and launch search for owner",
+        "url": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
+        "source": "The Guardian",
+        "published": "2026-12-17T12:17:34.000Z",
+        "image": "https://i.guim.co.uk/img/media/8c197c2a8cec00adb1f0729059797d39397f1dc4/307_72_4000_3201/master/4000.jpg?width=140&quality=85&auto=format&fit=max&s=91e58026adcb5e19373d06af9f07c025",
+        "summary": "Animals were in small cages and being transported to Germany without paperwork, officers say Danish police are appealing for information after seizing seven reindeer from a van hea"
+      },
+      {
+        "title": "Caroline Chaptini Makhlouf on Turning Plastic Waste Into Art and Breaking Guinness World Records - Scoop Empire",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT0xsc1FOUnF4Wk1vMlg4SDUwOEV3cXFUX1JQb2V2elYxZTJrcFZSSE1SRnByZ0p4UlA2aWxWQ2FjejdIakpib2RxQ0hQYXhzQUVsR0hzTzZ4X0FfMGx1NE0yWWxsdlpFalh1US1RVkEyZm00M1kzbGtjV09MUmlDWUtvTjgxNVkzMFlfM1hqS1BLNnp0bnAxb0RLN3VuZUYyRWtFLUNHQTZyT3lJLXE1d1M4RkdTTzFIVC1pY3h3?oc=5",
+        "source": "Scoop Empire",
+        "published": "2026-12-17T12:16:08.000Z",
+        "image": "",
+        "summary": "Caroline Chaptini Makhlouf on Turning Plastic Waste Into Art and Breaking Guinness World Records Scoop Empire"
       }
     ],
     "ai": [
+      {
+        "title": "House moves to override Trump’s last-minute veto of Epstein bill – live",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-17T12:29:28.000Z",
+        "image": "https://i.guim.co.uk/img/media/849371e57aa3329faefe99570cb76223f075c0ff/858_0_6253_5002/master/6253.jpg?width=140&quality=85&auto=format&fit=max&s=5670f7e4acb86936fc6c8b83c23002ed",
+        "summary": "Republican House speaker to call vote to override Trump’s veto; president called bill ‘unconstitutional’ in a statement as he denied the measure from becoming law Sign up for the B"
+      },
+      {
+        "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+        "url": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+        "source": "The Guardian",
+        "published": "2026-12-17T12:02:40.000Z",
+        "image": "https://i.guim.co.uk/img/media/0f7c2d87cbf87a6a93e0804f1505fae71344eabc/0_655_3600_2877/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=42aec50d8c3e0f42e28705e0f0b48031",
+        "summary": "The Gone With the Wind star who died in 1960 will feature in a 20 episode series as ‘a handsome playboy’ in a Christmas set story An AI-generated likeness of Hollywood golden age g"
+      },
+      {
+        "title": "The law needs to protect both AI innovation and human knowledge | Steohen LaPorte",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright",
+        "source": "The Guardian",
+        "published": "2026-12-17T12:00:39.000Z",
+        "image": "https://i.guim.co.uk/img/media/8c896b79ac27be5f4b21850d59fedbc37f295094/232_0_2501_2000/master/2501.jpg?width=140&quality=85&auto=format&fit=max&s=f89ae731a8df9333f0a019198fdb16b6",
+        "summary": "The Wikimedia Foundation’s general counsel argues that if courts choose between two absolutes, we’ll all lose The solution to our high-stakes battles over AI and copyright is expan"
+      },
+      {
+        "title": "These 10 charts show what changed in AI in 2026",
+        "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+        "source": "MIT Tech Review",
+        "published": "2026-12-17T09:40:09.000Z",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261216_YearInAICharts.jpg?resize=1200,600",
+        "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve its"
+      },
+      {
+        "title": "Signs of the times: how AI tools are taking takeaway posters into the uncanny valley",
+        "url": "https://www.theguardian.com/artanddesign/ng-interactive/2026/dec/17/ai-tools-design-takeaways-fliers-posters-signs",
+        "source": "The Guardian",
+        "published": "2026-12-17T08:36:01.000Z",
+        "image": "https://i.guim.co.uk/img/media/f271984770f0267a43bddb14081b0c2984924a64/50_15_2854_2283/master/2854.jpg?width=140&quality=85&auto=format&fit=max&s=4e9b81b3ddb1513ca031a438cd77e2fc",
+        "summary": "Bold brushstroke fonts and hyperreal images of burgers – an AI aesthetic promising the impossible has taken over the high street. How did we get here? Somehow, suddenly, everything"
+      },
+      {
+        "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+        "source": "The Guardian",
+        "published": "2026-12-17T06:00:05.000Z",
+        "image": "https://i.guim.co.uk/img/media/4659dc6cdb730edca58a7efb697bae2e27a62d3c/385_0_3018_2415/master/3018.jpg?width=140&quality=85&auto=format&fit=max&s=9fa305c17ec08304ad6c640564044635",
+        "summary": "The beleaguered Nvidia CEO symbolises this world of God-like bosses with no middle managers you can actually talk to. He and his ilk cause your pain As it often does, the opening s"
+      },
       {
         "title": "Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal",
         "url": "https://www.theguardian.com/technology/2026/dec/16/google-ai-settlement-schools",
@@ -124,54 +172,6 @@
         "published": "2026-12-16T18:35:03.000Z",
         "image": "https://i.guim.co.uk/img/media/7ab003301a7b2f233c798869786249714b502422/260_0_2600_2080/master/2600.jpg?width=140&quality=85&auto=format&fit=max&s=60d20c5c2a4cf819c025cccfaa882b80",
         "summary": "The US president used the summit in Miami to promote bilateral deals and revel in the spotlight rather than to address urgent challenges When leaders of the countries accounting fo"
-      },
-      {
-        "title": "You can talk to Muse on Meta’s AI smart glasses now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-        "source": "The Verge",
-        "published": "2026-12-16T18:30:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on comp"
-      },
-      {
-        "title": "Google scraps plan to force schools to allow AI summaries to use search",
-        "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-        "source": "The Verge",
-        "published": "2026-12-16T18:20:59.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP"
-      },
-      {
-        "title": "Far-flung myths of sharia law in London | Brief letters",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/16/far-flung-myths-of-sharia-law-in-london",
-        "source": "The Guardian",
-        "published": "2026-12-16T17:49:04.000Z",
-        "image": "https://i.guim.co.uk/img/media/7d4d6ce5e67c26ba7aa0332a3ece56c37958f138/903_386_3974_3179/master/3974.jpg?width=140&quality=85&auto=format&fit=max&s=f767c8d48c13e92d1ed945eb3fdcfcec",
-        "summary": "Capital campaign | Two Burnhams? | Private v public | Made in China patriotism | Postcode lottery Sadiq Khan’s campaign has much to do to dispel these ridiculous myths about our gr"
-      },
-      {
-        "title": "They were laid off in the AI boom. But they’re still betting on tech",
-        "url": "https://www.theguardian.com/technology/2026/dec/16/ai-boom-laid-off-tech-workers",
-        "source": "The Guardian",
-        "published": "2026-12-16T17:00:49.000Z",
-        "image": "https://i.guim.co.uk/img/media/a91116248ad92cefa51ff5c66284c810ca203ccd/336_0_3329_2663/master/3329.jpg?width=140&quality=85&auto=format&fit=max&s=8982e0bb08444646fd46b89b967c4a5a",
-        "summary": "Tens of thousands of tech workers are reinventing themselves after companies laid them off to invest in AI When Michelle Brough first heard rumors that software giant Oracle would "
-      },
-      {
-        "title": "OpenAI thinks AI agents need to get simpler",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-        "source": "The Verge",
-        "published": "2026-12-16T16:33:19.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentat"
-      },
-      {
-        "title": "Photoshop and Lightroom will let you disable generative AI",
-        "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-        "source": "The Verge",
-        "published": "2026-12-16T15:45:27.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that "
       }
     ],
     "fashion": [
@@ -179,7 +179,7 @@
         "title": "Ganni Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ganni",
         "source": "Vogue",
-        "published": "2026-12-17T05:47:58.000Z",
+        "published": "2026-12-17T13:00:35.000Z",
         "image": "https://assets.vogue.com/photos/6b1329778689db3eba71cd94/master/pass/00001-ganni-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -187,7 +187,7 @@
         "title": "Reem Acra Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/reem-acra",
         "source": "Vogue",
-        "published": "2026-12-17T05:47:58.000Z",
+        "published": "2026-12-17T13:00:35.000Z",
         "image": "https://assets.vogue.com/photos/6b225c821a65cf85a1b00257/master/pass/00001-reem-acra-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -195,131 +195,131 @@
         "title": "Max Mara Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/max-mara",
         "source": "Vogue",
-        "published": "2026-12-17T05:47:58.000Z",
+        "published": "2026-12-17T13:00:35.000Z",
         "image": "https://assets.vogue.com/photos/6b21543a9759dd7edeb584e9/master/pass/00001-max-mara-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "TWP Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/twp",
-        "source": "Vogue",
-        "published": "2026-12-17T05:47:58.000Z",
-        "image": "https://assets.vogue.com/photos/6b22578cad22e6ecd8520274/master/pass/00001-twp-pre-fall-2027-credit-brand.jpg",
-        "summary": ""
-      },
-      {
-        "title": "The Fashion and Beauty Deals That Defined 2026",
-        "url": "https://www.vogue.com/article/the-fashion-and-beauty-deals-that-defined-2026",
-        "source": "Vogue",
-        "published": "2026-12-17T05:30:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b227e267f107b1f27c8d560/master/pass/-story.jpg",
-        "summary": "With fewer but bigger-buck deals in 2026, here are the M&A headlines that defined fashion, beauty and retail — and what investors are on the lookout for in the year ahead."
-      },
-      {
-        "title": "From Maxxing to Fangirling: The 5 Top Consumer Trends of 2026",
-        "url": "https://www.vogue.com/article/from-maxxing-to-fangirling-the-5-top-consumer-trends-of-2026",
-        "source": "Vogue",
-        "published": "2026-12-17T05:30:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b22cb05eccccfc051b0cd73/master/pass/-story%20-%202026-12-16T172759.417.jpg",
-        "summary": "It’s been a big year of consumer dichotomies, as audiences grapple with the rise of AI and resist its effects on culture."
-      },
-      {
-        "title": "What Goes Around Comes Around Opens Permanent Aspen Store, Cementing Year-Round Presence",
-        "url": "https://wwd.com/business-news/retail/what-goes-around-comes-around-permanent-aspen-store-1239488379/",
+        "title": "Monthly Cotton Economic Newsletter: December 2026",
+        "url": "https://wwd.com/sourcing-journal/industry-news/monthly-cotton-incorporated-economic-newsletter-december-2026-1239498064/",
         "source": "WWD",
-        "published": "2026-12-17T05:01:00.000Z",
+        "published": "2026-12-17T13:00:00.000Z",
         "image": "",
-        "summary": "The 2,500-square-foot store offers a selection of rare, authenticated finds tailored to the mountain town's lifestyle."
+        "summary": "Despite strong gains in NY/ICE futures, movement in global cotton prices was mixed over the past month, with Chinese prices flat to slightly lower."
       },
       {
-        "title": "All the World’s a Trench: Burberry Takes Its 170-Year History to Shanghai",
-        "url": "https://wwd.com/fashion-news/fashion-features/burberry-takes-its-170-year-history-to-shanghai-1239501108/",
+        "title": "Better Cotton’s First Africa Conference ‘Starts With Farmers’",
+        "url": "https://wwd.com/sourcing-journal/sustainability/better-cotton-morocco-marrakesh-conference-regenerative-1239503076/",
         "source": "WWD",
-        "published": "2026-12-17T05:01:00.000Z",
+        "published": "2026-12-17T13:00:00.000Z",
         "image": "",
-        "summary": "Despite macro uncertainty, Joshua Schulman, CEO of the English heritage brand, said it’s more important than ever to be communicating with the brand’s Chinese customer."
+        "summary": "In Marrakesh, the world's largest sustainable cotton program will test its new regenerative standard with brands, suppliers and growers at its first summit on the continent."
       },
       {
-        "title": "EXCLUSIVE: With Tossi, the Kalogeras Sisters Want to Be Curl Care’s Next Big Thing",
-        "url": "https://wwd.com/beauty-industry-news/hair/kalogeras-sisters-curly-hair-care-brand-tossi-target-1239502245/",
-        "source": "WWD",
-        "published": "2026-12-17T05:01:00.000Z",
-        "image": "",
-        "summary": "The Canadian influencer-sisters, who have more than 60 million combined followers across platforms, are leveraging their signature bold locks into a hair care range at Target."
+        "title": "10 Major Travel Trends That Will Shape 2027",
+        "url": "https://www.vogue.com/article/2027-travel-trends",
+        "source": "Vogue",
+        "published": "2026-12-17T12:23:24.000Z",
+        "image": "https://assets.vogue.com/photos/6b23d1076afda0391d36dcbe/master/pass/VO1126_Birdwatching_12.jpg",
+        "summary": "From analog retreats to “set-jetting” adventures, the most important travel trends for 2027 will leave you full of wonder."
+      },
+      {
+        "title": "15 Moms on What They’re Giving Their Nannies for the Holidays",
+        "url": "https://www.vogue.com/article/what-moms-are-gifting-nannies-this-holiday-season",
+        "source": "Vogue",
+        "published": "2026-12-17T11:30:00.000Z",
+        "image": "https://assets.vogue.com/photos/6b232b0503e6e4e160f543d8/master/pass/1210-VO-BB06.15.jpg",
+        "summary": "Plus, childcare workers spill about the best and worst holiday gifts they've received (best: Chanel makeup; worst: a single mini-muffin from a millionaire)."
+      },
+      {
+        "title": "On the Podcast: ‘Artificial’ Star Ike Barinholtz Believes AI Is Trending the Wrong Way",
+        "url": "https://www.vogue.com/article/on-the-podcast-ike-barinholtz-believes-ai-is-trending-the-wrong-way",
+        "source": "Vogue",
+        "published": "2026-12-17T11:30:00.000Z",
+        "image": "https://assets.vogue.com/photos/6b232819eccccfc051b0d4b2/master/pass/2299204142",
+        "summary": "Actor and comedian Ike Barinholtz stops by “The Run-Through” to talk fashion, pasta, and playing Elon Musk in Luca Guadagnino and Simon Rich’s “Artificial.”"
+      },
+      {
+        "title": "The Story Behind Elizabeth Taylor’s Ruby Ring, a Christmas Present From Richard Burton",
+        "url": "https://www.vogue.com/article/elizabeth-taylor-ruby-ring-christmas-present-from-richard-burton",
+        "source": "Vogue",
+        "published": "2026-12-17T11:00:00.000Z",
+        "image": "https://assets.vogue.com/photos/6b23154b54d3c1c11453d044/master/pass/GettyImages-156475182.jpg",
+        "summary": "Twice married to Elizabeth Taylor, Richard Burton gifted the actress a jaw-dropping array of jewellery, and alongside the Taylor-Burton diamond, which was bought for $1million, his"
       }
     ],
     "markets": [
       {
-        "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-        "url": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+        "title": "Treasury yields rise as stocks recover and oil climbs",
+        "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html",
+        "source": "CNBC World",
+        "published": "2026-12-17T13:03:53.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108572255-1797438238152-gettyimages-2310181264-mms18078_9m7gtegk.jpeg?v=1797438334&w=1920&h=1080",
+        "summary": "Treasury yields continued to push higher on Thursday morning, as stocks rebounded and oil prices climbed."
+      },
+      {
+        "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+        "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+        "source": "CNBC World",
+        "published": "2026-12-17T12:48:31.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108189500-1755857653308-gettyimages-2211696271-cfoto-bydvehic250427_npQQ6.jpeg?v=1776312379&w=1920&h=1080",
+        "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries."
+      },
+      {
+        "title": "Bank of England holds interest rates at 4%, against expectations",
+        "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+        "source": "CNBC World",
+        "published": "2026-12-17T12:34:42.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108243682-17660765522025-12-18t164547z_2096923420_rc23jiae5pf5_rtrmadp_0_britain-boe.jpeg?v=1766076616&w=1920&h=1080",
+        "summary": "The Bank of England surprised markets on Thursday by holding interest rates steady, defying expectations it would follow the Fed with its second hike of 2026."
+      },
+      {
+        "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+        "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+        "source": "CNBC World",
+        "published": "2026-12-17T12:17:23.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108264233-1770777086770-gettyimages-2258001547-1539702-fi-tiktok-los-angeles-klb-68.jpeg?v=1771212106&w=1920&h=1080",
+        "summary": "The European Commission accused TikTok of \"neglecting the harmful impact of its addictive design\" on the well-being of users."
+      },
+      {
+        "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+        "url": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17T12:17:00.000Z",
+        "image": "https://images.mktw.net/im-58162765",
+        "summary": "Options traders who favor the platform said the outage made it difficult to manage their positions"
+      },
+      {
+        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+        "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17T12:15:00.000Z",
+        "image": "https://images.mktw.net/im-40530185",
+        "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
+      },
+      {
+        "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+        "url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17T12:15:00.000Z",
+        "image": "https://images.mktw.net/im-87743155",
+        "summary": "What did Washington tell Nvidia before it cut off a chip customer in Singapore? Plus, why Wall Street is jittery about Micron’s earnings and the retirement mistake costing American"
+      },
+      {
+        "title": "Moderna’s stock soars as cancer vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+        "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17T12:11:00.000Z",
+        "image": "https://images.mktw.net/im-463582",
+        "summary": "The companies shared an update about the Phase 2 trial on Thursday morning"
+      },
+      {
+        "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+        "url": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
         "source": "CNBC Markets",
-        "published": "2026-12-17T05:07:40.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108358209-1788404648977-gettyimages-2289752971-5qzuxbcf5prxdxi6kqqoqusq3q.jpeg?v=1788404664&w=1920&h=1080",
-        "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides."
-      },
-      {
-        "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-        "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-        "source": "CNBC World",
-        "published": "2026-12-17T03:52:12.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108572744-1797470953389-gettyimages-2306385148-AFP_D8NJ9G4.jpeg?v=1797471026&w=1920&h=1080",
-        "summary": "The increase missed median expectations of 51.1% from economists polled by Reuters, and was down from the multi-decade record of 79.8% in October."
-      },
-      {
-        "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-        "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-        "source": "CNBC World",
-        "published": "2026-12-17T03:40:41.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108241113-1765539884437-gettyimages-2250716809-vcg111608459171.jpeg?v=1765539957&w=1920&h=1080",
-        "summary": "Singapore’s Punggol is testing robots for everyday work as Japan and South Korea target a wider rollout and China’s robotics industry faces a shakeout."
-      },
-      {
-        "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-        "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-        "source": "CNBC World",
-        "published": "2026-12-17T01:39:29.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108132930-1744828336921-gettyimages-2209980669-hhs_autism_114_041625.jpeg?v=1797456549&w=1920&h=1080",
-        "summary": "Oz has been a leading figure in the Trump administration's crackdown on fraud, waste and abuse in federal healthcare programs."
-      },
-      {
-        "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-        "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-        "source": "CNBC World",
-        "published": "2026-12-17T01:34:16.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108550377-1794507899960-gettyimages-2297605826-kbd14163_5adpm0ir.jpeg?v=1794507941&w=1920&h=1080",
-        "summary": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit."
-      },
-      {
-        "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-        "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-17T01:30:00.000Z",
-        "image": "https://images.mktw.net/im-38260927",
-        "summary": "“I cannot get my head around spending.”"
-      },
-      {
-        "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-        "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
-        "source": "CNBC World",
-        "published": "2026-12-17T01:22:57.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/106682664-1598633439397-gettyimages-697897004-AFP_PQ15Z.jpeg?v=1756504778&w=1920&h=1080",
-        "summary": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight."
-      },
-      {
-        "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-        "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
-        "source": "CNBC World",
-        "published": "2026-12-17T01:16:01.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108556431-1795182074431-gettyimages-2224450056-HONG_KONG_CRYPTO.jpeg?v=1795182089&w=1920&h=1080",
-        "summary": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000."
-      },
-      {
-        "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-        "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-17T01:16:00.000Z",
-        "image": "https://images.mktw.net/im-33581610",
-        "summary": "“My wife loves it and calls it her happy place.”"
+        "published": "2026-12-17T12:00:01.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108374084-1791384600910-gettyimages-2084953035-2024-3-144.jpeg?v=1791384615&w=1920&h=1080",
+        "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan."
       }
     ]
   }

@@ -1,106 +1,154 @@
 {
-  "generatedAt": "2026-12-17T05:52:15.355Z",
+  "generatedAt": "2026-12-17T13:04:32.846Z",
   "total": 39,
   "buckets": {
     "interiors": [
       {
-        "title": "He Moved Back Into the Parisian Apartment Where He Grew Up and Turned It into a Luxurious, 70s-Inspired Home",
-        "url": "https://www.livingetc.com/features/parisian-apartment-studio-gemme-childhood-home",
+        "title": "Dunelm’s dining chairs look designer but are £100 cheaper than similar styles",
+        "url": "https://www.idealhome.co.uk/all-rooms/dining-room/dunelm-jovie-dining-chair",
+        "source": "Ideal Home",
+        "published": "2026-12-17T13:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/Dw44fWv7q77ZfRPewV8yw3-1920-80.jpg",
+        "summary": "They're the perfect balance of timeless and trendy"
+      },
+      {
+        "title": "Could the Swedish Art of 'Mysa' Be the Secret to Creating a Cozier Home? Step Inside Oho Interiors' Scandi-Inspired Winter Retreat in Minnesota",
+        "url": "https://www.homesandgardens.com/houses/tour-a-cozy-swedish-inspired-minnesota-home",
+        "source": "Homes & Gardens",
+        "published": "2026-12-17T12:30:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/eRgw96KEmTPRpiJeHTAbZJ-1920-80.jpg",
+        "summary": "Snow falling, a crackling fire, a good book, and nowhere else to be – this layered new-build home captures everything we love about settling in for winter"
+      },
+      {
+        "title": "The gift that changed me: the 2-metre pole that showed my boyfriend cared",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/17/the-gift-that-changed-me-the-2-metre-pole-that-showed-my-boyfriend-cared",
+        "source": "The Guardian Homes",
+        "published": "2026-12-17T12:22:27.000Z",
+        "image": "https://i.guim.co.uk/img/media/29f6b23131918ace96b94adeaf434fb57d38951b/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=f1279f06e330ad2747ac44def7bed101",
+        "summary": "His presents were often so practical that at first I felt a bit underwhelmed. It was only when each one made my life much better that I realised how thoughtful and observant he was"
+      },
+      {
+        "title": "How I turned household clutter into Christmas decorations – 5 things I rescued from the get-rid pile",
+        "url": "https://www.idealhome.co.uk/all-rooms/household-clutter-i-turned-into-christmas-decorations",
+        "source": "Ideal Home",
+        "published": "2026-12-17T12:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/ebNmm27CuR4J2WC2zZViY-1920-80.jpg",
+        "summary": "Skip the shops and get creative at home"
+      },
+      {
+        "title": "You Can Still Grow and Harvest These Herbs Indoors in Winter – Even Without a Greenhouse",
+        "url": "https://www.homesandgardens.com/gardens/herbs-to-grow-indoors-in-winter",
+        "source": "Homes & Gardens",
+        "published": "2026-12-17T12:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/HHXoMpJuugHLkvWHNRUZ5h-1920-80.jpg",
+        "summary": "Turn your kitchen windowsill into a green oasis of herbs to snip for cooking and more"
+      },
+      {
+        "title": "Molly-Mae’s controversial Christmas bedroom decor is still living rent-free in my head",
+        "url": "https://www.idealhome.co.uk/all-rooms/bedroom/molly-mae-controversial-christmas-bedroom-decor",
+        "source": "Ideal Home",
+        "published": "2026-12-17T11:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/v4qpwGGDc7R2hKifFSxGLh-1920-80.png",
+        "summary": "This is how I’m stealing the look for my own home"
+      },
+      {
+        "title": "Rich, Velvety, and Surprisingly Versatile: Why Designers Are Embracing Plum for 2027",
+        "url": "https://www.homesandgardens.com/decor/paint/plum-color-trend",
+        "source": "Homes & Gardens",
+        "published": "2026-12-17T10:30:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/LjfcuQZ2kkorrqfowgx5t4-1920-80.jpg",
+        "summary": "Deep purple tones are taking over our interiors – here's how designers are decorating with the hottest hue of the moment: plum"
+      },
+      {
+        "title": "Is the Simba Hybrid Pro mattress worth the hype? I slept on it for five months to find out",
+        "url": "https://www.theguardian.com/thefilter/2025/mar/23/simba-hybrid-pro-mattress-review",
+        "source": "The Guardian Homes",
+        "published": "2026-12-17T10:00:08.000Z",
+        "image": "https://i.guim.co.uk/img/media/413b74686ce88d2bbda85db2d05164ae6aeb0b36/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=88b12798f85f9a8ed63863f04355a057",
+        "summary": "Simba’s premium mattress just got an upgrade. Here’s what impressed me – and what could be better • The best mattresses, tested • The best mattresses for side sleepers Two years ag"
+      },
+      {
+        "title": "How peel-and-stick has given me a sense of decorating freedom",
+        "url": "https://www.idealhome.co.uk/open-house/ammarah-hasham-how-peel-and-stick-has-given-me-decorating-freedom",
+        "source": "Ideal Home",
+        "published": "2026-12-17T09:30:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/NtYcSMRJvTkoa6tbLXngbA-1920-80.jpg",
+        "summary": "It's opened up so many possibilities!"
+      },
+      {
+        "title": "I saw this unkillable flowering plant everywhere in Helsinki – it’ll give your garden colour for months",
+        "url": "https://www.idealhome.co.uk/garden/garden-advice/heather-for-winter-colour",
+        "source": "Ideal Home",
+        "published": "2026-12-17T09:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/vzJwSQ3zWUDSVcxVD6MBg-1920-80.jpg",
+        "summary": "Pollinators love it!"
+      },
+      {
+        "title": "Dorinda Medley Says Holiday Decorating Is About 'Nostalgia, Not Perfection' – Here’s How She’s Transformed Bluestone Manor for Christmas",
+        "url": "https://www.homesandgardens.com/celebrity-homes/dorinda-medley-bluestone-manor-christmas-interview",
+        "source": "Homes & Gardens",
+        "published": "2026-12-17T08:30:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/oxVHxP4puSgtdv3cYHsbtb-1920-80.jpg",
+        "summary": "From sorbet-colored trees to her two-minute welcome rule – the personality blends classic Berkshires traditions with a whimsical holiday twist"
+      },
+      {
+        "title": "You Won't Be Embarrassed to Get These Actually Chic Collapsible Chairs Out for Extra Christmas Dinner Seating",
+        "url": "https://www.livingetc.com/shopping/collapsible-dining-chairs",
         "source": "Livingetc",
-        "published": "2026-12-17T05:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/waG7w3K8vgB5GUYJSRTR7L-1920-80.jpg",
-        "summary": "The goal was to open up the space with characterful materials and collected pieces that both elevate and keep a connection to his childhood"
-      },
-      {
-        "title": "Adam Levine and Behati Prinsloo’s Former Montecito Office Is a Lesson in Layering Leather, Wood, and Sentimental Art",
-        "url": "https://www.homesandgardens.com/celebrity-homes/adam-levine-behati-prinsloo-layered-office",
-        "source": "Homes & Gardens",
-        "published": "2026-12-17T05:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/qW79CkUWKezAkQZoP2rfhW-1920-80.jpg",
-        "summary": "If you needed a reminder to decorate with your heart, let the couple's home office be your nudge – here, individuality looks chic"
-      },
-      {
-        "title": "Flat Rugs Are Out, Texture Is In – This Tactile Trend Makes Neutral Rugs Look More Expensive",
-        "url": "https://www.homesandgardens.com/collection/decor/tactile-rug-trend",
-        "source": "Homes & Gardens",
-        "published": "2026-12-17T03:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/u27AQshirtoS34tgc8jUyP-1920-80.png",
-        "summary": "Who needs color when you have craftsmanship? Like the fine grain of Epi leather or the intricate relief of carved wood, these high-low rugs give neutrals a whole new dimension"
-      },
-      {
-        "title": "Sleep Number's New True Temp Zone Collection Is Designed for Cooler, More Comfortable Sleep – Without the Luxury Price Tag",
-        "url": "https://www.homesandgardens.com/household/sleep/sleep-number-true-temp-zone-collection",
-        "source": "Homes & Gardens",
-        "published": "2026-12-17T02:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/baPLPpwymGwmiUKpyeR8qn-1920-80.jpg",
-        "summary": "Same trusted quality, now at a lower price"
-      },
-      {
-        "title": "I’m an Interior Designer, and I Believe the Most Beautiful Christmas Homes Are Collected, Not Decorated",
-        "url": "https://www.homesandgardens.com/by-design/molly-kidd-christmas-decorating",
-        "source": "Homes & Gardens",
-        "published": "2026-12-17T01:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/CCDBSeCVqQkGF6eFVPQbJh-1920-80.jpg",
-        "summary": "From mismatched vintage china to the quiet glow of a Christmas tree, this is my case for a more nostalgic, less prescribed approach to holiday decorating"
-      },
-      {
-        "title": "Designers on the AD100 2027 list preview color trends",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzh1aUdmZEx5bWJFdklmSWpqUTRYQWNtcnBNOUxHNmNfa3pQM3pXNWZLME92NURYUXBSbERYY2JsVHJ1a1BXU3hhZms3MUd6MjN5aEpOYlpxazF6dVowbzltdi05X0ZMZzNxVzlnb2pPMHRYdmN0UWRSRG9pWjEwVmVhV2ZZeHNqMVdXWWxTdEhoNFhvTHdxZ0RHNGdiZ3ptQVUyaGZTdzNsMmxfa0Qwa1Bn?oc=5",
-        "source": "Foro3D",
-        "published": "2026-12-16T23:16:37.000Z",
-        "image": "",
-        "summary": "Designers on the AD100 2027 list preview color trends Foro3D"
-      },
-      {
-        "title": "Curated Gifts for Susan | Little Pleasures, Lasting Memories",
-        "url": "https://www.livingetc.com/features/curated-gifts--ideas-for-susan",
-        "source": "Livingetc",
-        "published": "2026-12-16T21:11:25.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/R5fM7cVumR6BTPz6YGBWD6-1920-80.jpg",
-        "summary": "Curated Gifts for Susan | Little Pleasures, Lasting Memories"
-      },
-      {
-        "title": "Cate Blanchett’s Brick Potting Shed and Chicken Coop Are a Lesson in Rustic Glamour – They're Grounded and Timeless",
-        "url": "https://www.homesandgardens.com/celebrity-homes/cate-blanchett-chicken-coop",
-        "source": "Homes & Gardens",
-        "published": "2026-12-16T20:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/5SywbBYU6zkU3gXKan3xdR-1920-80.jpg",
-        "summary": "From weathered brick to a wooden 'Palace,' she embraces slow country living – experts explain how to keep your own flock safe and happy"
-      },
-      {
-        "title": "AD PRO LIVE: Nicole Fuller and Patrick McGrath on the Emerging Decorating Trends for 2027",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMWs3NmFLaDMzRFpDY0ZwMGx3eDJ0dkFzMlpBelJ1Vkd0aE81Qk41cDZPM3lxTXVfbTZmNEwyYVRGaF91dG9VWmxKLURtNG1wcVY2bTdoRktpaUVEaFk5WHVqTHY5QmdVYmphdHo5dEQ3Z3lGZV9GMG5tQ0ZoRzVSdXM2Y0JSakNEZjhF?oc=5",
-        "source": "Architectural Digest",
-        "published": "2026-12-16T19:15:09.000Z",
-        "image": "",
-        "summary": "AD PRO LIVE: Nicole Fuller and Patrick McGrath on the Emerging Decorating Trends for 2027 Architectural Digest"
-      },
-      {
-        "title": "The Food Storage Mistake That Could Be Ruining Your Christmas Leftovers – This $40 Glass Set Helps Keep Food Fresher for Longer",
-        "url": "https://www.homesandgardens.com/household/cookware/glass-food-containers-keep-christmas-leftovers-fresher-for-longer",
-        "source": "Homes & Gardens",
-        "published": "2026-12-16T18:30:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/9p4xc4pzUvwD4S8fHQDU2Y-1920-80.jpg",
-        "summary": "It's so simple to avoid"
-      },
-      {
-        "title": "I've Grown Sunchokes for Years – Here's What I Always Do in December for The Best Harvests",
-        "url": "https://www.homesandgardens.com/gardens/what-to-do-with-sunchokes-in-december",
-        "source": "Homes & Gardens",
-        "published": "2026-12-16T17:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/vanCHmPeiuWebMBDTiviKM-1920-80.jpg",
-        "summary": "Careful lifting also helps to prevent the tubers from spreading across your plot"
-      },
-      {
-        "title": "The Making of a Future Icon: How the Pinch Anders Light Became a Couture Classic",
-        "url": "https://www.homesandgardens.com/anthology/future-icon-pinch-anders-light",
-        "source": "Homes & Gardens",
-        "published": "2026-12-16T16:51:37.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/GKbR2PyjZRtiPeu9B2bEbL-1920-80.jpg",
-        "summary": "Inspiration came from the catwalk. Innovation came from a milliner. We discover the story of the Anders light"
+        "published": "2026-12-17T08:09:15.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/YAQNX9E3Us7psrcC6MFHVL-1920-80.png",
+        "summary": "The unsung hero of the season, these foldable chairs are just as comfortable and stylish as your everyday setup"
       }
     ],
     "decor": [
+      {
+        "title": "Five Charters That Closely Match Pantone's 2027 Color of the Year",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbWVlZERPTkJkeXR3ZV9fdnBoVHExLWRPV0luMVc5WG9OUnp2Q3loOWdkcHpUeUR5R0J2ZnlDVklOWlZsU19FTTg4cE5xS0VJcWxrcFQ1eEtua04zYXhqeTloc0l2cThsVTV4MXh6V1FVb2M2ZV84RGZoMmxGUkphRFJXTG1aamRMVWV6aWhscDBNVklWNzBGX042R3pXdWtFbkprUg?oc=5",
+        "source": "YACHT CHARTER",
+        "published": "2026-12-17T11:17:10.000Z",
+        "image": "",
+        "summary": "Five Charters That Closely Match Pantone's 2027 Color of the Year YACHT CHARTER"
+      },
+      {
+        "title": "Molly-Mae’s Christmas bedroom decor is still inspiring me",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON29ucGh2OFVqYVBhNi1OWkpVM0pzRmVwMzRRLTlZTzdfSTNUMmZRVGtjUFhsTXB5aTFXakotLWhvMWUzWEJJdXRZY05NU2N4UU4tZDVMS1ozTGpZeW1nUlRkSWRRdVF5M0pJakdsa0NjeXdUZkhqQlhrODZCdmJMZzRHY0FWWE9XZldZVlhuMHBfYzJJWDR2Sg?oc=5",
+        "source": "Ideal Home",
+        "published": "2026-12-17T11:00:00.000Z",
+        "image": "",
+        "summary": "Molly-Mae’s Christmas bedroom decor is still inspiring me Ideal Home"
+      },
+      {
+        "title": "What Pantone’s colour of the year means for brand marketing in 2027",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ2swYjUzWU1GbTBwMmhOQ2FJQnVVTlEzMVpSXzUzcmtIejVLREQya2k0VnFYRTFWalk0WnJtckpKWVJkc08yR2pwbDFXT1pqcWtJTUZ1aGVaR1c5UjlmbVBVeHRMdkVxMGNiWG0xc0wwYTBxQ2c4ZGl5aXdFa1JxQTJhVEpnMFVpMHl4YTUxcmZPaG5Xd21TMUZTWHRPUlpZYmIxUUUzRHFteTVh0gGsAUFVX3lxTE9DazBiNTNZTUZtMHAyaE5DYUlCdVVOUTMxWlJfNTNya0h6NUtERDJraTRWcVhFMVZqWTRacm1ySkpZUmRzTzJHanBsMVdPWmpxa0lNRnVoZVpHVzlSOWZtUFV4dEx2RXEwY2JYbTFzTDBhMHFDZzhkaXlpd0VrUnFBMmFUSmcwVWkweXhhNTFyZk9obld3bVMxRlNYdE9SWlliYjFRRTNEcW15NWE?oc=5",
+        "source": "Social Samosa",
+        "published": "2026-12-17T08:05:29.000Z",
+        "image": "",
+        "summary": "What Pantone’s colour of the year means for brand marketing in 2027 Social Samosa"
+      },
+      {
+        "title": "Pantone's 2027 Color of the Year Is Iridescent and Dreamy—14 Beauty Products That Channel the Vibe",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONXFYWlNaOWtiaDlfcUJLTGhvS2lVU1JxRWFoaEVXT1FoMk1qb0pEeHotS3BIWVpjeU9pTFc0NTQ0VHB4cjZ0ZEZ1NTR6NnliTnBSRnhlYVh6bWxEOXBidUE3bDlJdF83VWZqYnJmN09lOWk4QjZjck9HWEt5MVBXcm5PSjBJQllDMGpkc3pacnItWm9QRFhIZDQ4QTlha01udVE?oc=5",
+        "source": "Who What Wear",
+        "published": "2026-12-17T08:00:00.000Z",
+        "image": "",
+        "summary": "Pantone's 2027 Color of the Year Is Iridescent and Dreamy—14 Beauty Products That Channel the Vibe Who What Wear"
+      },
+      {
+        "title": "Christmas 2026 Tree Decoration Ideas: 7 Easy, Budget-Friendly Themes You Can Try This Festive Season",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPcDNYR0dLTUp0S0lmdnlFeGpPaDlwZWhUWkpFbllhT2RFT1g0RzZaMklrSVo5UmtRbVZ5dUV2VldHX2YyVXg3TmRQa0ZUOVFzbXlxc1lFTWJ3dGZ3QkhYc3ZVMEF3UGVnM0J3NzlvMDdsN1FQbW10M0VGU3RuME9mdVBfYWJ1YVl0MVdxR2x0QlFRNElHYzVNZjcwYl9sY3BvQjVQYk9FbWVPb1NRUFQyZzV6U2RuSkxtU1pDYVdDUkp3ZmJFNUNUVGVQU2NkdU1ja3B3blNtRWFLb2puaGhvMGhDVDN0bmMwaW44?oc=5",
+        "source": "Herzindagi",
+        "published": "2026-12-17T06:58:57.000Z",
+        "image": "",
+        "summary": "Christmas 2026 Tree Decoration Ideas: 7 Easy, Budget-Friendly Themes You Can Try This Festive Season Herzindagi"
+      },
+      {
+        "title": "Coca-Cola is giving away free limited-edition holiday ornaments: How to enter",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVmRQNk9uVHJ5LVluUUwycXhpV2NGVlJYMGtSUFhoMktGQTk2NkdvRnNxMW9HRHd6UmJWTHd3MnFSMXA0cHMwekZiVG1DcTBXR0FpbkpfLXN6NzFJT2tjY3kxMUtFUnMzMUcyaF90ZkNpakR6RHNyd24tRm16NENaZVN4SE1TRnFheWctQ3JqaWVHRjFiMUs5MTlfOHdiYUVQSFFPMFg2Rm5QRzZr?oc=5",
+        "source": "tandoorikitchen.com.au",
+        "published": "2026-12-17T06:33:12.000Z",
+        "image": "",
+        "summary": "Coca-Cola is giving away free limited-edition holiday ornaments: How to enter tandoorikitchen.com.au"
+      },
       {
         "title": "We tested hundreds of oral care products — these are the 50 we can’t keep our mouths shut about",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVkFoZXltWGtCQ0tNZWZTQXNGWTFPdWlwZ2tSV2VOVzljNk1CRlc2WlJMSFRGbmNGbmlDdVFqamZLNmZKbkhZb0t6QkVPSlFTMlVfWS1kaGZnZ1RSeVI2YnNzQko1Q2tqOUgxcVYyR0NZV09zYkxJQVdMWEFFUnZyejhNTQ?oc=5",
@@ -118,208 +166,160 @@
         "summary": "Even Restful Sleep Calls for 'Choice and Focus'... 'DEPTH' Is Next Year's Bedding Consumption Keyword 파이낸셜뉴스"
       },
       {
-        "title": "Forget Basic Christmas Decor: This Extravagant Trend Is Taking Over In 2026",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GSWpEZUJPendRZkNrMmF0T1kxR21xRERnMTR0bEI3TlhMNzk4dkluRV9LN1ZULU9hczZVQ290S0ItUGJ1R3o4WFI0VDlPcTR1ckdNQ0x5RFpJNTJHb1h2VzB2N3RhMlVvX2gzak9POTJib3BkQ1FXMllDRW1UTlk?oc=5",
-        "source": "House Digest",
-        "published": "2026-12-16T23:30:00.000Z",
+        "title": "Christmas decorations shining bright in Riverdale",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbTl1dG1CQVJCRGlqbkxyQ3BHZXI0YnFpQ01QMGQyYUkxaVpkb2VQWVAwaWpYV1gycUhwQ1F2REdqVkZ4cjdla2FPVGVxdjVoOE02MmFfSWs1ZmNvdUFTbGMtVnpjUFBMOG5IQ055dHY4VHZSQ1ZWbVEtd0szNnJ0em43ejFsYWprVmhBM1hUUGp4a2M5RkR6TTBmWGVwV0d6?oc=5",
+        "source": "CTV News",
+        "published": "2026-12-17T00:18:00.000Z",
         "image": "",
-        "summary": "Forget Basic Christmas Decor: This Extravagant Trend Is Taking Over In 2026 House Digest"
-      },
-      {
-        "title": "Bespoke Hotel Textiles: The Mascioni Hotel Collection Boasts a Luxury Textile Program",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UVkJhSERuUWFaNXhnSDMzNldQQXBQMlFPR2Z5eTloVnhhZDk4bnNUOWlZZkx1VXVkQXFldnVQaW0wYjZSSUhtTGlwaFdFOEE3UDhyZ01jX2ZnQXZMMkxVa3N3Z2VKZEFQdk5YUA?oc=5",
-        "source": "Trend Hunter",
-        "published": "2026-12-16T22:58:44.000Z",
-        "image": "",
-        "summary": "Bespoke Hotel Textiles: The Mascioni Hotel Collection Boasts a Luxury Textile Program Trend Hunter"
-      },
-      {
-        "title": "The list of late-game failures by Baltimore's defense keeps on growing",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxON192T18tTWFMQUthTDJjQW9LeHl5Q3ZRMUJ4cjE0SUF1VGIzVTROdlhuSXcxZnVydUg3YUZrZlRFQWtXWUtaaUxEUko0d2pUei1Vc3AwMThiYk4zOTRNeUFuQU1YR2otaTJ6WUU0Q2ZBSWJfTThsNGRYOG1zVHktdmVfSGp0ZkwwMUhhZk9Qdw?oc=5",
-        "source": "Newsday",
-        "published": "2026-12-16T21:35:23.000Z",
-        "image": "",
-        "summary": "The list of late-game failures by Baltimore's defense keeps on growing Newsday"
-      },
-      {
-        "title": "Fairytale cottagecore bedspread reduced from £55 is 'cosy and generously sized'",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVll5Q3ZIZXVSZzgyakgtVjBkb0Z6djNwbFFFUVhkWk9pNWNWWUh0dkRLdHZ4dlFPOUdwT2tfSlViYzZGTGhWZlBtLXhDS041S1k0NVREM3JfM2VoMkU2SXZic1FMRFM0MTZ2QVNVcTVtaVlGUlBqcE5QWEd0V0RSZ0NrRDhyZGdnek1meUpfaXpyTndYTzRHVHppNXJPdDlZOWlHM19oMEUwd1YzTHfSAbMBQVVfeXFMT0RmNjc2eE1BNlBuSzdFNFVia2FjZzZxekxSMHRTT1lQRER5eWE1UWRHNWJtdDRGRHk5M0JVcXNrT0xhMGhCODVMd0UxTFpRc2ZmMjM5cG5hQjh0bUkyNURJenF5WUk2NF9ES3JaT00tUkNOU0NKZGM2aFVZSUdOMjlFZnh1VWlSSm1VRDBXR3lxOFhCNXFGMmxkMmVLYUdiY2VtOTZoSFBtWi1OUDczZDY3X2c?oc=5",
-        "source": "Manchester Evening News",
-        "published": "2026-12-16T20:17:00.000Z",
-        "image": "",
-        "summary": "Fairytale cottagecore bedspread reduced from £55 is 'cosy and generously sized' Manchester Evening News"
-      },
-      {
-        "title": "From Frankfurt to Paris: HFPA webinar will decode Europe’s top trends",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYmtuNjE4dkxVWk5GZm1XQVg1WEhhbjZ1MTh1blhpM2x6c0JVNFQ0NDEzeWpJeU9kWXkzNTVxeXBmUjFteVI2WmZUMjhOYmkzMXJFb2tINlpBTG9LZVhTQnJRdDFzbVRGZjYxWmZqUnZ2cjRxNTJLRTRMUU5rZHVjX09aUTFmem9SMXo5ZzYxYVNHcVBucVBWQ091U2lsR1VQT3hZSXp4QUhoOXY2V3B0TWx1d3hYUEpw?oc=5",
-        "source": "Designers Today",
-        "published": "2026-12-16T18:58:54.000Z",
-        "image": "",
-        "summary": "From Frankfurt to Paris: HFPA webinar will decode Europe’s top trends Designers Today"
-      },
-      {
-        "title": "Doechii’s Label Throws Capitol Records Under the Bus in $10M Gotye Lawsuit",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUmdyY0tKSG9QT1NFSEpMazY1LWVVNncwVl9qRkwxWWxGM3lwZFMyNUhQZzJtdEhJZHViSS0tLTJuc3BTQVJCc0FkSFJubEJCUENLSlo0cjQtMGVZcXZiRUppTVZUZ3lySGw4WDN3R0VXZDFGSmZPSjV4XzN5ZF84amVDSjgzSHl5ZWd0U2FSd1BVQ1hwNzF4ckd0UWFsbXZFQ0E4V1dLMGFrdkhQdkE?oc=5",
-        "source": "Crave Online",
-        "published": "2026-12-16T17:43:43.000Z",
-        "image": "",
-        "summary": "Doechii’s Label Throws Capitol Records Under the Bus in $10M Gotye Lawsuit Crave Online"
-      },
-      {
-        "title": "Market Regime Transition Map [BOSWaves] — Indicatore di BOSWaves",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUTRhOXRJdmNUcFA1Z2YtWWNqaHN4T1I4T2lVUk0tYmgtb3l3aTFQU2JWSFJqMGQtNDM4NXRBdVVaSzBlYl9qTTI3WUhZMUFrTDVYWE14Qm9tSWN1N0hDTWcwdVRNQWxSY1E3dFItazdEVV9heXNxLWI4RVZzdFNSSF9iUW1LXzlF?oc=5",
-        "source": "TradingView",
-        "published": "2026-12-16T14:20:39.000Z",
-        "image": "",
-        "summary": "Market Regime Transition Map [BOSWaves] — Indicatore di BOSWaves TradingView"
+        "summary": "Christmas decorations shining bright in Riverdale CTV News"
       }
     ],
     "shows": [
       {
-        "title": "Biophilic finds from High Point",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTnJRMHZscHBmNWhOQ2tPa0pwRWJxdElObDhZWEtZUno5X09zYkhRTXdHMTBoTDRsS1FDaHRCSHNzVHdqdEx5NUVDMS0zdXpSM1JCQVF4OTZFbzlhT2liSjRtUl9sRUsyUERoNTNmZkR0M2Z1Vzlic19DeUdrS1F1VGhhemFIN0U0Znc?oc=5",
-        "source": "Designers Today",
-        "published": "2026-12-17T00:34:12.000Z",
+        "title": "designboom readers mark 2026: meet the technology winners voted by our community",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFdtc196VzJibTV6UVQ2NExIQnRaTHBpY0U4M2NrdGxGUnlhY1NkY2luQzBvQkdNM1AxYzFKTXRxSzZIZ083Mm1YNG1DaVJTWTZwbDh3emJralNBMEZpZ3Rhb0RRZnNyYVo0cF9rWE9YamxOcE96emFaeHZYVmxuWFhaaEE3UmhPWVVRUkUzTQ?oc=5",
+        "source": "Designboom",
+        "published": "2026-12-17T11:27:41.000Z",
         "image": "",
-        "summary": "Biophilic finds from High Point Designers Today"
+        "summary": "designboom readers mark 2026: meet the technology winners voted by our community Designboom"
       },
       {
-        "title": "lamp and stool disguise pill dispenser and body monitor for people on daily medication",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZkJ2UXpuUGVoa3BhOVJMRjk3a1NELWhuSHBrU0hvdXMydDZxN1JlQy1EZjRRdUFUNDBsektQaWlLeDFZYjVRNmloeFpjSy1uZzNKTDlzeEVrU1hpbnlMX0hQendXWVh4Q1NzYk9kbktkR0ZESFlYUFFrbVlhcGhOcjBINUxpeXZOZEx1TW1IV1dMU0VwNjlvaHdyb3AzYVc5c0V3N1liSXV4bFo1QmdoQ1VIZkQwZ0E?oc=5",
+        "title": "frankfurt rheinmain builds on its world design capital legacy",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNE1faVd5NXJENEExRW1wUmtKSzEyTjdiQ3hZbTRFZDJHczBWZnZpMmR0WG95dVRiNFZzeWhFUFpFRWJLUzdqbEpndFV1SUE4YlhwMElHQURSXzRQRnZCTV9aT1QwZnc2NjhCVGxUcW9oRERRQ3dSSXFsYWxGa1dMckh0dGd2QWphYlE?oc=5",
         "source": "Designboom",
-        "published": "2026-12-16T23:37:24.000Z",
+        "published": "2026-12-17T10:57:49.000Z",
         "image": "",
-        "summary": "lamp and stool disguise pill dispenser and body monitor for people on daily medication Designboom"
+        "summary": "frankfurt rheinmain builds on its world design capital legacy Designboom"
+      },
+      {
+        "title": "Salone del Mobile joins forces with Italian government to take design worldwide",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTDFtWndNQ3l3SjFkbnNiWWxfYlBQSnVZdzZOX1ZEVmFOVVRQbXY2OS1PY1FLZVZrSTRwMWJhY1F3aktpZTdXMHliS01GUTFPRVFXckRDWXZvakNTS01ZRGJVVW5DWlUzUV9iQk1nYkMyUGhjN00yUGcxMTdZYnd2ZnlRbklmZWRjU1E3aVJpdjV3TVBGQ0N5MzFPSUlRZ01FUVlTSWNrRDN4SW1rMEpOeW1MQm1SeGU0SWprMGVTMWlZRE1J?oc=5",
+        "source": "Interior Daily",
+        "published": "2026-12-17T10:11:10.000Z",
+        "image": "",
+        "summary": "Salone del Mobile joins forces with Italian government to take design worldwide Interior Daily"
+      },
+      {
+        "title": "Heimtextil 2027 brings AI, sleep innovation and design trends into the spotlight",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWURkMjhwSUU3SVdKMjkyVUxFQkZDUjE1UWMwUWJ0QmxSWnNzemJ3N0Z4ZGpySm0wa0IyRHR2WTZhajE3NXlMall2TkxPV2JNVjJuSDBIbGhONTM1TzA5dVRoRHMwdVJjNnotcU0tdWN5VENFZjlhS0ZRNzh4enNDVGNlczB1cVVkWTdjMndVa0xvZlFQODBNMHBGbVlqa09jdGFSVlE1ZlEySHRJdVhjYmFlMW5RNVU0V29CMG5zM0gtTkZR?oc=5",
+        "source": "Interior Daily",
+        "published": "2026-12-17T10:10:31.000Z",
+        "image": "",
+        "summary": "Heimtextil 2027 brings AI, sleep innovation and design trends into the spotlight Interior Daily"
+      },
+      {
+        "title": "Heimtextil 2027 Talk+Tour #01 | EN: Nathalie Van der Massen, Studio Nathalie Van der Massen, Antwerp, “Weaving Atmospheres”",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc3NWWXFKVUZ3cDVPVnpDOGhobWYyeGVjU1MxZUpTNldLUHMxeEFvOEFWSVNSNkxOMjZKMkZDTmJlMDNpczU2MDMzQk91WHBEQlRBWDRHLUJySUJ4ZGNYekxxQU0zSUxKNm5yQ0tuNktiaGp4QmdIMjVpTlFSS25oZmVsTG5PTjR4aWdhUEdSWFZ5c3E5SXUwc01UaDNEWnBEajNpTHFkZl9JbTVHOFU3RjRuejllb2xHNXh2OFFXUUR0enAwZk80eV96Nk85XzNCT2RPUDhQRjh6OGNyZ3FPWUdwNmdtOXVtSm9J?oc=5",
+        "source": "World-Architects",
+        "published": "2026-12-17T09:39:39.000Z",
+        "image": "",
+        "summary": "Heimtextil 2027 Talk+Tour #01 | EN: Nathalie Van der Massen, Studio Nathalie Van der Massen, Antwerp, “Weaving Atmospheres” World-Architects"
       },
       {
         "title": "Women's DI Transfer Tracker: Winter 2026 | College Soccer",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFQ5RmlRYUwwdWxYQUhvSVNxVXZTN2Q2NzBfLW5EOXVxQ1J6Wmk2dWlYU28xY0NmVFNxOElrZEtGSkNSLVpHc3c5RUJ2UU1QQXhUT3g5VFpJRXRvdExMVjZjVnZxbWtiYkVDdWxQdnd2R3h2TVc0SVBmLTJVOGhJZ01yVC1CZThJeGZDcUNEblkyajk4YlZJV0pLV1NWUks4U3dOQXVxMA?oc=5",
         "source": "Top Drawer Soccer",
-        "published": "2026-12-16T21:58:21.000Z",
+        "published": "2026-12-17T09:29:47.000Z",
         "image": "",
         "summary": "Women's DI Transfer Tracker: Winter 2026 | College Soccer Top Drawer Soccer"
       },
       {
-        "title": "ALTEA Curved four-seater fabric garden sofa By Talenti",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd0l4SWhadXVBSEJuVGZUSHRSbGcwSFVlVzJvVnZVZ0NoRlJ0YzdwdEs3Zk1ub2p2bzJYTjVjWkpvSVVHUjlZSVZjV2N2U3o0TWcxVjQxMkhWZzBDUmVwd1YzVDR6bEhucVJNUE9VUWJXVEEtMHdianhEYmxsSzl3QTA4alQ5SkNhazlaN1JtWkdyZXR6YUVYeDNlNnRZbTF1Z0E?oc=5",
-        "source": "Archiproducts",
-        "published": "2026-12-16T19:55:56.000Z",
-        "image": "",
-        "summary": "ALTEA Curved four-seater fabric garden sofa By Talenti Archiproducts"
-      },
-      {
-        "title": "Men's DI Transfer Tracker: Winter 2026",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSFJhSDJLN2Z1MEh4SVpobVBWYS00MVBIVGE2X2JOcWtNaWYzcjdQYUY2Z3liZzlHME5xRm9pclkxN2h5ODdxUm5oRWdBZmhfN3dEQ01vajZpNzFVWlBUNWEzMWZzRGkyTFlBZmYzbnNpc3RLYTRYcWIxWEdjUGxXa0NVUDd3Z1AwOEQ5Zlc0N2luVEdzRU9qbHBUY0I0cmN2T3dCTw?oc=5",
-        "source": "Top Drawer Soccer",
-        "published": "2026-12-16T18:52:47.000Z",
-        "image": "",
-        "summary": "Men's DI Transfer Tracker: Winter 2026 Top Drawer Soccer"
-      },
-      {
-        "title": "Heimtextil 2027 puts hospitality textiles and future materials in the spotlight",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdC1ybWJFSWdKYVBXdjU3ZUJyWlM0OEJTY2FQWnU5c1dtVV9ibTg2RE40eDlMQXUxbXpQY01DQVBrNzRPU2NobVctVGhadDBCOE5iREJnNXBKNUkybXRDempSRFV0LU9GSFREYmZMQkxycVhKVERCT05Vd20tSE5NdmtVbXNQWmlmdkVURV9VTGRfZ19EVDAxdnJkSjlDRnZSeWlnUVJiRTk4aHItSWExVGxMMVVUcHZycXdJdnhva2NmU2hK?oc=5",
-        "source": "Interior Daily",
-        "published": "2026-12-16T12:20:24.000Z",
-        "image": "",
-        "summary": "Heimtextil 2027 puts hospitality textiles and future materials in the spotlight Interior Daily"
-      },
-      {
-        "title": "Maison&Objet in the City : What's new for the 2027 edition?",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxON3dGN085YjA3SXZqVUN4enNxQXkweEhOeFJ3cDZYQ3N0cGwxTDN4QVF4Zk90NlBkZjJlaFZKZzU1Rk12UzQzUVBmcVptc1N4dFIxYnphdUNOc25EdDlVa2lEREtXU2tGTXVDUE9vVXlZWnJKODg4RDZGbTcxV2Q1bEMxZ3ZVemZqcElDNHNKN2VWOHdyVGUwWEVuTDZrTUpyQ21KbEt3?oc=5",
-        "source": "Interior Daily",
-        "published": "2026-12-16T12:20:24.000Z",
-        "image": "",
-        "summary": "Maison&Objet in the City : What's new for the 2027 edition? Interior Daily"
-      },
-      {
-        "title": "banksy’s latest mural sends giant yellow smiley balloon floating above a city in ruins",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZFFLUVNWNjdIRkRrMklydXJ3a1ItMld0YnhlTFZmMjZfVXMyWHhyVG53T1dTWm8xcnlLY215dzhLVHJXUVR3SVN5TXRPeUoyR05LQmlyeVlTeENOaHNMc19scHpMV3NNSm84ZU9YXzk4ZkpySnh6M2EtSzhiVnBocFkyWjd3RWd6WkdLMEdkZmktUW1jVWRrWll2SWp5RU0?oc=5",
+        "title": "stefano boeri wraps 1980s brussels office building in 3,000 plants",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaFQ1cVZSRGQwVmtpTHFJTlQ3OEx0UDRFOUtxaXpXczM3VV9SWFdmUlhBM1U1MlJYQTd3Zm5yblhLSjNXZ0RzaVpJUWpJWk9WSGRhNUhFMy1UWlB5bjRBUml6QWRuM3BkaTBrQWVkNmNmOHJ3SUtOZnFiUlZpRWlsWTdkTkwzaUY2VWYwa0c5dVFXbGh3OU9waW5hWC1uc2ZjR180WlpvS2xwQWNZUGFKUDZNQXlOWHUxS1luTU01WFlXQQ?oc=5",
         "source": "Designboom",
-        "published": "2026-12-16T12:02:23.000Z",
+        "published": "2026-12-17T09:25:38.000Z",
         "image": "",
-        "summary": "banksy’s latest mural sends giant yellow smiley balloon floating above a city in ruins Designboom"
+        "summary": "stefano boeri wraps 1980s brussels office building in 3,000 plants Designboom"
       },
       {
-        "title": "Gallery of The Year Ahead in Architecture and Design: Events to Watch in 2027 - 1",
-        "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPSVVobkFYNkQ4cGFYUlBCZFhldWh3RVMyOWxXTlBpNnUzQkQxQWhYWnFGZG1zTHI4eUVtRl9rdlB5cDJHWmROdW53RDdYUlV4azAtazA5TzV3ZVVPMjAyZmw5RGJzX0lNSHh2WUtoempna05TQmlqTlYzUTNiSndwUkMwV1dLcFhKa2Q5N05Kd0lYM3prQmFrWmxQZFhwZHZlUlhFTnYtMElqdi1OV2JDZk9VcDVCOXdicGdOYVVCbFVTSGJiQW5YY0tPbFpCQzdBUnN5R3BXQ250WmQ5SEJGQ2ZhNW9pVV91TVZtMHBTdkJMcEdIalRPcDdmaHlBUkw4SHhRZ0dNWFV6X1Fab2F2TzM4WURraERoVXZkZGxvZl9iZw?oc=5",
-        "source": "ArchDaily",
-        "published": "2026-12-16T11:50:47.000Z",
+        "title": "blown glass, beadwork, and embroidery reimagine basketball culture in jorge mañes rubio’s exhibition",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQVVFRzhGQlR1bTlkemdFNEZWWld0V1QwalRULVFZRUZNYWhJUXVDSVhuX18zM2t3VjB4cVpiRVVRSUNWRjFfaDZicjM4R1JzbkVvNkpmODNMRXFGMGw1b3VyblpCR21XcnVtOHN3VFZuLU92OFBzMzh2STczRFNnV1gyVjRSRnJVWkpJMnlEWFFTRWYxY19ja0dOZi1iOUthWmpxMmttOTM3aFhaM2xXb29VRGJJX2prZV91VGp2UQ?oc=5",
+        "source": "Designboom",
+        "published": "2026-12-17T08:17:24.000Z",
         "image": "",
-        "summary": "Gallery of The Year Ahead in Architecture and Design: Events to Watch in 2027 - 1 ArchDaily"
+        "summary": "blown glass, beadwork, and embroidery reimagine basketball culture in jorge mañes rubio’s exhibition Designboom"
+      },
+      {
+        "title": "Marquinhos y Vitinha disfrutan del ambiente de campeones en el vestuario del PSG",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUVhuM2dHTmNSLVdQZUY3cGRuN04xNjhha2lsamszbEVQLWNZcThkX0ZxX3pYLVNDSDVJUG5aSnB6RFBJNDlpbDdTT2swNFZicmNSTEhnY2NGZmVNcFpxV0NWeGFvbkNCX2pGQ29sOXhsbmdhSXp0akRqYnMwRW1FUmVzQmtTWERXSG5WN2JHcGl5dVpDOWZLcmp5OUdQSmNkUXh1RHVVaGk2NWMtQW5jZW5seTZ1blliNlJ4U3dmZw?oc=5",
+        "source": "OneFootball",
+        "published": "2026-12-17T07:19:32.000Z",
+        "image": "",
+        "summary": "Marquinhos y Vitinha disfrutan del ambiente de campeones en el vestuario del PSG OneFootball"
       }
     ],
     "retail": [
       {
-        "title": "What should I be doing now if I plan to buy a rental property in 2027, and could I hold onto my current home as a rental when I buy my next home?",
-        "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdldfenM1TnE1RDhITElCcFBkY3ZJbHpfYnEzQVJmVmdONDltQklzT2hScXY5YXhlaGRkWUlxMy15M2xiNmxVazZUbXFQTFQ4cHM0d2dHeXF0Z2F0VXdKc19ra2N0cEdZOUJhSm5wUE1XS0xLUDNlbWZNTXREWmdxajZrcWgyRVRfUDItZ3dWNW1RM2gyYXpJYXFrSkI2UjJsVnhVRGxMa2E1YVlBYUx5NU5QZmZlTFNhTlNQWXJBY1AydGdKbFNXclBNd1dsMkQ0NzFRcXpXWE9jNUI3ckpaVHhkS3lFSS02MWxISlRtYXRBNXVsZEoySDhaZ2FDem1kR0NyRFJON0p0clRCRzJZQzFKRnFyQUFZZkNnT3ZObXBBaXVDLUE?oc=5",
-        "source": "Raine & Horne",
-        "published": "2026-12-17T03:11:36.000Z",
+        "title": "New independent store opens its doors in the heart of Willingdon village",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNM08xZ2NIMWdZbUlyZ2pKaFlTWFBYWVhZck9rbDlQVEU2cW1lX3Vab01qb0s1ZVN3NkNBWXAyeDIwTXI4bFdlNWdRWTk0U0kyVnI5UDZCZ3oxQVpQX0N0dktWajd6S3NGRWNMTXl2SXVXMHZPM3RsRUNYdDF6Nmt4SWE4aGJQdUtSbU90eEFMZVVkTlJxMGoxU1hweWtnU1hxcUZRVWpoOW02OWlvY3JwSWV6eV9rMFB0RFJmbHZjMlA?oc=5",
+        "source": "SussexWorld",
+        "published": "2026-12-17T12:19:00.000Z",
         "image": "",
-        "summary": "What should I be doing now if I plan to buy a rental property in 2027, and could I hold onto my current home as a rental when I buy my next home? Raine & Horne"
+        "summary": "New independent store opens its doors in the heart of Willingdon village SussexWorld"
       },
       {
-        "title": "Dripping Springs Lady Tigers open district play in 54-30 win over Johnson Jaguars",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZE9mQndZZDA0WE4xVFhiQlpmTDJjbEZaSTQyNllUMVJtLUdnOWtfbmRJVmdFYTI0a0ExN3VBMnpNcTI2UXhvdEtnbWNPdnlnVW1fQVdKbndsaWlQbUsySHVpdGhreUY1ZHlXZUVlQmFsUmJSTVNmUTRsZUNEa2NUdnQyLU1GVVNrd2ZPZXpiOHIySHJHenZYTnVCeWJUMWRuMmdWTFlwQzlSYlNUcERLWkMtdVFIcERLRWVpYjRIem9hcDQ?oc=5",
-        "source": "Hays Free Press",
-        "published": "2026-12-16T18:00:00.000Z",
+        "title": "It’s not just about ‘experiential’ retail. It’s about brands being brilliant at being themselves",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQS1pFMTgwbFRwRHcyVzl4R1JrNGh1QmRFeGFyVTFKLS1SdzBGTXdfWW5INW1yZUdoN2xMel9Ed1BITmhLV3c5am9kLVJBNlVhdWhCX25GNEtaRnRfSTNzZFBVMVF0YWFLMkNITmJ0RlQxbERUZmk0T2xPSy0yS0NmMEI0UlFRM3lGYjdWVA?oc=5",
+        "source": "Retail Gazette",
+        "published": "2026-12-17T11:39:44.000Z",
         "image": "",
-        "summary": "Dripping Springs Lady Tigers open district play in 54-30 win over Johnson Jaguars Hays Free Press"
+        "summary": "It’s not just about ‘experiential’ retail. It’s about brands being brilliant at being themselves Retail Gazette"
       },
       {
-        "title": "Save money on your next home upgrade by starting with a solid outdoor foundation",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZk9vUWo5MXN1TGdqUTFwV1ItQUhyWFl0S20wSjdGbWMteVlITWdMbFVMRnVMUDZSMmctSktsSnBVNTk3aXNob2pMS0VfNlUxOF85dDhxWWV5SWt0aEl3TjB4Y2dwV3BQdjFmSlBaMTZla2lLd3I2dFZlX0xDLXVTZV80NS05NnBfTVBrQ1I2TkJZRHJRb2Zjd1dBaTFnUm9RMHNUYkUzV19yMzczMGc?oc=5",
-        "source": "AllHipHop",
-        "published": "2026-12-16T17:56:58.000Z",
+        "title": "Poundland has a buyer, but it is far from out of danger",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjFCZ0IyRUdpY1lRSy1oRDl4eElPUjRudmVnUHZfNnh2Y1Z6WmwxQnd3ZVJUc1JTM2xZOE5zR0RhSGdNTERsNmV1WTRBYkFkcndLRXFZbVhmTkt3LUxqWVE0S3gyZFZScGpvODV2bXRpRVYxVVI2VlNGa0kzMGFMX2M1ZW9Fazh2N21kbFV1SkptUGNXbnVFcEZrV1ZtZzJfaUE?oc=5",
+        "source": "Retail Gazette",
+        "published": "2026-12-17T11:20:14.000Z",
         "image": "",
-        "summary": "Save money on your next home upgrade by starting with a solid outdoor foundation AllHipHop"
+        "summary": "Poundland has a buyer, but it is far from out of danger Retail Gazette"
       },
       {
-        "title": "Family-run electronics business set to move into former Pat Fraser shop on Nairn High Street",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZkszNFpNM1NQOE1ZeVdyejFHU3VmTE0xSE1SOVVKVTBQQjNxUm4yaXhhQm1sNzYxOXUtTnNaMmxIeEwxMGdYRHN2TV9WWG5IXzczem9VbUFNSkplNmxyS2ZBNFh5ZXF5bDFqbVpuRVVNNjRhSVFBMS1tdzR6WFYydkVlcVNrZUY2Z0FOY3FwY3VYNFU1LWxTZWJRN1ZtdHB3d3BuRHY1dzVYVzN6?oc=5",
-        "source": "Inverness Courier",
-        "published": "2026-12-16T15:58:00.000Z",
+        "title": "Boxing Day sales 2026 date tracker: When every retailer launches their sale",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdW15Snp3NTNNaWtiWHc0Ym9oQ3BLaFBnNjJEakExRTVndm40SURMUG9hemxYSUx1dU1jRjNqSk8zejhZVWdURWlNaG1OVVFkcGNqWnBMT0d6V2Vtbi1LV3BOQ1g1R0xQcDV2a3RsZXFUSEhLVm5mRzlhdWxITDI4Y3M5RnJXUmlrMFRUcjZ3b29ydFZtUEJsN2RhdGl3SGlhMmlsZjZsN3FQeHFncllfVQ?oc=5",
+        "source": "The Independent",
+        "published": "2026-12-17T11:16:00.000Z",
         "image": "",
-        "summary": "Family-run electronics business set to move into former Pat Fraser shop on Nairn High Street Inverness Courier"
+        "summary": "Boxing Day sales 2026 date tracker: When every retailer launches their sale The Independent"
       },
       {
-        "title": "Popular fashion and homeware brand opens new Fosse Park store",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOHppcU1yUGRBZU0yZXQxaFdrOFJaem1aakRnNFpENHZKM25weUlod3h4UUc2b3Jrd1pHdElnQVAzbTVjTlZTTTFHQXJIR19XUXhVSFZPcEVTOWY4VUFsY1Z4UGlWaTM2VWJCWnVtRGhjekhjRXp3QkstY29JYVhlUktIWHVoSTdCQjJJWHkwS2tXVWhHMzY3WE04ZnJ2QdIBowFBVV95cUxOT3VHNnJITmRHSVBQZFlwYkliRmstOEdXejZ0WkgxUjg4Mno0YVhWdV9IN2ltUk5sdVNfNnp6MzlOeVdlTVFvOEZ3eGpWaDBuRVdFM29mM3dqbVFOcHhhU3Bta3BhR1phbEY3Y3NrRXZvVnR3ekZOZFhJbGNmRUNXd1Bkem9iZnoyOFRTWktGZnhuTFMwNTZwZkZ6RjJJOEhJSk5j?oc=5",
-        "source": "Leicester Mercury",
-        "published": "2026-12-16T15:38:00.000Z",
+        "title": "Evri senior staff arrested over alleged courier fraud",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONno0OFNnSG5LZVo4OHBRV2tVOHNreHNrb00zR3pSODVtWk95OVdyUC1GakQ0cm0yY1psajRuV05LX2ZkX1ZyenhTVnVtZzNyWkFSWkpWa3VxN3pQNHlTdWxaUlJBYnlMUE51QnNUd05WZVJ0QkY5ZjBfYmxRWnBKQTdkNndOX0F5THlrM3h2MV9jVS0zQUs2QWdLUXJHWG1f?oc=5",
+        "source": "Retail Gazette",
+        "published": "2026-12-17T10:52:30.000Z",
         "image": "",
-        "summary": "Popular fashion and homeware brand opens new Fosse Park store Leicester Mercury"
+        "summary": "Evri senior staff arrested over alleged courier fraud Retail Gazette"
       },
       {
-        "title": "The Range, Homebase and Wilko hit by cybersecurity incident",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZkVyVWtJQ0ZKcnRpVWJfU0JZZWRfVmEtT1hKdms5aHQ2WnZhSkNQcGphZFlSamVIakxoekprTHNYdXdWbDJ6emtadUc1OUg1VzBFSXo2aXY5b0pkdTZuY0NvcWt0YjFYZjVOdHFCZmZJbVJQM2RYVS0tdFp1UXpBLWd2bkRpSzdHanZfQzA0emR5QkxZRkIxampFRHFiTjJ1OUtfT3ZHTDV1NzA?oc=5",
-        "source": "The Guardian",
-        "published": "2026-12-16T14:24:00.000Z",
+        "title": "Former WHSmith executives charged with fraud over £30m accounting scandal",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOenAxUjZZeF90Qm0wUXFKQ0hDZk1ZMDZhNTlhcFpiclRJTmZJdkhZaU9RQ1RMTkNkVzE2LWhReXI1cm9WejFJQlhIM2R5enVFVkVWSkhDNkZYc2VaaXVGVXQ1TnA4dFFOeEFSYktTMUt2TGt1ejRJZGFVRi1RcGdDR0ZuVTJ1dVFfYlJDMy1IZHhXVWhucTkzZll2SHJQa2RPdkdIbTl1RlNJWHlXd3JPbTNyZFZCRXpPVGc?oc=5",
+        "source": "Retail Gazette",
+        "published": "2026-12-17T10:45:09.000Z",
         "image": "",
-        "summary": "The Range, Homebase and Wilko hit by cybersecurity incident The Guardian"
+        "summary": "Former WHSmith executives charged with fraud over £30m accounting scandal Retail Gazette"
       },
       {
-        "title": "7 Harbor Freight Tools Worth Upgrading Before Your Next Home Project",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWUFzTk9TVUtlaHRrQnJQLV84LURZeEV3UHNpZ2pFRnFoV1VaZFNxNV9Lc29Pb2ZGdmxhLUdKV3VuOW5qWS05TFRQdWNTeng3U295ZUN0RlpaTFd3WDB5Q3VzSUFSdVVGeG12dkU3QWRZTzRKZS1xRmItYWRUSnNPOEt0bXJVVk9VMlB1alh3NHVnQ2JXQ1Jsb2drMUY5TUh3c0MyZTVXUjU2dw?oc=5",
-        "source": "bestlifeonline.com",
-        "published": "2026-12-16T14:05:29.000Z",
+        "title": "Beloved UK bargain retailer announces 50% off clearance sale ahead of closure",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zZ0JTSzlWMEFfeEtROWE0cXJFaGgyRFhoUjlXSFh6ZFZLdmVtTk13SEMyVUkyTHNsck0zMVZab3ZxeGtGRnUzTjdXYW1FRGp0dXdYcXFZczNRZTNMRlhxZ05TdG1PUWlBY0dGd3pmTlBoYzBKUDBGck1RR2JtUQ?oc=5",
+        "source": "The Sun",
+        "published": "2026-12-17T10:15:00.000Z",
         "image": "",
-        "summary": "7 Harbor Freight Tools Worth Upgrading Before Your Next Home Project bestlifeonline.com"
+        "summary": "Beloved UK bargain retailer announces 50% off clearance sale ahead of closure The Sun"
       },
       {
-        "title": "Jackson State football 2027 home schedule. See opponents, dates",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TTkRMMHUwNDBFQkdPV0dXaGJfbXgycnYyNGRVMUNjRGY3UmRkTno2Ri1HS0gxRlhrYlhkTDgtZkdZenU3TzFjZEJYeEt5X2t5cmFzMXNZcm5aQmgwWnh1S1RGSVM?oc=5",
-        "source": "Biloxi Sun Herald",
-        "published": "2026-12-16T13:56:00.000Z",
+        "title": "Major UK homeware chain struck by cyber attack as personal data STOLEN",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMnpxa3plNWVJS0tMZ2Jtc2ZhYm93ZDFkMkN5OUZjT01mLUVDT192TERmeUdaOGtxLXI2UUNmNWlKN3JPNmdNMV9UQkRkZnpOZ2hoc0xVUHVzRUprdHZxTlJONUE3RXdwUThhUWppaXBRakRvZ1dmTkpHWDh6czhzNlBQS1ItNVd5SkJudzNaa2N5ZWxK?oc=5",
+        "source": "The Sun",
+        "published": "2026-12-17T10:10:00.000Z",
         "image": "",
-        "summary": "Jackson State football 2027 home schedule. See opponents, dates Biloxi Sun Herald"
+        "summary": "Major UK homeware chain struck by cyber attack as personal data STOLEN The Sun"
       },
       {
-        "title": "Can Ultimate Products' Salter and Beldray Brands Spark a Homeware Recovery?",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmN2UWhNTUNWSVlySXJMaU1HTGY3SkgwRmtEM1B3b284UHpHdWdabmtWQlA2Ymwwa0J6NkRkVHZ6cUdfeXIxM3lBTmZvd1plWElXYnR0alZSVzlIQ092STk2QnhITTBEeXcwWU4xTXI4Z0xzMDJudGhNbnRBUFhhRGNURVN4c2FJUDR1U3N4aENYX1h0dkQ0WnZ0VDR5QXNaRUpGa05Xdjd0YkdGd1E?oc=5",
-        "source": "kalkine.co.uk",
-        "published": "2026-12-16T13:47:00.000Z",
+        "title": "Next issues huge update on 2026 'Boxing Day sale' as key date officially confirmed",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOHpPOE9UbUJBbkhNbzhTRG4taVNUQ1d5WXNVYk83cXI4V2JvVWJfQnltSjZxbmZGVHZwT2t2QkVKZ0lWcG1hNDdUQmxRYnh0dFA5ZXNiV0Z3NjZFSElsQ0VWTEZzVFNuUGpvVGpaMXlicmFYNmZ0VG9iSW9nNEdkMGRnc9IBiAFBVV95cUxOY1RoV0tVcFZiOC1NQ3ROcFVOQndhelVJNFZTYUxhd3JKSU9mSjhMRkltSndpQ0FOaWItVklVbzZfQi1fdnQ0QmtYWmVhMk1Hc09HbWxEb1hENU14WFBxXzZDaHRoVExxWFYtZ0o5emhxcmFHbFFZblRyQ01oOXZqbnpXR21CMmFK?oc=5",
+        "source": "Daily Record",
+        "published": "2026-12-17T10:10:00.000Z",
         "image": "",
-        "summary": "Can Ultimate Products' Salter and Beldray Brands Spark a Homeware Recovery? kalkine.co.uk"
+        "summary": "Next issues huge update on 2026 'Boxing Day sale' as key date officially confirmed Daily Record"
       }
     ]
   }
