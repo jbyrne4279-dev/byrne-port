@@ -1,107 +1,147 @@
 {
-  "generatedAt": "2026-12-18T09:35:55.586Z",
+  "generatedAt": "2026-12-18T17:43:20.298Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-        "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-18T09:30:56.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-        "summary": "The extent of the damage is unclear, but the Russian-installed head of Crimea says traffic is suspended and emergency services are on the scene."
-      },
-      {
-        "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
-        "url": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+        "title": "Luigi Mangione arrives in court to be sentenced in killing of UnitedHealthcare CEO Brian Thompson – live",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
         "source": "The Guardian",
-        "published": "2026-12-18T09:18:54.000Z",
-        "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/457_19_2692_2154/master/2692.jpg?width=140&quality=85&auto=format&fit=max&s=316cc2416dfbee721f6295d09c2881be",
-        "summary": "The prime minister wants to replace the House of Lords with an indirectly elected senate of nations as part of his 10-year plan The Green party leader, Zack Polanski, said he suppo"
+        "published": "2026-12-18T17:23:40.000Z",
+        "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643",
+        "summary": "Prosecutors want judge Margaret Garnett to impose a life sentence after Mangione pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan c"
       },
       {
-        "title": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
-        "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
+        "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+        "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+        "source": "The Guardian",
+        "published": "2026-12-18T17:18:16.000Z",
+        "image": "https://i.guim.co.uk/img/media/9a7d855fc69e741316920971e3b70e7ece2aad10/0_0_4132_3281/master/4132.jpg?width=140&quality=85&auto=format&fit=max&s=81f573b503b52d064bc1aaf9b3dc0aeb",
+        "summary": "Quebec police had wide latitude to pull over drivers, but court found race had large role in determining who was stopped Canada ’s top court said on Friday that laws allowing polic"
+      },
+      {
+        "title": "Miliband warns US against renewing hostilities against Iran",
+        "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+        "source": "The Guardian",
+        "published": "2026-12-18T17:17:44.000Z",
+        "image": "https://i.guim.co.uk/img/media/34b511fbb375245b9f9a2b3f80dec62ad63bedfb/250_0_2179_1744/master/2179.jpg?width=140&quality=85&auto=format&fit=max&s=9e897a2e9d40621255e92a17251a77a1",
+        "summary": "Foreign secretary underlined impact of Iran conflict on cost of living during meeting of EU and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran c"
+      },
+      {
+        "title": "‘Get on with’ delivering £5bn Leeds tram, Rachel Reeves tells ministers",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
+        "source": "The Guardian",
+        "published": "2026-12-18T17:15:12.000Z",
+        "image": "https://i.guim.co.uk/img/media/c83a6b9fa3b657788b5594a5a22af91445e58065/0_0_5554_4444/master/5554.jpg?width=140&quality=85&auto=format&fit=max&s=afce3961f64701bf9399a05abaf2fffa",
+        "summary": "Exclusive: Former chancellor says there is ‘no alternative’ as transport minister ponders whether project represents value for money Rachel Reeves has urged ministers to “get on wi"
+      },
+      {
+        "title": "Trump says he has ‘nothing to hide’ as Congress overrides veto on release of Epstein files – US politics live",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-18T17:13:37.000Z",
+        "image": "https://i.guim.co.uk/img/media/1888c5a399397bd2352bbb6067fd0f435896f69e/266_0_2663_2131/master/2663.jpg?width=140&quality=85&auto=format&fit=max&s=43e82913c0630a67eddd36595e76f4cb",
+        "summary": "Survivors have begun applications to force the Department of Justice to release more files related to the disgraced financier and sex offender Sign up for the Breaking News US emai"
+      },
+      {
+        "title": "Luigi Mangione appears in Manhattan federal court for sentencing",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+        "source": "The Guardian",
+        "published": "2026-12-18T17:05:45.000Z",
+        "image": "https://i.guim.co.uk/img/media/2c80591f3051809bc64597de71771e5ea13ef5e4/1458_576_4257_3405/master/4257.jpg?width=140&quality=85&auto=format&fit=max&s=24b62472c5938513d03118b05c348d20",
+        "summary": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione sentencing – live Luigi Mangione appeared in the fed"
+      },
+      {
+        "title": "Belgian forgery investigators seize thousands of artworks",
+        "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-18T09:12:12.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24e4773fa0-1797579895.jpg?resize=1920%2C1440",
-        "summary": "Journalists are attacked while covering the pro-Netanyahu, antigovernment demonstrations."
+        "published": "2026-12-18T17:04:16.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2020/03/91b4880e0f0d44ed9d3688a2f418561f_18.jpeg?resize=1200%2C675",
+        "summary": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others."
       },
       {
-        "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
-        "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+        "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+        "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
         "source": "The Guardian",
-        "published": "2026-12-18T09:10:01.000Z",
-        "image": "https://i.guim.co.uk/img/media/fdf1433105c683b553aae21ca9689ce2e06376f8/514_0_4729_3783/master/4729.jpg?width=140&quality=85&auto=format&fit=max&s=941d01f90daf7082fb29ad0adfe11093",
-        "summary": "Volume of goods rose 0.3% in November, despite food sales falling 1.1% as rush from stockpiling campaign petered out Business live – latest updates Retail sales unexpectedly rose a"
+        "published": "2026-12-18T17:00:44.000Z",
+        "image": "https://i.guim.co.uk/img/media/2beae490d47b2c66481f3e0a14b5ec1ecc1a5eff/132_0_6358_5086/master/6358.jpg?width=140&quality=85&auto=format&fit=max&s=70b8acfa36e216a7c657f6cdf9ded495",
+        "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has warned that the country’s far-ri"
       },
       {
-        "title": "UK immigration used child refugees’ images without consent to test AI age verification",
-        "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
-        "source": "The Guardian",
-        "published": "2026-12-18T09:00:02.000Z",
-        "image": "https://i.guim.co.uk/img/media/39952824b3751d8fe2de000c9f6162a4e0db60ca/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=1b5e85e98436a7e71984761b9cc892a8",
-        "summary": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to tes"
-      },
-      {
-        "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
+        "title": "Shootout in Glenville: Uncovered",
+        "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-18T08:59:27.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797584341.jpg?resize=1920%2C1080&quality=80",
-        "summary": "Former Philippine VP Sara Duterte said her impeachment came as no surprise, and that she hadn’t lobbied senators."
+        "published": "2026-12-18T17:00:00.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797612541.jpg?resize=1920%2C1080&quality=80",
+        "summary": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth."
       },
       {
-        "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
-        "url": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
+        "title": "Ranulph Fiennes’s wife has lasting power of attorney suspended",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
         "source": "The Guardian",
-        "published": "2026-12-18T08:52:43.000Z",
-        "image": "https://i.guim.co.uk/img/media/7abc5163e0b46da11e7ec537d83a74954fef18a4/886_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=6ce3074186d34cdee0bcd65bbd846d5f",
-        "summary": "PM says new upper chamber will retain ‘expertise’ of Lords as Tory leader claims plans are ‘half-baked’ UK politics live – latest updates Parliament’s new upper chamber will have a"
+        "published": "2026-12-18T16:58:07.000Z",
+        "image": "https://i.guim.co.uk/img/media/b5bd23ad3d881c7aba42ef75f98506e178a8882d/898_155_4808_3845/master/4808.jpg?width=140&quality=85&auto=format&fit=max&s=ac83313d6b76bd7f55458c073c5f1d3e",
+        "summary": "Judge says concerns raised by family and friends over 82-year-old explorer’s wellbeing justify further investigation The wife of Sir Ranulph Fiennes has had her lasting power of at"
       },
       {
-        "title": "Japan hikes interest rates to highest level since 1995",
-        "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-18T08:44:43.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26261163167466-1797576862.jpg?resize=1920%2C1440",
-        "summary": "Bank of Japan lifts key rate to 1.5 percent amid AI boom and higher energy costs."
+        "title": "USMNT set to hire former Belgium and Portugal coach Roberto Martínez as Mauricio Pochettino's successor, sources say - Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOaGJWeWtic2JaTFdkTW1BSnc2Zlp5X3k4WE5HN0NrT0N1aXdya1I5VnNjV0p2Si1lZmJNY1U0NkpULVE4N0RwdEpFbVUwTnY1QW5vV0NIdklkSXBsOG1jZHlDdVdRR203cUFuQlRwOGNEN0todE9WcmViejIxOTJCOVI2bnRTd0c2V2JUNkN4T21UblhvWnAwVDBsVEthYXdmSjloZERmcUxlbTdMQzVKUEUwSFJpVGVkQ2J2S0xoZUVhYi03QTBfb0RlY2hkWUpYajNNSDFmVnJ2Nm00d1I1NVBXOGRQSDVTbUZickNR?oc=5",
+        "source": "Yahoo Sports",
+        "published": "2026-12-18T16:48:06.000Z",
+        "image": "",
+        "summary": "USMNT set to hire former Belgium and Portugal coach Roberto Martínez as Mauricio Pochettino's successor, sources say Yahoo Sports"
       },
       {
-        "title": "Alan Jones can travel freely during months-long wait for verdict in indecent assault case, court hears",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
+        "title": "US Senate passes multibillion-dollar farm bill and sends it to Trump’s desk",
+        "url": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
         "source": "The Guardian",
-        "published": "2026-12-18T08:30:13.000Z",
-        "image": "https://i.guim.co.uk/img/media/00effcc48980e59fd12d9bbd65c4ec1280362afc/371_0_3705_2964/master/3705.jpg?width=140&quality=85&auto=format&fit=max&s=c73a343e703a254cf0c43019c7fd9292",
-        "summary": "Broadcaster’s barrister concluded week-long closing statement on Friday, with judge to deliver decision on 31 March Get our breaking news email , free app or daily news podcast For"
-      },
-      {
-        "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
-        "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-18T08:22:27.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10a2/live/6a98efa0-fa88-11f1-8d8a-73ac6882da44.jpg",
-        "summary": "The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December."
-      },
-      {
-        "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
-        "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
-        "source": "The Guardian",
-        "published": "2026-12-18T08:22:11.000Z",
-        "image": "https://i.guim.co.uk/img/media/c3fef15132c15b17ff0a61aae290e8b029d26e71/142_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=cf59dbde26892dfc6614fc67aaf0f5a0",
-        "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack"
-      },
-      {
-        "title": "Victorian Liberal MP alleged to have groomed teenager sent on leave",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
-        "source": "The Guardian",
-        "published": "2026-12-18T08:18:30.000Z",
-        "image": "https://i.guim.co.uk/img/media/15a5b2f8d6362a73e83f0328d113827a626c1d87/6_0_2319_1856/master/2319.jpg?width=140&quality=85&auto=format&fit=max&s=984643bd61d5579a7056c249384525a3",
-        "summary": "David Kitchen takes leave after Bayswater MP identifies himself as subject of police investigation, rejecting ‘defamatory’ allegations Get our breaking news email , free app or dai"
+        "published": "2026-12-18T16:45:20.000Z",
+        "image": "https://i.guim.co.uk/img/media/417269555c9c7cf29477eaab5ecfca9290dadcb2/555_0_4234_3386/master/4234.jpg?width=140&quality=85&auto=format&fit=max&s=f259430f7900b8b24019c87b623740da",
+        "summary": "Farm, Food, and National Security Act is one of Congress’s last actions before Democrats take control in new year The US Senate passed a multibillion-dollar farm bill to aid farmer"
       }
     ],
     "ai": [
       {
+        "title": "Christmas: never as starry as advertised | Brief letters",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
+        "source": "The Guardian",
+        "published": "2026-12-18T17:34:25.000Z",
+        "image": "https://i.guim.co.uk/img/media/fa71fd15b8be9e3c2931f979dadcb03ec2019cb5/124_0_6440_5152/master/6440.jpg?width=140&quality=85&auto=format&fit=max&s=7df22805924f13709006b01253842333",
+        "summary": "Seasonal advertising | Labour and growth | Towns and bands | A good education Christmas attractions that don’t match their billing may seem modern ( ‘Best part was leaving’: AI-hyp"
+      },
+      {
+        "title": "Anthropic paid UK staff £1.2m on average last year",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+        "source": "The Guardian",
+        "published": "2026-12-18T14:57:29.000Z",
+        "image": "https://i.guim.co.uk/img/media/67f42190b143c9d90cc3711e7cdaa019b4359603/359_0_3335_2668/master/3335.jpg?width=140&quality=85&auto=format&fit=max&s=f8898f29b4aab5ca8405be50f0e1d2e7",
+        "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI"
+      },
+      {
+        "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
+        "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
+        "source": "The Guardian",
+        "published": "2026-12-18T14:00:11.000Z",
+        "image": "https://i.guim.co.uk/img/media/ce34b4b64127569f01af56f841b5aca5f89ec52e/746_0_3992_3196/master/3992.jpg?width=140&quality=85&auto=format&fit=max&s=79af8732a77c6575e050a2727b2a1a13",
+        "summary": "Are we sleepwalking into a catastrophe? See more of Jess Harwood’s cartoons here Continue reading..."
+      },
+      {
+        "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+        "source": "The Verge",
+        "published": "2026-12-18T13:00:03.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectur"
+      },
+      {
+        "title": "Doctors fear AI could hurt patients, but they’re still training it",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
+        "source": "The Guardian",
+        "published": "2026-12-18T12:51:48.000Z",
+        "image": "https://i.guim.co.uk/img/media/c11126b9769c4e5a0433805bfad5ec21fbf07f2a/0_1352_3863_3090/master/3863.jpg?width=140&quality=85&auto=format&fit=max&s=273aa0d4bb29f16ca8310a5b59574cd1",
+        "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffre"
+      },
+      {
         "title": "UK immigration used child refugees’ images without consent to test AI age verification",
         "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
         "source": "The Guardian",
@@ -114,7 +154,7 @@
         "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
         "source": "The Guardian",
         "published": "2026-12-18T08:22:11.000Z",
-        "image": "https://i.guim.co.uk/img/media/c3fef15132c15b17ff0a61aae290e8b029d26e71/142_0_3331_2666/master/3331.jpg?width=140&quality=85&auto=format&fit=max&s=cf59dbde26892dfc6614fc67aaf0f5a0",
+        "image": "https://i.guim.co.uk/img/media/dfe8087e539ab79a1749482134e517eb4c79d7fa/985_392_4141_3313/master/4141.jpg?width=140&quality=85&auto=format&fit=max&s=2a8e0e89ce7f28f3712e15a2ba021b30",
         "summary": "Exclusive: Wave of hacks supercharged by AI almost certainly makes 2026 worst hacking year on record • Have you protected your passwords? What to do if you’re caught in a data hack"
       },
       {
@@ -132,194 +172,154 @@
         "published": "2026-12-18T02:01:55.000Z",
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&strip=all&crop=0,0,100,100",
         "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI cou"
-      },
-      {
-        "title": "Congress found a guy they’re madder at than Jensen Huang",
-        "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-        "source": "The Verge",
-        "published": "2026-12-17T21:56:23.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redi"
-      },
-      {
-        "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-        "source": "The Verge",
-        "published": "2026-12-17T18:53:08.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an u"
-      },
-      {
-        "title": "The Guardian view on Andy Burnham’s Britain: a radical challenge to 40 years of neoliberalism | Editorial",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-andy-burnhams-britain-a-radical-challenge-to-40-years-of-neoliberalism",
-        "source": "The Guardian",
-        "published": "2026-12-17T18:44:54.000Z",
-        "image": "https://i.guim.co.uk/img/media/960e0c9c726ebc18b94cfb607ca47ffb2ae96795/404_0_4040_3232/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=05897f733763a11881a5c1fbe05fa989",
-        "summary": "From capping long-distance rail fares to abolishing the House of Lords, the prime minister gives fresh meaning to ‘take back control’ What does Andy Burnham want for the people of "
-      },
-      {
-        "title": "You can use Claude to dictate text in other apps and websites now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-        "source": "The Verge",
-        "published": "2026-12-17T18:12:25.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over "
-      },
-      {
-        "title": "Cadaver fat, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
-        "url": "https://www.theguardian.com/wellness/2026/aug/07/biggest-wellness-trends-2026",
-        "source": "The Guardian",
-        "published": "2026-12-17T16:59:15.000Z",
-        "image": "https://i.guim.co.uk/img/media/97859dff9242769da849744b6050c03f132d6bb7/5_0_2253_1802/master/2253.jpg?width=140&quality=85&auto=format&fit=max&s=d9c169115284fc89b012c1475133e8d8",
-        "summary": "Suggestions for improving your wellbeing are more plentiful than ever – and some may even be on to something Every year, the wellness industry churns out new products and practices"
       }
     ],
     "fashion": [
       {
-        "title": "One It Coat, Two It Bags—Just Another Winter’s Day for Jennifer Lawrence",
-        "url": "https://www.vogue.com/article/one-it-coat-two-it-bags-just-another-winters-day-for-jennifer-lawrence-2026-12-18",
+        "title": "Maria McManus Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/maria-mcmanus",
         "source": "Vogue",
-        "published": "2026-12-18T09:31:30.000Z",
-        "image": "https://assets.vogue.com/photos/6b24fce42b959018c1c5f7f4/master/pass/BGUS_3763207_003.jpg",
-        "summary": "Jennifer Lawrence has mastered the art of high-low winter dressing, but before the end of 2026, she had to give a few more pieces their moment in the sun."
+        "published": "2026-12-18T17:41:14.000Z",
+        "image": "https://assets.vogue.com/photos/6b23e0994a1636ebd03c537a/master/pass/00001-maria-mcmanus-pre-fall-2027-credit-brand.jpg",
+        "summary": ""
       },
       {
-        "title": "Back From Arrakis, Zendaya Gets Cozy for Some Christmas Shopping",
-        "url": "https://www.vogue.com/article/zendaya-gets-cozy-for-some-christmas-shopping-2026-12-18",
+        "title": "Ferrari Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ferrari",
         "source": "Vogue",
-        "published": "2026-12-18T09:17:15.000Z",
-        "image": "https://assets.vogue.com/photos/6b24f7858ad25c548ba66627/master/pass/BGUS_3762615_008.jpg",
-        "summary": "With her “Dune: Part Three” wardrobe behind her, Zendaya steps out with her mom and Law Roach to Khaite."
+        "published": "2026-12-18T17:41:14.000Z",
+        "image": "https://assets.vogue.com/photos/6b22a3c0877030fbe9051d95/master/pass/00001-ferrari-pre-fall-2027-credit-brand.jpg",
+        "summary": ""
       },
       {
-        "title": "How hype culture came for the humble hairbrush",
-        "url": "https://www.theguardian.com/fashion/2026/dec/17/how-the-humble-hairbrush-became-the-new-luxury-status-symbol",
-        "source": "The Guardian",
-        "published": "2026-12-18T07:00:01.000Z",
-        "image": "https://i.guim.co.uk/img/media/1e9fc5f0427dc28638cccccff11d6a3ae7853aff/0_653_1368_1093/master/1368.jpg?width=140&quality=85&auto=format&fit=max&s=3f7e779a1eec621af1031e7f4b735f24",
-        "summary": "From £365 Celine brushes to TikTok-famous La Bonne Brosse candy colour versions, the staple grooming tool has become a luxury accessory. But are these indulgences worth the money? "
-      },
-      {
-        "title": "Yule look great: what to wear on Christmas Day",
-        "url": "https://www.theguardian.com/fashion/gallery/2026/dec/18/yule-look-great-what-to-wear-on-christmas-day",
-        "source": "The Guardian",
-        "published": "2026-12-18T06:00:03.000Z",
-        "image": "https://i.guim.co.uk/img/media/b2516a90292fd97a533aa94759f990bd590f0b29/462_36_876_701/master/876.jpg?width=140&quality=85&auto=format&fit=max&s=96c19fbc8fe635c0d3f863242f659b0a",
-        "summary": "Swap novelty pyjamas for tactile fabrics such as velvet or satin to make the big day feel more special Continue reading..."
-      },
-      {
-        "title": "Are Hotels the New Brand Showrooms?",
-        "url": "https://www.vogue.com/article/are-hotels-the-new-brand-showrooms",
-        "source": "Vogue",
-        "published": "2026-12-18T05:30:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b242b18121216a9c510b1fc/master/pass/-story%20-%202026-12-17T183340.678.jpg",
-        "summary": "From cashmere minibars to in-room vibration plates, brands are finding original ways to become part of the guest experience, ushering in a new era of hospitality activations."
-      },
-      {
-        "title": "The Business of Santa with Max Allen and Elliott Adcock",
-        "url": "https://www.vogue.com/article/the-business-of-santa-with-max-allen-and-elliott-adcock",
-        "source": "Vogue",
-        "published": "2026-12-18T05:30:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b240127a22d6b50aec4106c/master/pass/-story%20-%202026-12-17T153354.112.jpg",
-        "summary": "This week’s guests are Max Allen and Elliott Adcock, tailors and stylists to Santa and all the supporting Christmas characters at Selfridges."
-      },
-      {
-        "title": "Gift Guides: How How to Make Them in the Age of AI, Affiliates and Abundance",
-        "url": "https://www.vogue.com/article/how-to-make-a-gift-guide-in-the-age-of-ai-affiliates-and-abundance",
-        "source": "Vogue",
-        "published": "2026-12-18T05:30:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b22d0a1bd05511b2e577548/master/pass/-story.jpg",
-        "summary": "This year’s Substack gift guides looked a little different than last year’s. Here’s why."
-      },
-      {
-        "title": "Is There Such a Thing as Bad Fashion Publicity?",
-        "url": "https://www.vogue.com/article/is-there-such-a-thing-as-bad-fashion-publicity",
-        "source": "Vogue",
-        "published": "2026-12-18T05:30:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b23e60707c14f87082445e5/master/pass/-story%20-%202026-12-17T133901.629.jpg",
-        "summary": "As more polarizing figures enter our news feeds, brand PR has radically changed. And sometimes labels can’t control who wears their clothes."
-      },
-      {
-        "title": "This Former Argentine Professional Skier Wants Skiwear to Look Cool Again",
-        "url": "https://wwd.com/fashion-news/designer-luxury/carolina-blaquier-eiras-ski-goggles-dover-street-market-1239479949/",
+        "title": "Me+Em Hires Chief Product, Growth Officers Amid Plans for Further International Expansion",
+        "url": "https://wwd.com/business-news/human-resources/me-and-em-chief-product-growth-officers-plans-international-1239505586/",
         "source": "WWD",
-        "published": "2026-12-18T05:01:00.000Z",
+        "published": "2026-12-18T17:31:59.000Z",
         "image": "",
-        "summary": "Carolina Blaquier Eiras’ brand, established in 2025, is debuting its latest drop — ski goggles — at Dover Street Market New York."
+        "summary": "The British retail brand has named Shazmeen Malik chief product officer and Harriet Williams chief growth officer as the brand eyes international growth opportunities."
+      },
+      {
+        "title": "Law Roach Revisits Two Y2K Status Symbols With Classic Ugg Boots and Archival Louis Vuitton",
+        "url": "https://wwd.com/footwear-news/shoe-trends/law-roach-ugg-boots-louis-vuitton-tribute-patchwork-bag-1239505454/",
+        "source": "WWD",
+        "published": "2026-12-18T17:26:27.000Z",
+        "image": "",
+        "summary": "The stylist paired his boots with a rare Mac Jacobs-designed handbag from 2007 that Beyoncé also carried."
+      },
+      {
+        "title": "CMA CGM, Port of LA Invest $1 Billion in Pier Expansion",
+        "url": "https://wwd.com/sourcing-journal/logistics/cma-cgm-port-of-los-angeles-invest-1-billion-pier-300-expansion-1239505509/",
+        "source": "WWD",
+        "published": "2026-12-18T17:21:47.000Z",
+        "image": "",
+        "summary": "The port closed its busiest November ever, and now expects to lift Pier 300's capacity by about 30 percent with the project scheduled for completion in 2030."
+      },
+      {
+        "title": "Not Even Olivia Munn and John Mulaney Can Escape Elf on the Shelf",
+        "url": "https://www.vogue.com/article/olivia-munn-and-john-mulaney-elf-on-the-shelf-2026-12-18",
+        "source": "Vogue",
+        "published": "2026-12-18T17:19:04.000Z",
+        "image": "https://assets.vogue.com/photos/6b242d4c45b7854c7903cbba/master/pass/IMG_9748.JPG",
+        "summary": "“He’s like an international Radio City Rockette who does a new spectacular every morning,” John Mulaney says of the family’s festive addition, Henry the Elf."
+      },
+      {
+        "title": "Nike Basketball’s Lunar New Year Collection Has a Lot of Fun With the Year of the Goat Concept",
+        "url": "https://wwd.com/footwear-news/sneaker-news/nike-basketball-year-goat-lunar-new-year-release-date-1239505411/",
+        "source": "WWD",
+        "published": "2026-12-18T17:09:31.000Z",
+        "image": "",
+        "summary": "The \"Lead the Herd\" collection includes the LeBron 24 and Kobe 10 Protro."
+      },
+      {
+        "title": "Rihanna Spices Up Her Holiday Shopping Trip With Pops of Neon Yellow",
+        "url": "https://www.harpersbazaar.com/celebrity/latest/a74743786/rihanna-holiday-shopping-denim-set-neon-yellow-fur-street-style-photos/",
+        "source": "Harper's Bazaar",
+        "published": "2026-12-18T16:56:57.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/eb093a41-42fb-487c-88d7-416e1a9e9f68.jpeg",
+        "summary": "She’ll always find a way to surprise us with her style"
+      },
+      {
+        "title": "Good American Ordered to Pay $9M in Wrongful Termination Suit",
+        "url": "https://wwd.com/sourcing-journal/sj-denim/good-american-ordered-to-pay-9-million-iin-suit-1239505554/",
+        "source": "WWD",
+        "published": "2026-12-18T16:55:04.000Z",
+        "image": "",
+        "summary": "A Los Angeles jury found Khloé Kardashian and Emma Grede's fashion brand 100 percent liable for discriminating against an employee with cancer and denying her reasonable accommodat"
       }
     ],
     "markets": [
       {
-        "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
-        "url": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+        "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+        "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-18T09:07:00.000Z",
-        "image": "https://images.mktw.net/im-41304049",
-        "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking."
+        "published": "2026-12-18T17:15:00.000Z",
+        "image": "https://images.mktw.net/im-73075737",
+        "summary": "“He’s promised to pay me back in full by the end of March.”"
       },
       {
-        "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-        "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+        "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+        "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+        "source": "CNBC Markets",
+        "published": "2026-12-18T17:11:02.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&w=1920&h=1080",
+        "summary": "The central bank's famous \"dot plot\" faces an uncertain future."
+      },
+      {
+        "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+        "source": "CNBC Markets",
+        "published": "2026-12-18T17:09:50.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797517423&w=1920&h=1080",
+        "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well."
+      },
+      {
+        "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+        "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
         "source": "CNBC World",
-        "published": "2026-12-18T07:24:26.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108569208-1797002583703-Screenshot_162.png?v=1797434251&w=1920&h=1080",
-        "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales."
+        "published": "2026-12-18T17:02:45.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108574089-1797562556760-gettyimages-2310322735-vcg111690067430.jpeg?v=1797595803&w=1920&h=1080",
+        "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight."
       },
       {
-        "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-        "url": "https://www.cnbc.com/2026/12/18/bok-south-korea-central-bank-strike.html",
+        "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+        "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
         "source": "CNBC World",
-        "published": "2026-12-18T06:19:28.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108574107-1797568599608-gettyimages-2160633763-SKOREA_BANK_OF_KOREA.jpeg?v=1797576245&w=1920&h=1080",
-        "summary": "The threat of a first-ever strike looms over South Korea’s central bank amid opposition to its potential relocation outside Seoul."
+        "published": "2026-12-18T16:57:46.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108574147-1797583513829-gettyimages-2309401011-AFP_E2KP3HB.jpeg?v=1797583562&w=1920&h=1080",
+        "summary": "Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions."
       },
       {
-        "title": "How managers can coach their teams as AI changes the job",
-        "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-        "source": "CNBC World",
-        "published": "2026-12-18T05:01:01.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108285456-1774970532579-Senior_business_leader_mentoring_a_Gen_Z_colleague-2254921240-Getty.jpg?v=1774970568&w=1920&h=1080",
-        "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts."
-      },
-      {
-        "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-        "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-        "source": "CNBC World",
-        "published": "2026-12-18T05:00:52.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/107226486-1681757677012-gettyimages-1482879204-0j5a6393_hz7tjqkp.jpeg?v=1784920798&w=1920&h=1080",
-        "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue."
-      },
-      {
-        "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-        "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-        "source": "CNBC World",
-        "published": "2026-12-18T03:58:03.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108351545-1787149017645-gettyimages-2287694998-JAPAN_BOJ.jpeg?v=1793330515&w=1920&h=1080",
-        "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%."
-      },
-      {
-        "title": "Nike tests Wall Street’s patience with a turnaround that’s taking years to manifest",
-        "url": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-18T02:46:00.000Z",
-        "image": "https://images.mktw.net/im-09152203",
-        "summary": "Revenue drops again, with particular weakness in Greater China."
+        "published": "2026-12-18T16:56:00.000Z",
+        "image": "https://images.mktw.net/im-45418197",
+        "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”"
       },
       {
-        "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-        "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-        "source": "CNBC World",
-        "published": "2026-12-18T02:24:58.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108572752-1797472770530-gettyimages-1247343650-AFP_339P6AU.jpeg?v=1797472796&w=1920&h=1080",
-        "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets."
+        "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
+        "url": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-18T16:52:00.000Z",
+        "image": "https://images.mktw.net/im-10297382",
+        "summary": "The mission’s success is key to a multitrillion-dollar valuation of the company, analyst says."
       },
       {
-        "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-        "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+        "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+        "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-18T16:38:00.000Z",
+        "image": "https://images.mktw.net/im-67772216",
+        "summary": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money do"
+      },
+      {
+        "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+        "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
         "source": "CNBC World",
-        "published": "2026-12-18T01:48:52.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108573467-1797527051300-108573467-1797526914080-gettyimages-2305215361-TOMORROWX_SUMMIT.jpeg?v=1797584208&w=1920&h=1080",
-        "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading."
+        "published": "2026-12-18T16:31:51.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108572569-1797454869692-gettyimages-2263696116-1e76faf7-14a9-4b25-941f-951b1c895c76.jpeg?v=1797454944&w=1920&h=1080",
+        "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?"
       }
     ]
   }
