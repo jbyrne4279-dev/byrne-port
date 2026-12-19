@@ -1,91 +1,756 @@
 {
-  "generatedAt": "2026-12-18T22:01:37.475Z",
-  "total": 27,
+  "generatedAt": "2026-12-19T05:12:16.925Z",
+  "total": 108,
   "buckets": {
-    "catwalk": [],
-    "aspirational": [],
-    "online": [],
-    "retail": [],
-    "emerging": [],
-    "onlinesales": [],
-    "fabric": [],
-    "colour": [],
-    "customer": [],
+    "catwalk": [
+      {
+        "title": "Monica Barbaro Embraces Festive Velvet at the ‘Artificial’ Q&A",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR2pOUlprdzYxQ1FROVcxUlRfTFB6U3FBVURmeUJHU1FZQlM0eWRZLVY0MnFielgxTUUtNEUtU2pkWUpUX1RuRjVjZmlIZ2h6VDRWSXhiQmJ0cThqVFl2clU1QWEzZ1V6bk9LdEJueVU1aFh6OGZtdVRqLW1TWjdfaUpMRzdyN1RIMlBCSUFWY285bjNhRmpzUXBuWi13LTExREE4RnBpZDBib2s?oc=5",
+        "source": "Red Carpet Fashion Awards",
+        "published": "2026-12-18T22:39:12.000Z",
+        "image": "",
+        "summary": "Monica Barbaro Embraces Festive Velvet at the ‘Artificial’ Q&A Red Carpet Fashion Awards"
+      },
+      {
+        "title": "Source Fashion to add menswear models to runway show line-up",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFNJMi1JcmItZUZsRXNpN01qRUtMMUJyelNDamJTZnI4eThtQ2xQV1E0UVBaNE9CX3hfdnE5bDVacm5aQnl5OGNhejlPYlB6dTRuc0pncDNNQXItSWlfbHNlZ2RIdi1SRVZ5LUEzSnBYRWVTaEdWdlVCRFNBZHNlTWVUbEphdGdhcE9Ja2x4Qm1kT3ZCdUpYZUhDR3BkU19iaG5DMlBvSnNEeFFT?oc=5",
+        "source": "FashionNetwork India",
+        "published": "2026-12-18T14:42:02.000Z",
+        "image": "",
+        "summary": "Source Fashion to add menswear models to runway show line-up FashionNetwork India"
+      },
+      {
+        "title": "Morganton native shows men's fashion line at college runway show",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcEVzZDVDVERuM1o3VXc3QzFCZjdVaGxmN2syRkgxTlZrMkZnSmV3Y2xHV19xSnpPN21ERGFwVDIyRlBjX0daSWRBYjQzai1Mb1FyVTEwMlJ4MDVibFVfN09iS2NUT1Y4cjdNV3o2UjZ0VXpidXpTcUxuZDRZT2Q5TnhwRE5yZm1iTU5hQlJlT05KYVhRUzZR?oc=5",
+        "source": "Morganton News Herald",
+        "published": "2026-12-18T14:22:35.000Z",
+        "image": "",
+        "summary": "Morganton native shows men's fashion line at college runway show Morganton News Herald"
+      },
+      {
+        "title": "Paris Men’s Fashion Week: Grace Wales Bonner’s debut at Hermès and the return of Jacquemus headline a refreshed schedule",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPZGJqVmdrb0lCcWY3enBVUmY5Vk53dzVzNUdSYlZIa3M1SjBxOTRFMnJpQktGOFR4ejFMcDdpVEQwdEJpbWdWaE51N1pVMnplaDY5UmVrQ0FScmRITDd5UTFXVGQ4WWUwWnpkQVR0MEd0N3JIbVZvYWliUzlXbFdvUE11SWNDOWVrV1RXVW5zYjVmZnR6RjNDLWloWmlKY0FGdXBSSTBqMnFxdEZoTlF1MW94bWtpai1yUDF6NmdlcTRxNS1fX1FWWHJkX2w3WXdpcDIwSjM3MkRYdUYyUVU3TXNJc0tIN19GcDhfVXNQRlZoX1p4bHE1d296QQ?oc=5",
+        "source": "FashionNetwork France",
+        "published": "2026-12-18T12:30:39.000Z",
+        "image": "",
+        "summary": "Paris Men’s Fashion Week: Grace Wales Bonner’s debut at Hermès and the return of Jacquemus headline a refreshed schedule FashionNetwork France"
+      },
+      {
+        "title": "Paris Men’s Fashion Week, January 2027: Debuts, Comebacks, and New Creative Horizons",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYV9FbFhLOTlPTFNSS2NFdzM0ejhtQ2ZvZXFRQ2FEbk5VYTlDZFZ6dm03MmltQXc0aG5GLTgyUTRZcTNBTzFfRTh2OHBBUk56VHpBR1FDLUZwOXdBTmlRZXVVeU8tV1ItWUlrWm1BMFdXY1Q2enRLSXRQX0lTR2hnSjNsNG1uUmpEeG5ZeVJJOXd1bmYxOUpaMV9PQzVvd3N3RTJtdnJRMEtMM1U?oc=5",
+        "source": "Whoopsee",
+        "published": "2026-12-18T12:05:50.000Z",
+        "image": "",
+        "summary": "Paris Men’s Fashion Week, January 2027: Debuts, Comebacks, and New Creative Horizons Whoopsee"
+      },
+      {
+        "title": "Sacai Stages Its First Hong Kong Runway Show Inside the HSBC Main Building With Its Spring Summer 2027 Collection",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNzhuYXVqX2tuZkZfdlJWbmQtYTNqRi1BWEZRS2g0SzFEQnEwVU9qdWFJWEVxSDhtRm41M1I1V3BELUl4S3RtdVFQN254QTNiMjMzbk54bTdYdHFOcy05bkdTTFQxckxoZEJUNmpCQ19qWndWWjRjZEVnTHBfZUszRGl2UUgwVFhXOWFNelNIZDdIQklJempxLXRSSjZEQU9vbmw0VXE5OWtrT2ZsMFpYN2dWVXFDdXJZYkl2ZC1UZEQwLXlnYi1sTG5EYjhHNzdLZl94NUZxYmtvaU5nQlFCM25B?oc=5",
+        "source": "The Daily Scrum News",
+        "published": "2026-12-18T05:20:15.000Z",
+        "image": "",
+        "summary": "Sacai Stages Its First Hong Kong Runway Show Inside the HSBC Main Building With Its Spring Summer 2027 Collection The Daily Scrum News"
+      },
+      {
+        "title": "Louis Vuitton’s SS27 LVTITUDE Collection by Pharrell Mixes Suiting With Outdoor Tech",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE51TWRYUW1FWGZsQjVac0EwcU51M29TQm03UV9JLXZUMHZfMVdLckJoV2phMFdEZ29VakFxUjFDMnpxNGEtUVpLamtHbWp1TF9rdWh1M3RVVk5CQURISXJueG9NeEEtMXJfeG9YRjBEanAwNjRad2F3eg?oc=5",
+        "source": "Modern Notoriety",
+        "published": "2026-12-17T17:28:26.000Z",
+        "image": "",
+        "summary": "Louis Vuitton’s SS27 LVTITUDE Collection by Pharrell Mixes Suiting With Outdoor Tech Modern Notoriety"
+      },
+      {
+        "title": "Junya Watanabe Man",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRjVhc0hrQ2E3dDdSaVBPSUdETHRJY05Vc1llcWU5NTM4YlBnV3g1ejJDXzF4V2Nleko0OU1jX25PQXNHeHdQWmpsYVU1b3FBVUhfZ09XVFFkWnh5NTFNLVU0a09CLUVibXlTU1VvWk9idlN6bzdCTFhvRXBiby1Eai14YWx4Zw?oc=5",
+        "source": "FashionNetwork France",
+        "published": "2026-12-17T17:19:53.000Z",
+        "image": "",
+        "summary": "Junya Watanabe Man FashionNetwork France"
+      },
+      {
+        "title": "LOUIS VUITTON INTRODUCES LV LVTITUDE MEN’S SS27 BY PHARRELL",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56WUF6SFdQaVNEYjBpcWdhdjVQeWoyRkItTi1VUy0xYmZTTXVhN1NQRWNhMEprN2tDR1BQYTdrdWphNXBvd0hmZEliWlVXOXh5X2NPbkNZUk50LW5haFM1eC1VeGNZS3ZycmU0cDd3ZUE?oc=5",
+        "source": "360 Magazine",
+        "published": "2026-12-17T15:27:08.000Z",
+        "image": "",
+        "summary": "LOUIS VUITTON INTRODUCES LV LVTITUDE MEN’S SS27 BY PHARRELL 360 Magazine"
+      },
+      {
+        "title": "LUEDER Introduces Its ‘Mental Armour’ SS27 Collection",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFZDWlplYjFIM0FmeVZmSDZHUUxGMUxRN2xGSTl5Qi1VaThlR040ZnlrWklqTmd2Mm10QjR5ZlZEOHhJSlBvZGRLSElkRS04QkpfWWFONktoNXVfNER1cGZaOTdxOGEtcko5ZEpzY1A3TVhySnU1QW5pbGp1NTR3T21DNVJzWVdyczhj?oc=5",
+        "source": "PAUSE Online",
+        "published": "2026-12-17T12:57:57.000Z",
+        "image": "",
+        "summary": "LUEDER Introduces Its ‘Mental Armour’ SS27 Collection PAUSE Online"
+      },
+      {
+        "title": "Dior SS27 men’s",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNG9ZZFlNMVZmTVpmbGFza2NfQlBpc21SRXI3RU8xaTdZNjFkQWQ0RkR1TTg0YnpNSDRCejYzOTcxU01jWFNyVnFCa2F5T1RqN0xyYV9MWTk3dzRCUS1qS0pLTlhybVNfVDVyMWRZXzdPOUtrUk5hOHhPVzNPUTg?oc=5",
+        "source": "Dazed",
+        "published": "2026-12-17T11:11:11.000Z",
+        "image": "",
+        "summary": "Dior SS27 men’s Dazed"
+      },
+      {
+        "title": "Majlis Al Haiba at Printemps Doha celebrates men’s style, Qatari creativity",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX1Z4UC1QN1dJZ09ueFc4TWN4U1dUR3dpelJpX2R6cDhCRi1oVmlBVjVKelJCcGpzblNyV1dsWFo4YnoxdV9jeHNqUTFlUnlqNW5XU3lwZ2NGbGFPdExXeDZQQmVteElMZGZHRmwwbG51c1otcDMxNWhpRW9pTl9ZZWNUMWpTY0ZNX0Qwb3N6UWt0eVRIcWlCMXZBZEt5TXFJUmVQNUs3Z2hPT3ZYQ0dFeDRuOS1YS0RWOGZ5Y0wzbVN6NlU?oc=5",
+        "source": "Qatar Tribune",
+        "published": "2026-12-17T09:44:41.000Z",
+        "image": "",
+        "summary": "Majlis Al Haiba at Printemps Doha celebrates men’s style, Qatari creativity Qatar Tribune"
+      }
+    ],
+    "aspirational": [
+      {
+        "title": "Loro Piana’s Holiday Gift Edit Is All Cashmere Scarves, Cosy Beanies and Snuggly Throws",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcmhZbWp2VlZsR0JqTW5ha3J0d0tQUTVoN1ZGSEpGODNKb0Y3Wm50QXhwQ2lBbmVWb0xpd2VVNlRhRE1wNEdfSVgyNDFUMWtRTnQ2ZjVBdHV1OEFCY3YtaFdxVHVwRzZMdERhQms3cDVFM0FDZ2VFazhmVGx5UWdwelU4V01WNXpycmpaRmhESE91MW5lMG1iaHZfbFc5U3Z6NXZtUmhVd255ZEk?oc=5",
+        "source": "NYLON SINGAPORE",
+        "published": "2026-12-19T04:03:52.000Z",
+        "image": "",
+        "summary": "Loro Piana’s Holiday Gift Edit Is All Cashmere Scarves, Cosy Beanies and Snuggly Throws NYLON SINGAPORE"
+      },
+      {
+        "title": "The North Face x SKIMS, Moncler, and ZEGNA Use Alpine Boutiques and Ski Trips to Market Winter Collections",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96Z2xFa1BHS1lfVkhnUkswbUtOUm5ac2hBdlJsOTR1dVJtN19RdzdoMW1FV1Zmak9GRE9MNmQ4amFiMnE5b1ZxSU1OZHJyWDRlenVzdGVaUUJrQ0hoekxIM1Z0QklRUXJkSlJkdDBITTJHTElKckhj?oc=5",
+        "source": "RETAILBOSS | Substack",
+        "published": "2026-12-18T23:00:45.000Z",
+        "image": "",
+        "summary": "The North Face x SKIMS, Moncler, and ZEGNA Use Alpine Boutiques and Ski Trips to Market Winter Collections RETAILBOSS | Substack"
+      },
+      {
+        "title": "Sofas, Sweatshirts, and All the New Launches Esquire’s Editors Loved This Week",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbVdaSnRtcTM5alRuck5PWlQzdHkzcHQwS0NYNkFKcHRyVjFvM0VQdGhTOHk4NjZsMFhkcVlCaTRCZ0lvOEhSMXZZaU5ZbGhURWIyMFpBZ255YlVXMkctV2lXdzIyV0FRUTlsaEUwbUtKN3M0X0ZmQ0RTdEJ3QzR1bEJtbVhsMWhDa2xkUU9hdEI?oc=5",
+        "source": "Esquire",
+        "published": "2026-12-18T21:12:00.000Z",
+        "image": "",
+        "summary": "Sofas, Sweatshirts, and All the New Launches Esquire’s Editors Loved This Week Esquire"
+      },
+      {
+        "title": "Brunello Cucinelli and Mytheresa Launch Their Fourth Exclusive Winter Capsule With an Alpine Takeover in Verbier",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYThBY3NzMHptX0RBSVdJeG5iWk13OFFBdU52XzhpVlJGeG9zS3hsd25jajByOVc2S3pxaWZzaHhENXYyV3REVXh1bFJVcVRKalJFbXdxMEhRREZxaTRYLUg3ZHNEMFlVLUpia3djY19lNFhNTng1SGFSREM5YnVsQUJNQ0Z5N2s?oc=5",
+        "source": "Haute Living",
+        "published": "2026-12-18T20:43:20.000Z",
+        "image": "",
+        "summary": "Brunello Cucinelli and Mytheresa Launch Their Fourth Exclusive Winter Capsule With an Alpine Takeover in Verbier Haute Living"
+      },
+      {
+        "title": "PM Modi | Zegna To Burberry: BJP Asks Congress About Sonia's Shawl",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnFsOHZFSHp4YkFoY2F1cF9nYVczcUJGbGxEcWZ2enBpNkpvaTExc1lZUXlUY1Q2SWdoQTJYa0hPdk1aRGx4UnR0RTVleFljT01oZ0R0UUFaTXBtckVkU3QzRjRuRTY5WXU1a0pTSDBDWGplVEk0Yjlyd1BWT2NqSkxrOTMwRnEyV0tBd21NU0c1dTMyckRDX19PM3VtaUhS?oc=5",
+        "source": "NDTV",
+        "published": "2026-12-18T19:03:29.000Z",
+        "image": "",
+        "summary": "PM Modi | Zegna To Burberry: BJP Asks Congress About Sonia's Shawl NDTV"
+      },
+      {
+        "title": "Luxury fashion houses investigate suspected ransomware attacks",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR1BXNGtUQWdLazZSQkNzZmtKV3duMWRfZ3pPR09JZWlsOU5RZU9rQWdaTTFaWnJHWTM4Q0JZZU9xaXdIOFFXdUdvNzBPeTFKeksxWkpYNkoyRFAtVWg1OHNoWmdxY1pMZGJqZktJWmhVQkdmSTZLVEQ0Y0VnWlBOOXpjNTlmQXU0STJ6UGVkeE9ONHJQTk1F?oc=5",
+        "source": "SC Media",
+        "published": "2026-12-18T16:28:36.000Z",
+        "image": "",
+        "summary": "Luxury fashion houses investigate suspected ransomware attacks SC Media"
+      },
+      {
+        "title": "Assouline's Aime Leon Dore Book: Now Available on Complex",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1fWXIwcXVpS1lxQWtoMXlwTXhmVEhEbFVQNW0yV3JnOW45Z09LWjhtYmZxU1JWc28tTUxVSzdFc193VlVUZ0xmVUlNOEt2Y05GSkxBd2NPampTbmhzbHdSOTlvVXptVmtqSzZNUll4TENONVlFSHppRGNXNVc?oc=5",
+        "source": "Complex",
+        "published": "2026-12-18T16:01:23.000Z",
+        "image": "",
+        "summary": "Assouline's Aime Leon Dore Book: Now Available on Complex Complex"
+      },
+      {
+        "title": "Ermenegildo Zegna (ZGN): Amendment: New insider Zegna Di Monte...",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOV3hrdWZjZWNlYVIzT3lNNjA4aXdUc1g3M1lUVjdzdUd2VmhFQWFXOVdyV3RlWmZWMjlPRW96eVpwSFJqS19tLUZVWmRZMW1lSGJlRjZWeTFwbFVuaDY5aTM1YU5FUTRzV2FueFZlTkQzZlZ3cWJGZVducnpUajI3OVYwWnNMc0k5TTJjZ05GQVUwM2pZcUVUdnJKRmRpSXhERHUweHFqVUMtZ205Qkxn?oc=5",
+        "source": "Quantisnow",
+        "published": "2026-12-18T15:55:19.000Z",
+        "image": "",
+        "summary": "Ermenegildo Zegna (ZGN): Amendment: New insider Zegna Di Monte... Quantisnow"
+      },
+      {
+        "title": "The First Things I'm Buying in 2027 Are From Ralph Lauren—These 21 Pieces Specifically",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQl9TcEVXUEF2Y2tSUE9qXzY2UVJRNGZXVWZJU3RwNFFBQmF0VlJPS3ctMHYtWGxnSUxkYm91TGVERGU5MGszeGJzSUNJNG55VDFpRUp2ODBTLTl2ZG5jX0htdDlXY1pBVHlyTFJyNlBaSGRRTXVOQUE0WFIxNXE2bW4zel9fYmxmNFNxZWtDQzdWeGhqaC01SQ?oc=5",
+        "source": "Yahoo",
+        "published": "2026-12-18T15:51:04.000Z",
+        "image": "",
+        "summary": "The First Things I'm Buying in 2027 Are From Ralph Lauren—These 21 Pieces Specifically Yahoo"
+      }
+    ],
+    "online": [
+      {
+        "title": "Skims CMO, McQueen creative director and more: this week’s fashion retail people moves",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUF5aElCUTlVQ3F6MVV5dGlTaXdPNW5KdlVCbVI4VWVXbVRpbFU1dEF5MUxKM09XYi1BOU53NmMzMXMxR1E4T1NRTThaOFpQWEpYbnJpWmlDYTloMkhTckd4TTlnZ09CY0pkanVzbnJKQUh4V3l1a09RSUMzRXhzQlF0d2p1N1FoNkczUDZOdjRGRjdIWVpLTE9yMGc2MXhNbWcxQ1dQbE9zTF9yNnc?oc=5",
+        "source": "Drapers",
+        "published": "2026-12-17T23:41:10.000Z",
+        "image": "",
+        "summary": "Skims CMO, McQueen creative director and more: this week’s fashion retail people moves Drapers"
+      },
+      {
+        "title": "The Best Chelsea Boots for Men Who Appreciate Good Shoemaking",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nWW1seHl2WE5vZ2dBV0RjME5ZQll2TlRyUC13czM0UWZmbmpveWlKWlZjVzZzMVpvRGk3S1I2SXExZndORkpJdWdkSVJiRWNvLWJTWDhtcEZsVXFMQUE?oc=5",
+        "source": "Style Rave",
+        "published": "2026-12-17T19:56:18.000Z",
+        "image": "",
+        "summary": "The Best Chelsea Boots for Men Who Appreciate Good Shoemaking Style Rave"
+      },
+      {
+        "title": "{Funding Alert} Drip Club Enters India’s Men’s Fashion Market with $9 Mn Seed Funding",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcFh6S2lreEZET0xTZ0poLWd4REZ2VEg4TGxyZ05VWmNvYUo4R2k1eUxTdDFkQkhFeUJUX0xMYXhtTGRIRG9tYjFvc0tOanNDSEFYTmZ2TXc1MGowUE11QlkyanFVQUxRMTJxZjRlYUI2b09LcGNjdUZmb2JxOVVoSkNLcW81R0M2b0NLUEhPNVhTWXk0Y010YTJ4MzFldkVIUEFkV3RPNFdSNVE?oc=5",
+        "source": "Indian Retailer",
+        "published": "2026-12-17T12:59:34.000Z",
+        "image": "",
+        "summary": "{Funding Alert} Drip Club Enters India’s Men’s Fashion Market with $9 Mn Seed Funding Indian Retailer"
+      },
+      {
+        "title": "AI-powered men’s fashion startup Holy Drip in talks to raise seed round from Peak XV, Cred, Activate",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMU5JTFdvalctSl9rdG5GQ3ZzSWZaUkRicXphREEzalZLdlhNZUZhd0dkVHQ3Xy1JTFREX2hETTFwbC02OC16anA0bTMxTXFFeUZSLUJxQ3VvOVhVQVJVUWlTb0RpMDVJUXdpODVEVGZZNDUwLWdQUkpQWUF4TWJ5a1JmcUVOS3BrR0E4dXZSY2VHQTc3WmN6MkYwVVZpOUU4QS1KOFAzNkswdTdrUlpxVWFOUUdnMlBjSW1TRkMtLUpkRjVYVGlUc182NktUT1p3ektlM1p5MTBPVkxwaXlWeGhjSC1HTjZVd01qT3VFaDNiUmtfZUHSAfsBQVVfeXFMTU5YU0hFYW9NSnFYdkJqc1FMZDVlWGVhXzJIdGJEejI1dUhpenpnNTc0ckt1MFFWMTdDdi1Vc0N4UHlwS2IyeTNPQVdRT2VXM0hoOG9ZYm8xanVwT0NRTjhqNHJ1ZkFqanZVOUluWEU3eFg4WnNQTTZsbnRvc3VTZURPZ2x6ZXRvN3BGS0hoYlRldFBSUjllczhCU254SjJPSFdlUkpQeHJxX3JfWnI2VURzQWRtRXVZT1AtYlRNeTBDajd1cHZZR0lSMUVSTGhscDJDMFotSVZ3QjRveEsxcE5vb1o3cmRZSkUxZk9DNklhSzFSV0Jpc1NXXzg?oc=5",
+        "source": "Moneycontrol.com",
+        "published": "2026-12-17T11:15:27.000Z",
+        "image": "",
+        "summary": "AI-powered men’s fashion startup Holy Drip in talks to raise seed round from Peak XV, Cred, Activate Moneycontrol.com"
+      },
+      {
+        "title": "You Can Buy a Piece of Ireland at JW Anderson’s First US Store",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1QMDgycG1OQXUtc3UycUlPNldxdlNUZ01PRm1YWGZnX1dhZ3laOFM3SEM4aE1qclZyeTlHODVSTHE3bGZPN1VkRHFxMGtId254ZHdKeGVuUTFHU3J0b1F4VzhId3RHamJBZlE?oc=5",
+        "source": "Highsnobiety",
+        "published": "2026-12-16T21:03:17.000Z",
+        "image": "",
+        "summary": "You Can Buy a Piece of Ireland at JW Anderson’s First US Store Highsnobiety"
+      },
+      {
+        "title": "12 Best Men’s Online Clothing Stores in Australia",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqTFRkZGpVVE1WRUY1TGFYTE9tT3Y0WkU4QVVLZEtmelNVSFJwR3RQNFlqY21qTGp5dVI1b0Z4MWxIWWwyYWxQQnU0X2ROZTJmVDZrVWxIRmVweEFQSlpHS2VwTUxESVNQR1NoeW40ME92R013NmR5VWRR?oc=5",
+        "source": "Man of Many",
+        "published": "2026-12-16T08:00:00.000Z",
+        "image": "",
+        "summary": "12 Best Men’s Online Clothing Stores in Australia Man of Many"
+      },
+      {
+        "title": "The best men’s suit sales for tailoring on a budget",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RcFJrQTFadGduLWItWjVyQUh0a1BWV2RUVnZVSjJna2NWQUpEelVBNDRxNm9oZXlCSDBLNWpKMzRPcXJQelhLZVVud3FMQW1kWE1XNExQdDM5eWplekw2Zkhnd3Vpc2FBRW12VHhaRV9iTGFr?oc=5",
+        "source": "British GQ",
+        "published": "2026-12-15T14:29:28.000Z",
+        "image": "",
+        "summary": "The best men’s suit sales for tailoring on a budget British GQ"
+      },
+      {
+        "title": "Where to buy work clothes that won't crush your soul in 2027",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1seHZySVc1WWFxWmg3MjhIZzZjdEU4LUl3TXZZZnVtZ3BmcGJ2cGliQnVQdF80SktOb2xiNWxvVTV6bmZrT0JTTnhEaVRqRnVxck54ZjJLRkdlNndWdkRIbjhQVHJDVGZyb3ZtTk80R28?oc=5",
+        "source": "British GQ",
+        "published": "2026-12-15T13:54:51.000Z",
+        "image": "",
+        "summary": "Where to buy work clothes that won't crush your soul in 2027 British GQ"
+      },
+      {
+        "title": "12 Best Tracksuits for Men – Ultimate Style Guide in 2026",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UV2RQVUtrVTVHY2JqZ09RTjRIV3ZRYTJ2YjV5S2VvZ2VvT2ZEOHJnNjloQUZhampzRzdYeWdCc2t2amlLc1Z6ZGg5azBHcnFLdDB0QVhrcWxuUmVJWDc5eFp3UEJwSEtNM09za0RB?oc=5",
+        "source": "FashionBeans",
+        "published": "2026-12-15T08:00:00.000Z",
+        "image": "",
+        "summary": "12 Best Tracksuits for Men – Ultimate Style Guide in 2026 FashionBeans"
+      }
+    ],
+    "retail": [
+      {
+        "title": "New shop opens in Festival Place with freshly brewed coffee for browsing customers",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMzJZQ2dEUHB3d3ljMHI0dm1aaVUyMGFJY3Y4TUFIWDlqOVhmWXVhVGRpOC1QUjFpUEo1NDlQMWVnRTgxc09KenRrX05WQUk5eXNxSUNGNnhrdVFFTmtTZDcxMU5RWHdYVW1QOVZMaTBuOWUyQUdmMV9WVzBwZ19jYXBxTjJXY1hFNUx6Q3NqNml2QTlkNUVMT1ZPNHdoeWZGdHpCSDVuNHpNV19pbnc?oc=5",
+        "source": "Basingstoke Gazette",
+        "published": "2026-12-18T17:00:00.000Z",
+        "image": "",
+        "summary": "New shop opens in Festival Place with freshly brewed coffee for browsing customers Basingstoke Gazette"
+      },
+      {
+        "title": "Exclusive: Major fashion retailer to take over former Flannels store in Altrincham",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPUm9QcF9KZTZTT1lXN3o3VFZ1ZE9wYlA2MmtPTmZMNzVKcktFLWxITXBLZUsyYlNiMzRNZkFieDN0emMzeUNWTllfTFhOdXRjMVdCcGVRUFdZbXU1bmhzbnkxaEdLRHlZZmVXQ08xNlJzTk5wM2NiekxwLVN3VW5iRzhaN3ZlWGhJWmQ3UU5QWkRRN2duUmR3RFBERmdmTThGcUZ6RXB6MS1kc1NIbjctanc4cDZuemwxU1VHMkN6eDFkRjIzU3lJR29fUklPZw?oc=5",
+        "source": "Altrincham Today",
+        "published": "2026-12-18T16:53:08.000Z",
+        "image": "",
+        "summary": "Exclusive: Major fashion retailer to take over former Flannels store in Altrincham Altrincham Today"
+      },
+      {
+        "title": "Seasons director Jade Taylor discusses the strategy behind Next’s premium push",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVGFVTElucFdndTJBYW11cEp4SHJjQjRiN0haSkRFdG80SmVUVGhvb3pGelBWM1VRbW85Qy0zNF9ZaDN3aE5pZ1lsakdoY2RmOVNoMEx2ejVEbDBOMVUycjF4LVJmYUF6SmRHYWNGTjh4STFBZjhTcTEyQm5oeHhiRkNNLVdIeXl5QmVaWDY5RlVRVzNNZkJZUXJfMUREZmxoaDJfd1FnMzNMYlJYeW5ISWlTVUFmTHBMT2FSbF9IWTFSZw?oc=5",
+        "source": "Drapers",
+        "published": "2026-12-18T16:40:32.000Z",
+        "image": "",
+        "summary": "Seasons director Jade Taylor discusses the strategy behind Next’s premium push Drapers"
+      },
+      {
+        "title": "BRC calls for action after Burnham’s 10-year plan",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZmNuRU9GdnJGQkIxdGtpemRBYmVybnZYSzlyYldiVEhvYjhSM3pnUGRaTEU0TkJab3pXbXhMVWlMT05NNW5HTnFZNG9FTEdHT1hoVWdOZ0c4bXRSVmx3WFZJZGpwUVk1SHd6MmFsNnVJN09ybjl3eDh5aTFHOFZlLVkyZEwxeTh6TXlN?oc=5",
+        "source": "Drapers",
+        "published": "2026-12-18T16:30:22.000Z",
+        "image": "",
+        "summary": "BRC calls for action after Burnham’s 10-year plan Drapers"
+      },
+      {
+        "title": "Childrensalon shutters store after 74 years",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZjI4c0pPSEoxZjZNcDRteUtqaTF6YXJkLU1nU2s3NnZ4Tm41eFg5X0hEOElJSmctTzU4T3h3SzJiTUVWYlN4bk9lcjBJVHVqQUFSQ3JjejZ4akdNRDM0WU9ENlZXR0RkMVEwSXlDMmM2UF9UeFAySGg3YkR1TnJrcHZ3c0Q?oc=5",
+        "source": "Drapers",
+        "published": "2026-12-18T14:30:22.000Z",
+        "image": "",
+        "summary": "Childrensalon shutters store after 74 years Drapers"
+      },
+      {
+        "title": "Me & Em appoints chief growth officer",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WWEFPNDZXUEVQdGFPc2NiZWgydTlEZ0ZfRXQyNHZPcTNsWHdQSmp0S24zMVVyYWdfc2Rid29FRTJ3ZC1WQUg2VWYtMW0xcVFUb0JfejdmNUxfdnRPTVRmdl9POW8wWm93Ti1uaFp4MTRxWkQ4dklLazZn?oc=5",
+        "source": "Drapers",
+        "published": "2026-12-18T13:30:22.000Z",
+        "image": "",
+        "summary": "Me & Em appoints chief growth officer Drapers"
+      },
+      {
+        "title": "Barbour jackets all the rage at M. Dumas & Sons",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT2FtNHd3NHJHaFpOQzdfb25QakpIV21idVZBc0s2b2pXOURkWXNicFB2eEJsbEc0YVlRTlAzSTlkb1J5Z2lqcXo0Z1hpeDgtNkhWSGJtdW4zSENhWng5cTVvSjlUZjdHLXJFWU1fZTE0MndHcVBxZ2ZmUm96aTZNbkdsNmdtYU5hdUVnZTF6eTIxeWNPd1BnUmR0bGNLZERQcHNMc2t0M0VvQXd1VkhyQjFUZk16cVNmYmJNZzVaTUVZYzA0anBnek40elRvTnVOci1lc00xakpDWU84?oc=5",
+        "source": "Post and Courier",
+        "published": "2026-12-18T12:30:00.000Z",
+        "image": "",
+        "summary": "Barbour jackets all the rage at M. Dumas & Sons Post and Courier"
+      },
+      {
+        "title": "M&S Opens third store at Pacific Mall, Jaipur, Strengthening its presence in North India",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMkhLZjA4ZVpjQXRmbWl1d093QW1iRkFITFZ0WFd0VE5ESktUN1NmVzZQaEFRMS1ZZm9mR3RSaUdfdm9zdUJxVUlLRGFGZlNKeUlVbjd4TVFXYkNGSlFfTW9RXzhteXNSYjdlcnVsUl9ZbThlVEwtSGhMaHVCMXVqQW1xTEk0TWxNaTRLcGJMclVzTVp3MFg3TENXSXFuQjE4UkRhTVhDRk9zbmpFZmN4NWF4eTFPQklySjNoS3M2YXlkTndoMmxibHRybWJWQQ?oc=5",
+        "source": "Press Trust of India",
+        "published": "2026-12-18T12:14:56.000Z",
+        "image": "",
+        "summary": "M&S Opens third store at Pacific Mall, Jaipur, Strengthening its presence in North India Press Trust of India"
+      },
+      {
+        "title": "How Fashion SZN has driven triple-digit growth with its on-demand model",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ3BObnNubVRaUXRVcHN1NUo1ampCaVZ3Z0Vra2h6RHM0X3QyQlg0NjNrT0cyREZmVFpjZUlRaFRHZDk3ZEtsbDlubkdnRG1KNFdlejN1V2hXekc3YjNnTTNMa2FlblRYclBheG16SGR0SlV0T1pRRWZKaWhQQ1FXU0xobzloSkVTVFRaYkk4VHYwWlU1STRPVkxZU3JxMXRDV1h2UERhNEg5bWxGdC1NUjZsckQ1M2tqdUxfMnBHdjg3WVhNeUE?oc=5",
+        "source": "Drapers",
+        "published": "2026-12-18T11:17:00.000Z",
+        "image": "",
+        "summary": "How Fashion SZN has driven triple-digit growth with its on-demand model Drapers"
+      }
+    ],
+    "emerging": [
+      {
+        "title": "British fashion brand stocked in Next collapses into administration - started 2018",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdDlHTVJ2dGNQaUhmWk5ZbjU0eXJiN1d4MzcwMEdoclpELVE0Q1o3QUVHdXQ5cXJFd0lYNy12aG5iTTNjcmlGaHBTeFNiT0dDcWFpM09jV3Blam5rN0dmalVjOG5VMkZtRWZtLWsyVVJLX180akhIWXlXX3JSR0JheTJTeTlJa1k?oc=5",
+        "source": "AOL.co.uk",
+        "published": "2026-12-18T14:14:10.000Z",
+        "image": "",
+        "summary": "British fashion brand stocked in Next collapses into administration - started 2018 AOL.co.uk"
+      },
+      {
+        "title": "Barbour jackets all the rage at M. Dumas & Sons",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOT2FtNHd3NHJHaFpOQzdfb25QakpIV21idVZBc0s2b2pXOURkWXNicFB2eEJsbEc0YVlRTlAzSTlkb1J5Z2lqcXo0Z1hpeDgtNkhWSGJtdW4zSENhWng5cTVvSjlUZjdHLXJFWU1fZTE0MndHcVBxZ2ZmUm96aTZNbkdsNmdtYU5hdUVnZTF6eTIxeWNPd1BnUmR0bGNLZERQcHNMc2t0M0VvQXd1VkhyQjFUZk16cVNmYmJNZzVaTUVZYzA0anBnek40elRvTnVOci1lc00xakpDWU84?oc=5",
+        "source": "Post and Courier",
+        "published": "2026-12-18T12:30:00.000Z",
+        "image": "",
+        "summary": "Barbour jackets all the rage at M. Dumas & Sons Post and Courier"
+      },
+      {
+        "title": "Paris Men’s Fashion Week, January 2027: Debuts, Comebacks, and New Creative Horizons",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYV9FbFhLOTlPTFNSS2NFdzM0ejhtQ2ZvZXFRQ2FEbk5VYTlDZFZ6dm03MmltQXc0aG5GLTgyUTRZcTNBTzFfRTh2OHBBUk56VHpBR1FDLUZwOXdBTmlRZXVVeU8tV1ItWUlrWm1BMFdXY1Q2enRLSXRQX0lTR2hnSjNsNG1uUmpEeG5ZeVJJOXd1bmYxOUpaMV9PQzVvd3N3RTJtdnJRMEtMM1U?oc=5",
+        "source": "Whoopsee",
+        "published": "2026-12-18T12:05:50.000Z",
+        "image": "",
+        "summary": "Paris Men’s Fashion Week, January 2027: Debuts, Comebacks, and New Creative Horizons Whoopsee"
+      },
+      {
+        "title": "Fashion brand stocked by Next enters administration",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjB5c213UHoyWENlSHlRMlFEdFZsMjJ2aXpnNzMwczYyY3I0cnFiU2FEYXNNNDJVc2VSR0xlTUo0T0w0M25UWngwdlBZdVN5bVMxU0ZiQlJpMnJFbTFwZEtFSGNNVzk1cmFCbzFQY3ZYN3ltUUJkcjJURlJZLVNaNjBhN3pWa0pJZUFjMEhTaktMS1JWTzV4ekdpMFRaaGNWNG9SaHlNOXllRDEtd1ZIRA?oc=5",
+        "source": "News Shopper",
+        "published": "2026-12-16T14:45:44.000Z",
+        "image": "",
+        "summary": "Fashion brand stocked by Next enters administration News Shopper"
+      },
+      {
+        "title": "The 11 Most Comfortable Dress Shoes for Men, Tested by T+L Editors",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXZtaUJ2R3hDUEI3T3VNTGtORndoazUtbXdfa1RzbGN6MnJ5czUxLVc3blBVbExQSzJDX0w5QmNPcktOQ0RvbGR4UkN3ZzdxR0EyY0FJOU9ha243TGtSelhfR0ZJenlPTUF0S3dPRVFZY2lvNXlGcW4zdHVNbmgxZUhn?oc=5",
+        "source": "Travel + Leisure",
+        "published": "2026-12-16T08:00:00.000Z",
+        "image": "",
+        "summary": "The 11 Most Comfortable Dress Shoes for Men, Tested by T+L Editors Travel + Leisure"
+      },
+      {
+        "title": "How Indie Retailers Are Scaling Up With Private Labels",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnVEUWFZcjMyQlVpb1l1cVRJOThHV09BYkR3TlFPRFk0blctdEZmQmtpNW5PVmVmVnVKdzhNUkpDSl9TbUtWd2laWGtKOFlzZTNhVUF1ZFl3bzc0eE9PS0FiYV9NNXlSNFVUVFJpSktnUEtSWGpXd1hENE5IWHdNc2lJWXl4bHZ6dTV2Ymdic0taNmp2WU05V2plRS1zTU9hanV4RUxSSG0?oc=5",
+        "source": "The Business of Fashion",
+        "published": "2026-12-16T05:38:00.000Z",
+        "image": "",
+        "summary": "How Indie Retailers Are Scaling Up With Private Labels The Business of Fashion"
+      },
+      {
+        "title": "This Chinese Menswear Brand Subverts All Expectations",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TdGkzZVVOTHo4cFZINzV1WEtQQTlvcVI0R21FWHI3Ri1mZjN5eXkxMzduWlZpakVRTlZWWkRORDBRNEdhWHB6alFNb1lReVBsUnd4VE1CMXhIWjJiNXdGMW9n?oc=5",
+        "source": "InsideHook",
+        "published": "2026-12-15T21:28:57.000Z",
+        "image": "",
+        "summary": "This Chinese Menswear Brand Subverts All Expectations InsideHook"
+      },
+      {
+        "title": "Introduce These Toiletry Bags to Your Carry-On",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wemFXQ0syRTdvSGExZnhibnBWQnJSLWx0cFVZSTFwVWo2dnhwcmpYUk9PTEVoVFdEMThOa1poYTlaM0hZc2hYS0E2QUFPZnBjWXcwTWFMSjhKaE5Q?oc=5",
+        "source": "GQ",
+        "published": "2026-12-14T23:05:06.000Z",
+        "image": "",
+        "summary": "Introduce These Toiletry Bags to Your Carry-On GQ"
+      },
+      {
+        "title": "COOFANDY Brings Its Menswear to Miami Art Week, Gifting Artists and DJ Irie at Convergence Miami",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMDgzM19NTjNzSG1NdmZBZXpxejB3U0hKZEFxTW1zMElKcUhrMTZsZmt3MkhrVUNleldHcjliSHZlVlpVWFlpMjFUcTBqR1hMUnVRenFtc0lsSG5yMThETi1LXzFtVGIwVzVZZnZNanVqWC1tNnZJVFVuTm9xRE1PTWgtUExiVk1jMHFweUZodUpQeEpJeFB1MVVIdkNyVTJ0MGxUaHh3WUotLUpoRDN0ZXhfemZzX043NUdob3dDQ2F0Tlc4QVBYVngxSUQwYWZ3X2NpU3dpS2xjYWFJQXFjb2lsRTdmZ0Nt?oc=5",
+        "source": "Business Insider",
+        "published": "2026-12-12T16:50:00.000Z",
+        "image": "",
+        "summary": "COOFANDY Brings Its Menswear to Miami Art Week, Gifting Artists and DJ Irie at Convergence Miami Business Insider"
+      }
+    ],
+    "onlinesales": [
+      {
+        "title": "{Funding Alert} Drip Club Enters India’s Men’s Fashion Market with $9 Mn Seed Funding",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZG9keEwtbWdsdHFvbE9nNDlPM1M5TjJuVUFjVHJEcHJTVXNuQXl6THVzTVpqNmE0cU1BOTI1Z2lQZWtUNkJwdkNvN0tNMXRPYkhKcjFONVZheTc0cDc1NWExdU9BUTZfLXE2QmZXUVFYNW5fSmY0WW1SOGZxOEZNSDMxRmkyX21LN21nbVZZZ1RCSWh5VGkzMl9iM2RtNjNuT29JeHJtX3duTi1tdVpQQw?oc=5",
+        "source": "Indian Retailer",
+        "published": "2026-12-17T12:59:34.000Z",
+        "image": "",
+        "summary": "{Funding Alert} Drip Club Enters India’s Men’s Fashion Market with $9 Mn Seed Funding Indian Retailer"
+      },
+      {
+        "title": "Camisole Market Forecast (2026–2036)",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyNjlrejJxMDl4c2tLdmhmLXlyTURpdFByUUx5ZURDWnphS1d1ZXdKWGJURVVoMnBzNjJ6SzFTRVhCWVhBb0M5SWVrYkVyY285Tlp4ckc0RUhLTmFiVWh3dzk1b3dwVU01NXJUNQ?oc=5",
+        "source": "Future Market Insights",
+        "published": "2026-12-16T14:22:08.000Z",
+        "image": "",
+        "summary": "Camisole Market Forecast (2026–2036) Future Market Insights"
+      },
+      {
+        "title": "Marks & Spencer opens national returns centre to support online growth ambitions",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNTZfUjB1LWh2SFB0QUMzZnZMNHFGOXBMYzVHN1lZeVU4a0VPaFZHZ1lTUlJFZW5zNmxVRjdzMHFHOHF1SWJ5NlZvRnhMMjdsaFZyeHA2UWFTNnZhQzJGenJHZzdvcVlaTUd5VGRGeHZQOEtfeEJYRElsM29EZ2JocnJEMWpJQzJCQ2hqd09KY1J5OGRmaUluajhINUItcnpMcVNYZ0lZSVJvcm5yRDdZQg?oc=5",
+        "source": "TheIndustry.fashion",
+        "published": "2026-12-15T10:07:36.000Z",
+        "image": "",
+        "summary": "Marks & Spencer opens national returns centre to support online growth ambitions TheIndustry.fashion"
+      },
+      {
+        "title": "Apparel Retail Is Evolving Fast. Here’s How Marketers Can Keep Up.",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1I4bUIzYldIZTJ0T3VoNjhNZ19LOVVOUldBSjJWc0lXdjVRTFBTRHZEWkZIMm9HVUl4a3dsWFVNVUU1RU1sck9xem5jSkN4NGtCYVV6NllfSUo3Z3RwdElJRXdZUzVXYUdBd1lWNk12N0JRRTAzVXRUOFB0X2JYM19Qem14Zk1BZm55ZXkyOFp3aEEwSWU2S1VJaXJtR0w0SjFHU21FQW9leEExYUUzWjdrMjhyWGRkN1dkSGNZSXhoUVJL?oc=5",
+        "source": "Retail TouchPoints",
+        "published": "2026-12-14T12:55:45.000Z",
+        "image": "",
+        "summary": "Apparel Retail Is Evolving Fast. Here’s How Marketers Can Keep Up. Retail TouchPoints"
+      },
+      {
+        "title": "Top 10 Best eCommerce Companies in Ukraine (2025–2026)",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkd2FHZUVUTjVEd25RdFNHb2doMkFSOUlFdDdYd1NmZ0M4bVgzWUtNN2p4RWNtOUc4dlE0LXpjTFMtMGh2UGVrRTZKZGNPX21USDRBV3hMWGNCWnRubC1FbTVkMnJHLUFIVE9oUGloQzNJWmc?oc=5",
+        "source": "ClickPost",
+        "published": "2026-12-11T08:00:00.000Z",
+        "image": "",
+        "summary": "Top 10 Best eCommerce Companies in Ukraine (2025–2026) ClickPost"
+      },
+      {
+        "title": "50 Best Shopify Stores To Inspire Your Own (2027)",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zWFNaSlZpcDdzV1JxbkFXTk9sYk1rdkJVcmt0cnJFQmZ0cDhQNnJ1Z1kyU01XMXJNWWgtMkoxMlMtNFEyanNmRFpzdEZqZXlmbHpSZFlGaEZYUQ?oc=5",
+        "source": "Shopify",
+        "published": "2026-12-10T08:00:00.000Z",
+        "image": "",
+        "summary": "50 Best Shopify Stores To Inspire Your Own (2027) Shopify"
+      },
+      {
+        "title": "Holiday Returns Statistics 2026: National Returns Day & Trends",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUYTF2M1FOS2FHU0xZOTJYOUZvM29ZQnpva0R5UjhNdTMxZXhiNVBOMFVPTk5pQ3dCYkpQT3dpWm42eHhfend6OVlmWVRhM2hjNDhYS1NBMXBJbFV0QnRXTW1JUHh1dmd4ay1jdkhDdw?oc=5",
+        "source": "ClickPost",
+        "published": "2026-12-10T08:00:00.000Z",
+        "image": "",
+        "summary": "Holiday Returns Statistics 2026: National Returns Day & Trends ClickPost"
+      },
+      {
+        "title": "How To Start a Pet Business: 14 Creative Ideas for 2027",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNOVlERGZ3Qi1hNGJkbUJtQXJ5VnBtOVNoanFrdlhhMG1YZnJrNnEyQ09zazVINDJtSGxOUmFtQ00xNURybU40YWxzNlJEbEtkc255cldlRQ?oc=5",
+        "source": "Shopify",
+        "published": "2026-12-09T08:00:00.000Z",
+        "image": "",
+        "summary": "How To Start a Pet Business: 14 Creative Ideas for 2027 Shopify"
+      },
+      {
+        "title": "Black Friday is now Black November",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSExNNVEyX2RqYnhROGJSUF9WNkJNaDZpWkFLWGRQQ0FIVzhFUFk2S1lzcnMzWnAxUWNNbUo3dVAxY3VXWUE3RDJTSEt4Zng2S0RsWmpwWXc0NHNxT20zZy1UWmdJU2ZUUzhmamtlN29RdHQ2NjBhcW0tY1JFYU5TYjVvLV9sSnJfUXRv?oc=5",
+        "source": "The Media Online",
+        "published": "2026-12-09T04:45:05.000Z",
+        "image": "",
+        "summary": "Black Friday is now Black November The Media Online"
+      }
+    ],
+    "fabric": [
+      {
+        "title": "Brunello Cucinelli and Mytheresa Launch Their Fourth Exclusive Winter Capsule With an Alpine Takeover in Verbier",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYThBY3NzMHptX0RBSVdJeG5iWk13OFFBdU52XzhpVlJGeG9zS3hsd25jajByOVc2S3pxaWZzaHhENXYyV3REVXh1bFJVcVRKalJFbXdxMEhRREZxaTRYLUg3ZHNEMFlVLUpia3djY19lNFhNTng1SGFSREM5YnVsQUJNQ0Z5N2s?oc=5",
+        "source": "Haute Living",
+        "published": "2026-12-18T20:43:20.000Z",
+        "image": "",
+        "summary": "Brunello Cucinelli and Mytheresa Launch Their Fourth Exclusive Winter Capsule With an Alpine Takeover in Verbier Haute Living"
+      },
+      {
+        "title": "The 16 Best New Menswear Items to Buy This Week",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91Z2ZLNW82V3hZZGd6YldLamM3SWoxaXNRYmxWSFI1bTQ5MjhSeTJvZXdtelpJRGQxWkEtYTdVQU9mdnNTNGFKcXZvQUktNTFCd01zY00zVHR6bkthcnh2OS0tWmtkaFpsSm1FWUJEOFhidVpDdmhPeEZ3?oc=5",
+        "source": "GQ",
+        "published": "2026-12-18T19:41:58.000Z",
+        "image": "",
+        "summary": "The 16 Best New Menswear Items to Buy This Week GQ"
+      },
+      {
+        "title": "10 Stylish Winter Gloves Every Well-Dressed Man Should Consider",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0ZkZBdUh2dVJJUjFZQUU5ZjJoV1FHRXJzUUNQRVRNWG1GUlJjQjYtVkw5QXE1STdzLWNLQjRXOWdPSngtZF9nWUZnRzZZVlBHWXpsSTVlQnk3a01QTEE?oc=5",
+        "source": "Style Rave",
+        "published": "2026-12-18T19:22:11.000Z",
+        "image": "",
+        "summary": "10 Stylish Winter Gloves Every Well-Dressed Man Should Consider Style Rave"
+      },
+      {
+        "title": "New shop opens in Festival Place with freshly brewed coffee for browsing customers",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMzJZQ2dEUHB3d3ljMHI0dm1aaVUyMGFJY3Y4TUFIWDlqOVhmWXVhVGRpOC1QUjFpUEo1NDlQMWVnRTgxc09KenRrX05WQUk5eXNxSUNGNnhrdVFFTmtTZDcxMU5RWHdYVW1QOVZMaTBuOWUyQUdmMV9WVzBwZ19jYXBxTjJXY1hFNUx6Q3NqNml2QTlkNUVMT1ZPNHdoeWZGdHpCSDVuNHpNV19pbnc?oc=5",
+        "source": "Basingstoke Gazette",
+        "published": "2026-12-18T17:00:00.000Z",
+        "image": "",
+        "summary": "New shop opens in Festival Place with freshly brewed coffee for browsing customers Basingstoke Gazette"
+      },
+      {
+        "title": "British fashion brand stocked in Next collapses into administration - started 2018",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdDlHTVJ2dGNQaUhmWk5ZbjU0eXJiN1d4MzcwMEdoclpELVE0Q1o3QUVHdXQ5cXJFd0lYNy12aG5iTTNjcmlGaHBTeFNiT0dDcWFpM09jV3Blam5rN0dmalVjOG5VMkZtRWZtLWsyVVJLX180akhIWXlXX3JSR0JheTJTeTlJa1k?oc=5",
+        "source": "AOL.co.uk",
+        "published": "2026-12-18T14:14:10.000Z",
+        "image": "",
+        "summary": "British fashion brand stocked in Next collapses into administration - started 2018 AOL.co.uk"
+      },
+      {
+        "title": "M&S Opens third store at Pacific Mall, Jaipur, Strengthening its presence in North India",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYUIxU3g3V1VLRGZ3UUhuTkpQQ1A1ZkFtZ1l4cmV3S19mY203SGpydXNTNm9mRFJGWkd2UUxtTC1CZWVEWUZLRDB1LXFXcjl1bDFHdUFUbndsU2RFWE9SUHhrYk9IRklnTFZMdW1NWjU2ZTl2LXBDZjlZMmdQbjZ5M0dnLUlpdUpJS2ZiSWExLWx3V21KRHB1X2pELXBMb1FmU0MxMmIxOC1KdU1sWm12cHpTdUhLTWUxNFlzMDRpVGM1Y3hCYjUtX19UYkc3TW1RWWF2Znln?oc=5",
+        "source": "ANI News",
+        "published": "2026-12-18T12:29:07.000Z",
+        "image": "",
+        "summary": "M&S Opens third store at Pacific Mall, Jaipur, Strengthening its presence in North India ANI News"
+      },
+      {
+        "title": "bugatti menswear fall/winter 2027/28: Generous silhouettes and Italian craftsmanship",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcDNRU3M4UHNKbFpOUWRjYWFsZHJWdEJ2bGQ2aG5nc3FLTFk0bjlzcExFZUp0Wk5UY1NBQVMzczFOUHB6TC1rWE9PLWxTOWI0RU1yRjlueFVVaXc0M2xpWFRCdzk0OTdMNVRaYTJ2T2FNMXlfZzFkWG5SMjU5dHdNQV9XTUExaUhmM0k3X2JpUmdmR3VPUm5nNkNyRkdzbGpYX01OZkc5RXV0eUJkQXJpczZua3J2X0FuV3QzUW16M0taZlNUdVdfellyS1dZNnhK?oc=5",
+        "source": "FashionUnited UK",
+        "published": "2026-12-18T11:00:39.000Z",
+        "image": "",
+        "summary": "bugatti menswear fall/winter 2027/28: Generous silhouettes and Italian craftsmanship FashionUnited UK"
+      },
+      {
+        "title": "Walmart is selling $45 cashmere sweaters, and they make the perfect last-minute holiday gift",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQcjRjQzZkSVlwRkROcFVQVG5jU3ZMcTNvZWl1aS1BN3V3dXdTbnJYRE8zRXA3N0diWXJjNlllcjdYN1pCeUVGbUM5bGRtWTd1SmxySEdxYjRfTFhxMHdDQnUzOWF4YmpEWUdfek9MV1dQLUZUcDBVSjFFWU13LW1EVzJKcU1rYlphM1U3bTRneFZkMVRmbzJPU01ENVhQS1Z2cU05bTFMdXE0YnA4NUpZZmtrUVN4b2R3ZEJxVVVhOU9fNmVxWHVIVDJsbzVUcGVmZ0ltSmJ6eHd2Q0Rtc3Z3U1hqdGRBQWhUdVpJ?oc=5",
+        "source": "Yahoo",
+        "published": "2026-12-17T19:02:54.000Z",
+        "image": "",
+        "summary": "Walmart is selling $45 cashmere sweaters, and they make the perfect last-minute holiday gift Yahoo"
+      },
+      {
+        "title": "Columbia's $36 Button-Up Shirt Combines Stretchy Cotton With a Classic Fit for Optimal Comfort",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaGM0VDg3U2g5bk5SUk8zcjV1eDRyWmotVnd0S0c1UTl2UVdMSF9KZG56UHZvWlA3X0I2bFdZeE5jTEJnSnJnUG1BQ1BKTEVQbHcycFkwYWx0Vjd3UG9uY1FYdVNXeU9FXzZjN1dBS1dKTzVRRVRGWk5vVnR2b1k3RUwzNXB1RGxkQmJZNU5EMnlDM28yZXc?oc=5",
+        "source": "Men's Journal",
+        "published": "2026-12-17T18:45:00.000Z",
+        "image": "",
+        "summary": "Columbia's $36 Button-Up Shirt Combines Stretchy Cotton With a Classic Fit for Optimal Comfort Men's Journal"
+      }
+    ],
+    "colour": [
+      {
+        "title": "Cornflower blue is already trending as the colour of 2027 – M&S' £15 easy-to-wear knit nails the look",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcFVONndFSlJjZHpPQmVDWDFRUW1DcGtkZHlWWUdqRkktWWt2V095YUFJMTBHaHFrWV9mU2N2SmNYS1VmOFNMTUgxYXdpRjU0amw4NDM1cDV2ZmNZdVZaczZPSGttUWk3OFMxYWFqWlBvTEtnZXdnSElQSzJSMzBrN3A4MkxJNVNT?oc=5",
+        "source": "Yahoo Life UK",
+        "published": "2026-12-18T13:31:00.000Z",
+        "image": "",
+        "summary": "Cornflower blue is already trending as the colour of 2027 – M&S' £15 easy-to-wear knit nails the look Yahoo Life UK"
+      },
+      {
+        "title": "Interior Design Trends 2027: Colours, Dark Wood & Pattern",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IM0RiTmtmWklwZFhhU18wZXFIaEhZS1hvaWdrblpqWHFDdXVZWHBZa0pGV3hBLTlsT21kMnROT2JtWkxoSW5hZkliOGwxNEs4cjhXUVU3NEVJc0hab2hldncydVBJZnNUeWVHa1FGY2g?oc=5",
+        "source": "Time & Leisure",
+        "published": "2026-12-18T13:03:05.000Z",
+        "image": "",
+        "summary": "Interior Design Trends 2027: Colours, Dark Wood & Pattern Time & Leisure"
+      },
+      {
+        "title": "I asked experts how to use Pantone’s Aqua Splash at home",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFhsOFBZcE91Z1c2ZmlEdGMzaHZYamdtbGVrSWpmTkZoU01yRXlYdUMwdGRoS2ljUUVGZ2lXZlRqNm0yS19LdERyVmRLckFyNGU3d3FfSGczZUJXOG5rUlkxUm95dnp5OXdmRGF6VkFmS1dfYUlHZzRmOE1CZmdwNEtBTF8?oc=5",
+        "source": "Ideal Home",
+        "published": "2026-12-18T12:00:00.000Z",
+        "image": "",
+        "summary": "I asked experts how to use Pantone’s Aqua Splash at home Ideal Home"
+      },
+      {
+        "title": "bugatti menswear fall/winter 2027/28: Generous silhouettes and Italian craftsmanship",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMkt4QUZ0eGFsMm90eXlLSHl3d0FoNUphZGkxV0UxQnl0cnFyNVFncGpFRXBTU3Nmb3dLRTRjOW1tOWlWd3gzZWw1TkdIUTRHRG5BdGFvV2dma3BWNTJSUXZaZHlwUDMyRW1HZ3Z2Z3ltNzFUV2lFX0d2NXhLbEZZdTBidWpfNEVQSDh0ajkxNFBjS2dWNlRRLVR2cDhEM0JCeGFEYjZaYzRoM29wcU9WMW5MZVB6YjVpTU5FT3lZaTlqZUQ4THc5VjVEZ2w0a2hMVHc?oc=5",
+        "source": "FashionUnited",
+        "published": "2026-12-18T11:00:39.000Z",
+        "image": "",
+        "summary": "bugatti menswear fall/winter 2027/28: Generous silhouettes and Italian craftsmanship FashionUnited"
+      },
+      {
+        "title": "Pantone's Aqua Splash reflects fluidity & renewal for 2027",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbmtxVU1hT3gxMVhiQ2pmWk0tSUZkb21vRV9pc1lCOUZfckxlU2dNb2llQjdsRFppU1BqeG9lRWlXWUxHVEdsSExPRnNOcW5VNi1oMDJqVktrSlhoVEdNZFU2c0ZvdVpKUDZnT1BzTVNETVNidlNDWnEtMXdxTmNtd0xWNWtoNFJPY0xmaDVGTzd4U0RoMkpEQl9hUHhmSG9vOTc1V1ZfbXhoNkxoWFJwZ0NRYzE3ZWp3RWZJb1VGR0tQSTZ1YWc?oc=5",
+        "source": "Fibre2Fashion",
+        "published": "2026-12-18T09:20:41.000Z",
+        "image": "",
+        "summary": "Pantone's Aqua Splash reflects fluidity & renewal for 2027 Fibre2Fashion"
+      },
+      {
+        "title": "Aqua Splash Is Pantone's Colour of the Year. Here's How to Make the Rest of the Blue Palette Your Own",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR21XbkZYak9JOXg4S3pzb1N2UEJlZ29WSHY1anhaMUNiT2pRSHN3UzRzcWZ0ZWd1Y3RKQnBnX3JndmpYVU4zdU1iMlZIS3dIbWllQi1sa0xDUDFjd2xiOEpIM1Y0VEdSUnFkQWp6bk1ObXBOYTZocmtLeWV2WWszbEZn?oc=5",
+        "source": "Vogue Arabia",
+        "published": "2026-12-18T05:54:58.000Z",
+        "image": "",
+        "summary": "Aqua Splash Is Pantone's Colour of the Year. Here's How to Make the Rest of the Blue Palette Your Own Vogue Arabia"
+      },
+      {
+        "title": "Nora Fatehi's Powder-Blue Bodycon Dress Is All Things Chic! Actress Serves a Masterclass in Effortless Glamour",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV2dJYnYzRW52b0RZTjZnMkp3NDNDT1EwcDRyY1lPMEVSYjVOcWxZOUlrSEpta2hUNzRobEllaUljaVRVZGIxVnI2ZnVWcExlV1hoUktaRm16WVBKdDV1R1lieFRVRDZGazNuOWZ6X1dKblFwMDVISVk1ZElBdkIzODJNcmgtX1ItMVpZUUN4enFQeXVLYTJNa0htWGs4cjRHckxSNlZKUWJHOF94Z29SdkRnTHQwdXNVY21vS3czOFZrSDJjUVo2UDVfOFVTY3dQRDAtbnlRZXcybkFX?oc=5",
+        "source": "IIFA",
+        "published": "2026-12-17T19:34:39.000Z",
+        "image": "",
+        "summary": "Nora Fatehi's Powder-Blue Bodycon Dress Is All Things Chic! Actress Serves a Masterclass in Effortless Glamour IIFA"
+      },
+      {
+        "title": "20 Zara Larsson looks that made us fall in love with Y2K all over again",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB5bE1DZXpRd18xVVJHTXFmR3lONTVwUy15aTctaUZMQk1KYVY3ZUc2WFlEV2dYTWstYVBIQ1dJS2NKc0pUU3FTc1NZQ2YwQXpSMVpVSDVnNmY4WU84SUdnNWpUTHU?oc=5",
+        "source": "Vogue Adria",
+        "published": "2026-12-16T19:00:58.000Z",
+        "image": "",
+        "summary": "20 Zara Larsson looks that made us fall in love with Y2K all over again Vogue Adria"
+      },
+      {
+        "title": "Goodbye to neutral tones: Pantone names Aqua Splash its Colour of the Year 2027 and here’s what it means",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX0N1d1cwV2RWR1dpRnVWUm16QS1LcVNsaTVIQ1dESTYtWjktRG02ci1EMXJyWUNKYURFcVRXa2RyaVBmVExUVjQtb2pwdXI5bkZycjZBMS12REFDc2dwUVRpdDlQLXpCT2JMSGlVc215cWswTlBvMzlFX28tdGZZSXZDWHkwNHB6Um1fOV9QWVMzblA4Z2RMNGpnV2hRT0JaZ0hVUVoyU0hXd3lyNlA3OHV6MFNJT1FOcm1kRFJYYXZmUQ?oc=5",
+        "source": "Xmag UK",
+        "published": "2026-12-16T18:01:56.000Z",
+        "image": "",
+        "summary": "Goodbye to neutral tones: Pantone names Aqua Splash its Colour of the Year 2027 and here’s what it means Xmag UK"
+      }
+    ],
+    "customer": [
+      {
+        "title": "Survey finds 28 percent of Britons plan to buy themselves Christmas gifts",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSVRzamhFVEd2SVVMUU00MXZHb0w3ZjlFZE9XOEhhMzl6TWdabXRkSzFaeGY2YzVaVnJCc1JZai0xU2E3cnFWQTI2REJpRU5QTV9jWTRFemdyWG1QWlZaTHNLeHctd2M0SzVPLXFNaC1sZFl2QV8waThqN0phUXc5eHVmOTk1R1RzZE4takpVQ1dkOTVPWFNYcFRyaHU?oc=5",
+        "source": "Ticker News",
+        "published": "2026-12-17T13:14:39.000Z",
+        "image": "",
+        "summary": "Survey finds 28 percent of Britons plan to buy themselves Christmas gifts Ticker News"
+      },
+      {
+        "title": "Chinese Handbag Brands Are Attracting 'Luxury Orphans' as European Designer Bags Become Too Expensive",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPamF5TW1tNW1QR0ttQ1hqTExGUFlOeUp1TE9DaFV1MEh4SVExdVg4UFd5ZEdBUjNCVFA4bXlScnF6NXpoYXRWSk9WRXZNbUJMOEk2d2hXc29RdkJNOWhxSkthN1FyMVg3MVNFLXAwUHVMZHF3YnRGMXg1M1ZWZU14WHpteEYydUVNemdVX2NidXhkdDI5aEVN?oc=5",
+        "source": "Fashion Times UK",
+        "published": "2026-12-16T10:31:05.000Z",
+        "image": "",
+        "summary": "Chinese Handbag Brands Are Attracting 'Luxury Orphans' as European Designer Bags Become Too Expensive Fashion Times UK"
+      },
+      {
+        "title": "AI, Gen Z, and “Little Luxuries”: McKinsey Predicts the Future of Fashion",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lckpjcTlSR3NGbVFLYkVHNUYyb1pSWFMyUkNjZ21tUm85eWl0WE43MmZRM01JY1lBb2s0Q0l5RGVhdzY2cklOYjJIQXY?oc=5",
+        "source": "NEWS.am Style",
+        "published": "2026-12-11T19:01:39.000Z",
+        "image": "",
+        "summary": "AI, Gen Z, and “Little Luxuries”: McKinsey Predicts the Future of Fashion NEWS.am Style"
+      },
+      {
+        "title": "Why Gen Z Is Choosing Vintage and Thrifted Fashion Over New Luxury Clothes",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUDZ2SC13R3NHN1l3aWZBT0xKandCSmNwbXpsNk5WWTFjcDRYMDVYcnI4Tk9vVmdHZERMX2V0MlRvSDA1VlFib2lCZmtJZFVTaUl1UERWN2lycnZ1b2U3dm5TS0FaU0VWcWhDT3RvbEJwSXY3cUg2d0NjZkc2YXJjNVFaeFM?oc=5",
+        "source": "Fashion Times UK",
+        "published": "2026-12-10T13:06:36.000Z",
+        "image": "",
+        "summary": "Why Gen Z Is Choosing Vintage and Thrifted Fashion Over New Luxury Clothes Fashion Times UK"
+      },
+      {
+        "title": "Slower growth in fashion in 2027 as consumer habits shift",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQm1UdFFDSHVJbGFvMlViSlU3enA0NTNhN0kyeHpsNEpwSm0zT2NhQWV4LUhHMG52N2p1UGFpWjFLZjhkNjB2QzFwN2RBSlNDSk1vaGtjSXVWZmhrSFBZUDBMUV8xN1ZvRFZTaEhBcThDcDV6cEJLSjF2T2tMc1V5RExZcHBDOHEtdHZkYTZTcWZ5YmN5WFlIcm1n0gGfAUFVX3lxTE5QdEI3TmNqMGp3ZURidFFfRkk4cG5TclBPME94YkpwTktEMXJmRzNmYmVib096NkhQTHlvS1ZobURmaGctQjhiczRoMTJhcE1UODRoTmV6bDU5WUVtc3NTVDNhaVBQNUktdklscmZ3VVZ4SE9VTnh4UVVfeF9lU0YxYjFjMEF2QmdnNHBuWDA1cjBVaVlhZlhRTU1MSV9Ucw?oc=5",
+        "source": "Consulting.us",
+        "published": "2026-12-09T16:57:55.000Z",
+        "image": "",
+        "summary": "Slower growth in fashion in 2027 as consumer habits shift Consulting.us"
+      },
+      {
+        "title": "Menswear Market Size, Share, Trends & Forecast to 2035",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OcEcxd2pTbVczcTNBNmRVc0ZIOVhlNnF2NnJiaUtDTkxSS2xUWXlGbTVwWjZLSnlrVWp6aDIyX3VaQl9YODZsOWUyQWFDcXVzUzMycw?oc=5",
+        "source": "IMARC Group",
+        "published": "2026-12-09T08:00:00.000Z",
+        "image": "",
+        "summary": "Menswear Market Size, Share, Trends & Forecast to 2035 IMARC Group"
+      }
+    ],
     "drops": [
       {
-        "title": "Nike Gives the Air Max 95 a Heart Transplant",
-        "url": "https://hypebeast.com/2026/12/nike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts",
-        "source": "Hypebeast",
-        "published": "2026-12-18T16:15:46.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fnike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts-000.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Summary Embossed hearts take the place of the Air Max 95’s signature wavy panelsBoth women’s colorways landed at BILLY’S ENT in Japan on December 18 Name: Nike Air Max 95 Big Bubbl"
+        "title": "Why Fake a Supreme x Gucci Collab? We Asked the Guy Who Did It",
+        "url": "https://www.highsnobiety.com/p/supreme-gucci-fake/",
+        "source": "Highsnobiety",
+        "published": "2026-12-19T00:19:49.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1797621686-gucci-preme-stickers.jpg",
+        "summary": "Gucci x Supreme was too good to be true. But the hype was real, and we spoke with Martin Uhrecky, the artist who brought the hoax \"to life.\""
       },
       {
-        "title": "adidas Originals and Avirex Sign Off With a Luxury Leather Finale",
-        "url": "https://hypebeast.com/2026/12/adidas-original-avirex-final-collaboration-release-info",
-        "source": "Hypebeast",
-        "published": "2026-12-18T09:31:25.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fadidas-original-x-avirex-final-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Summary adidas Originals and Avirex end their partnership with a final capsule.It pairs a $1,500 USD Italian leather jacket with a $140 USD BW Army sneaker.Both launch December 18 "
+        "title": "Nike's St. Patrick's Day 2027 Sneakers Arrive With a Lucky Premise",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GMldWTVhSc2RhQzV6MU10VXlYZzdFdkhobXhnM3FUb183VmhsYUJtX1JaNWpWMWRFM1phTnlwUGRPVnFaVEY2cDZ0U1NUWVFNVnRVX2tuTHE0QjF2MjdiaUgtT2tEbGIzNVpkTVo1RmRhQXgt?oc=5",
+        "source": "KicksUnderCost",
+        "published": "2026-12-19T00:04:22.000Z",
+        "image": "",
+        "summary": "Nike's St. Patrick's Day 2027 Sneakers Arrive With a Lucky Premise KicksUnderCost"
       },
       {
-        "title": "Hartcopy and adidas Flip the Script on the Hyperboost Run With an Inverted Polka Dot Pack",
-        "url": "https://hypebeast.com/2026/12/hartcopy-adidas-hyperboost-run-collaboration-release-info",
-        "source": "Hypebeast",
-        "published": "2026-12-18T09:15:45.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fhartcopy-x-adidas-hyperboost-run-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Name: Hartcopy x adidas Hyperboost RunColorway: Red/White PolkaSKU: TBCMSRP: $180 USDRelease Date: Available nowWhere to Buy: Hartcopy StoreHartcopy and adidas have reunited for a "
+        "title": "A Beautiful Brown Nike Air Max Ready for War",
+        "url": "https://www.highsnobiety.com/p/nike-air-max-plus-cordura-baroque-brown/",
+        "source": "Highsnobiety",
+        "published": "2026-12-18T21:58:02.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1797615018-nike-air-max-plus-cordura-baroque-brown-0.jpg",
+        "summary": "Nike's Cordura chronicles continues in 2027 with the release of the Air Max Plus Cordura \"Baroque Brown\" sneaker."
       },
       {
-        "title": "First Look at the Nike Kobe 10 Flyknit Elite Protro \"Year of the Goat\"",
-        "url": "https://hypebeast.com/2026/12/nike-kobe-10-flyknit-elite-protro-year-of-the-goat-iu7420-100-first-look-release-info",
-        "source": "Hypebeast",
-        "published": "2026-12-18T08:35:38.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F16%2Fnike-kobe-10-flyknit-elite-protro-year-of-the-goat-iu7420-100-first-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Summary Nike is celebrating Chinese New Year with the upcoming release of the Kobe 10 Flyknit Elite Protro \"Year of the Goat\"Dressed in white, red, and gold, the sneaker features c"
+        "title": "adidas’ Slim Suede Mary Jane Is Fine Like Wine",
+        "url": "https://www.highsnobiety.com/p/adidas-tokyo-mj-noble-maroon/",
+        "source": "Highsnobiety",
+        "published": "2026-12-18T21:55:33.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1797613910-adidas-tokyo-mj-noble-maroon-0.jpg",
+        "summary": "adidas releases a new \"Noble Maroon\" Tokyo MJ, which marries rich wine-level flavor with the model's signature balletcore energy."
       },
       {
-        "title": "Casio EDIFICE and Honda TYPE R Shift Into High Gear With the ECB-2300HTR \"Black Edition",
-        "url": "https://hypebeast.com/2026/12/casio-edifice-x-honda-type-r-black-edition-ecb-2300htr-info",
-        "source": "Hypebeast",
-        "published": "2026-12-18T08:28:06.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fcasio-edifice-x-honda-type-r-black-edition-ecb-2300htr-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Summary Casio EDIFICE and Honda TYPE R reunite for the ECB-2300HTR Black Edition watch.It features Championship White paint, a sculpted Red Badge, and twelve engraved bezel codes.T"
+        "title": "Nike’s Dunk-ish Skate Shoe Ends the Year on a Creamy Note",
+        "url": "https://www.highsnobiety.com/p/nike-sb-code-58-cream-ii/",
+        "source": "Highsnobiety",
+        "published": "2026-12-18T21:53:00.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1797614099-nike-sb-code-58-cream-ii-0.jpg",
+        "summary": "Nike SB's Code 58 \"Cream II\" is a clean & creamy take on the Dunk-coded skate model."
       },
       {
-        "title": "The PSG x Air Jordan 5 \"Off-White\" Wears Its Age on the Midsole",
-        "url": "https://hypebeast.com/2026/12/psg-paris-saint-germain-air-jordan-5-off-white-obsidian-ju4907-100-release-info",
-        "source": "Hypebeast",
-        "published": "2026-12-18T08:02:41.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fft-PSG-paris-saint-germain-Air-Jordan-5-Off-White-Obsidian-JU4907-100-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Name: PSG x Air Jordan 5 “Off White/Obsidian”Colorway: Off White/Obsidian-Sail-Deep Royal BlueSKU: JU4907-100MSRP: $215 USDRelease Date: January 16, 2027Where to Buy: NikeParis Sai"
+        "title": "Nike’s Best-Looking Trail Sneaker-Boot Just Hit Goat Status",
+        "url": "https://www.highsnobiety.com/p/nike-acg-zegama-hike-year-of-the-goat/",
+        "source": "Highsnobiety",
+        "published": "2026-12-18T21:50:39.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1797614260-nike-acg-zegama-hike-year-of-the-goat-0.jpg",
+        "summary": "The Nike ACG Zegama Hike sneaker gets its own \"Year of the Goat\" spin, resulting in easily the most beautiful versions yet."
       },
       {
-        "title": "The Supreme x Dyson V12 Detect Vacuum Cleans Up in More Ways Than One",
-        "url": "https://hypebeast.com/2026/12/supreme-dyson-v12-detect-vacuum-release-info",
-        "source": "Hypebeast",
-        "published": "2026-12-18T07:56:11.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fsupreme-dyson-v12-detect-vacuum-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Summary Supreme and Dyson have teamed up on a red V12 Detect Vacuum made exclusively for the New York labelThe cordless machine turns into a handheld, offers three cleaning modes a"
+        "title": "adidas’ Springy Mary Janes Might Be the Freakiest Ballet Sneakers Yet",
+        "url": "https://www.highsnobiety.com/p/adidas-springblade-mary-jane/",
+        "source": "Highsnobiety",
+        "published": "2026-12-18T21:48:47.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1797613761-adidas-springblade-mary-jane-0.jpg",
+        "summary": "adidas debuts the Springblade Mary Jane, reworking its bladed running shoe into an otherworldly balletcore model."
       },
       {
-        "title": "Jordan Brand Brings Back the Air Jordan 7 OG \"Playoffs\" for Its 35th Anniversary",
-        "url": "https://hypebeast.com/2026/12/air-jordan-7-og-playoffs-jj5628-001-first-look-release-info",
-        "source": "Hypebeast",
-        "published": "2026-12-18T07:54:08.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fair-jordan-7-og-playoffs-jj5628-001-first-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Summary Jordan Brand is bringing back the Air Jordan 7 OG \"Playoffs\" in 2027 to celebrate the silhouette’s 35th anniversaryMore faithful to the 1992 original than the 2002 and 2012"
+        "title": "Elijah Wood Returns To Middle-earth For Kith’s The Lord of the Rings Collection",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPamd4X29wN2xrR0FSalJQZVdiSXZFWHgtdzNTa2xxNWdlTi1YeHd0QVA2MEVOaHlVUVdPOHZjYllqa1RkeWp4NmN6VllrWjByVnhIRjUzQXAtb1l5bnh3Y3VCcmY0WGxLazM1Zkp1dlVPMmpSSzhmS09PQ3hucDJmLUNzTWpsaUlI?oc=5",
+        "source": "Sneaker Bar Detroit",
+        "published": "2026-12-18T19:56:54.000Z",
+        "image": "",
+        "summary": "Elijah Wood Returns To Middle-earth For Kith’s The Lord of the Rings Collection Sneaker Bar Detroit"
       },
       {
-        "title": "The Air Jordan 4 \"Spotlight\" Suits Up in Black Croc and Metallic Silver",
-        "url": "https://hypebeast.com/2026/12/air-jordan-4-retro-spotlight-hv0823-002-release-info",
-        "source": "Hypebeast",
-        "published": "2026-12-18T07:42:12.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2FAir-Jordan-4-Retro-Spotlight-HV0823-002-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Name: Air Jordan 4 Retro “Spotlight”Colorway: Black/Metallic Silver-Metallic Silver-BlackSKU: HV0823-002MSRP: $220 USDRelease Date: January 15, 2027Where to Buy: NikeJordan Brand i"
+        "title": "Drake Takes Nike's Underrated Air Max to the Desert",
+        "url": "https://www.highsnobiety.com/p/nocta-nike-air-max-bw-dusty-cactus/",
+        "source": "Highsnobiety",
+        "published": "2026-12-18T15:44:54.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1797588769-drake-nike-air-max-hed.jpg",
+        "summary": "Handing the sleeper classic its loudest modern stage yet, Drake’s sub-label drops the NOCTA x Nike Air Max BW Dusty Cactus."
       }
     ],
     "trends": [
+      {
+        "title": "The Beginner’s Guide to Retinol for Men, According to the Experts",
+        "url": "https://www.esquire.com/style/grooming/a74747078/retinol-for-men-expert-advice/",
+        "source": "Esquire",
+        "published": "2026-12-18T23:29:39.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/6b3b5e0c-921b-4f25-8f58-56b134cfe53d.jpg",
+        "summary": "Scared of retinol? You’re not alone. A dermatologist and a skincare scientist explain how to get started."
+      },
       {
         "title": "The 16 Best New Menswear Items to Buy This Week",
         "url": "https://www.gq.com/gallery/best-new-menswear-to-buy-this-week-12-18-26",
@@ -119,6 +784,14 @@
         "summary": "There's a reason why every fella on your fall moodboard swears by one—and you don't need to be Brando incarnate to pull off a Perfecto of your own."
       },
       {
+        "title": "Sock Talk: How A Most-Dreaded Gift Became Men's Favorite Accessory",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ONVp0ZFNCbzBsS1pVdDBwa3hsdkRtUWFPZVZnbXhtLTA1OUJSWDVaMUtIMVFQLXk0TWdGNWhrUjBxTjlhcC1PSGZsVjMzQkJnRl9rX2p2NXA1X2k4NnlBV1JxT0NUc0RxUnZCMVp3ODZidHFsUzNvZw?oc=5",
+        "source": "Highsnobiety",
+        "published": "2026-12-18T11:55:02.000Z",
+        "image": "",
+        "summary": "Sock Talk: How A Most-Dreaded Gift Became Men's Favorite Accessory Highsnobiety"
+      },
+      {
         "title": "Where Did Jason Momoa Get a Carhartt Birkin?",
         "url": "https://www.gq.com/story/jason-momoa-carhartt-birkin-bag",
         "source": "GQ",
@@ -141,22 +814,6 @@
         "published": "2026-12-17T19:53:17.000Z",
         "image": "https://media.gq.com/photos/6b2425909eb1cdbe37d6142d/master/pass/beanies%20scr%20v3.png",
         "summary": "30 standout knit caps to keep the chill at bay this season."
-      },
-      {
-        "title": "St. John Is Making Menswear Now, Courtesy of Humberto Leon",
-        "url": "https://www.gq.com/story/st-john-unisex-menswear-humberto-leon-interview-exclusive",
-        "source": "GQ",
-        "published": "2026-12-17T15:00:00.000Z",
-        "image": "https://media.gq.com/photos/6b23ebc3aff4166d95642add/master/pass/stjohn06.jpg",
-        "summary": "The classic American womenswear label announces the first unisex collection in its 64-year history. “It’s exciting for the brand to offer goods for a new clientele,” says Leon, the"
-      },
-      {
-        "title": "Bradley Whitford Is Still Doing Things That Scare the Sh*t out of Him",
-        "url": "https://www.esquire.com/entertainment/a74696920/bradley-whitford-a-few-good-men-interview/",
-        "source": "Esquire",
-        "published": "2026-12-17T11:00:00.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/31892de7-faf5-4009-b427-b22b8300c497.jpeg",
-        "summary": "“It’s interesting because my career is not a movie-star career,” says the veteran actor, who is currently starring in A Few Good Men on Broadway. “It’s sort of a velvet-lunch-pail "
       }
     ],
     "design": [
