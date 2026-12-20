@@ -1,106 +1,122 @@
 {
-  "generatedAt": "2026-12-20T12:16:26.879Z",
+  "generatedAt": "2026-12-20T17:22:54.647Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "How severe is Iran’s energy crisis as winter sets in?",
-        "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T12:08:06.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b27a20cd10e-1797759500.jpg?resize=1920%2C1440",
-        "summary": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend."
-      },
-      {
-        "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
-        "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
-        "source": "The Guardian",
-        "published": "2026-12-20T12:00:37.000Z",
-        "image": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=edebd81e43469b8abaaf4b6af44f6274",
-        "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The new government is under siege by Netanyahu – Saturday’s rally is the fourth"
-      },
-      {
-        "title": "‘A pivotal time’: early 20th-century photographs offer glimpse of a vanished Britain",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
-        "source": "The Guardian",
-        "published": "2026-12-20T12:00:10.000Z",
-        "image": "https://i.guim.co.uk/img/media/e66d2f8affe77bf886ca0a5603ac571c7dc69960/1121_0_7051_5640/master/7051.jpg?width=140&quality=85&auto=format&fit=max&s=d77feab66441072429a316635d61af68",
-        "summary": "Janette Rosing amassed large collection that chronicles familiar townscapes before a wave of technological change The images are haunting and lovely: fishing harbours crammed with "
-      },
-      {
-        "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
-        "source": "The Guardian",
-        "published": "2026-12-20T12:00:10.000Z",
-        "image": "https://i.guim.co.uk/img/media/cc199185147afdd154fe78c7b6968f499bdf90f3/1451_0_4549_3642/master/4549.jpg?width=140&quality=85&auto=format&fit=max&s=39555ef738db6a7aca790967c2651b47",
-        "summary": "Group greenlights Xuewu Liu, who calls himself ‘an independent inventor’, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light t"
-      },
-      {
-        "title": "Proposed changes to how personality disorders are classified could change treatment options",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
-        "source": "The Guardian",
-        "published": "2026-12-20T12:00:09.000Z",
-        "image": "https://i.guim.co.uk/img/media/43600542990c7260c4fabe43eee57a025535f755/1920_0_5398_4320/master/5398.jpg?width=140&quality=85&auto=format&fit=max&s=b2ea55116a24c803051301d92b1d8345",
-        "summary": "Existing treatments for personality disorders primarily draw from research on borderline personality disorder Experts disagree on whether the proposed “dimensional model” of person"
-      },
-      {
-        "title": "How long can organisations keep my data, and should I be concerned?",
-        "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
-        "source": "The Guardian",
-        "published": "2026-12-20T12:00:05.000Z",
-        "image": "https://i.guim.co.uk/img/media/8e778142bf437286e67bac8f69c48015b7299da3/1530_851_5683_4548/master/5683.jpg?width=140&quality=85&auto=format&fit=max&s=efcf2061a3fb13d317704d1131c9f6aa",
-        "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs"
-      },
-      {
-        "title": "BREAKING: Former World Champion Announces Retirement; Reveals Date, But There's A Twist For Ex-WWE Star - Sportskeeda",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXo5VG0tWHpiUWZhNXljN0kzaXhhNS1WSUNUUmE5ZnNfWXBNOFBMaXpDWUh1NG1wdmR4RE1nal9OODNhdEI3SUNFR2dDVjUtVjdBeFZWeC1vNlBLZWFKT3l0RVdZYlVPbW9MUW04MnVjeDJqY002QS1RRjhUejZub0w3NjBvLThmTHFIM3FYVUVkUnB6UUF3Qllxd1U3bnpmdTl3RXdaRVk1ZkRCbnFJRW4zODBKZWJiUXUxVVJqTFhwaVRucnhaS0l6MzVEbFRkOGw0?oc=5",
-        "source": "Sportskeeda",
-        "published": "2026-12-20T11:50:00.000Z",
-        "image": "",
-        "summary": "BREAKING: Former World Champion Announces Retirement; Reveals Date, But There's A Twist For Ex-WWE Star Sportskeeda"
-      },
-      {
-        "title": "Jordan executes three men over deadly church shooting",
-        "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+        "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+        "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-20T11:32:25.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
-        "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade."
+        "published": "2026-12-20T17:12:28.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db4/live/870e45c0-fbe8-11f1-a108-ebdb8a0af33b.jpg",
+        "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife."
       },
       {
-        "title": "Jumanji: Open World Turns The Franchise Upside Down After Two Movies! - indiaherald.com",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0IybGo5ZmFBQUdUcGpPbWE4aFVGTXAyUWp3a1hWVVdfMmU1cVVtd1BVMzBWTEE3UzU3Zm16dDJuTHY3OUwzRXlYWUZ4ZDdmaS1SQXRCRjZmMTdseVpCNlgwaVEta2FmVW5GTmRfYmFXNkpwODVDMUJ1WlNpVlJiS182cDdZc2czaWwxYjFFSHpnZDBScExRYS13OWlhX0p1Vlh5TlVMWU0yMHJUdkV5dDlrcTZXcmpWN3o00gG7AUFVX3lxTFBDQjJsajlmYUFBR1Rwak9tYThoVUZNcDJRandrWFZVV18yZTVxVW13UFUzMFZMQTdTNTdmbXp0Mm5Mdjc5TDNFeVhZRnhkN2ZpLVJBdEJGNmYxN2x5WkI2WDBpUS1rYWZVbkZOZF9iYVc2SnA4NUMxQnVaU2lWUmJLXzZwN1lzZzNpbDFiMUVIemdkMFJwTFFhLXc5aWFfSnVWWHlOVUxZTTIwclR2RXl0OWtxNldyalY3ejQ?oc=5",
-        "source": "indiaherald.com",
-        "published": "2026-12-20T11:31:20.000Z",
+        "title": "Russia-Ukraine war spillover: Why ship attacks are surging in the Black Sea",
+        "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-20T16:46:28.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae63d00d524-1793473792.jpg?resize=1200%2C630",
+        "summary": "More than 170 attacks on commercial shipping have been reported in Black Sea and Sea of Azov since July."
+      },
+      {
+        "title": "Jordan executes nine convicted of ‘terrorist’ crimes",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jordan-executes-nine-convicted-of-terrorist-crimes?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-20T16:39:47.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797784692.jpg?resize=1920%2C1080&quality=80",
+        "summary": "Jordan has executed nine people convicted of terrorism-related crimes."
+      },
+      {
+        "title": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked - WSJ",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVkJUSnNqdzhvMnF6ZVpBMkdYRktYRlB6UmljN2xPcnkwcFhPSmRxM2tXWktJQkFVTVZ6WU80bTczVFVfR1B2eks4ZFZ0d2NNNEVuM0tRVjRSSjM5SjN0b1h4YlhjZXpOWVNlTy1iZm5FMjlJeXlBQTY4WkJUaEQ2NU8tQ1U4Ukk?oc=5",
+        "source": "WSJ",
+        "published": "2026-12-20T16:21:54.000Z",
         "image": "",
-        "summary": "Jumanji: Open World Turns The Franchise Upside Down After Two Movies! indiaherald.com"
+        "summary": "Putin Loves Trump’s Latest Peace Gambit—and Europe Is Spooked WSJ"
       },
       {
-        "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
-        "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
+        "title": "USA Luge goes into holiday break with 2 more World Cup medals, while Germans win 2 bobsled races - KVUE",
+        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQQVAwYUxJbTVCZHFLYk1RMjVwamZZSk9jZFV4WkE3TGR5QVZ2SWJYdG9UaG0tYl9hcUFoem5CZ29MMnJ3Q2g1WVlJWTFSUnlrQkV2RU9JeE83NXJpRF9KZWxsUUMwYmVDbUZfT0dYRmdXcWRhUjQ3bU00Z0VUcWJ5X0tiLUtRSFQyaFhweG1WTjlCUHhuOWEycW5GYjZKdDBfT3Zib09iQWZZczZxRGFyaTk1NG5GUWwwU1labW5QUU8teWQ1eGtycXVYdXNiNkI2VkRmdktrcUQ3M0YzVXF4cWc0WDMzZm5McGdPVTVZc2JuVURla3RxQTk3ekdIcUxIOW9wSjNndndRNkJ3cmZ2YjB6RTNVUHhSd2FPMTJB?oc=5",
+        "source": "KVUE",
+        "published": "2026-12-20T16:21:29.000Z",
+        "image": "",
+        "summary": "USA Luge goes into holiday break with 2 more World Cup medals, while Germans win 2 bobsled races KVUE"
+      },
+      {
+        "title": "Israeli attacks kill 4 in Gaza as Eisenkot continues Netanyahu’s policies",
+        "url": "https://www.aljazeera.com/news/2026/12/20/israeli-attacks-kill-4-in-gaza-as-eisenkot-continues-netanyahus-policies?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-20T11:22:57.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T095715Z_5032116_RC2KBPA9MEER_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797761485.jpg?resize=1920%2C1440",
-        "summary": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem."
+        "published": "2026-12-20T16:17:54.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27aea7-1797762727.jpg?resize=1920%2C1440",
+        "summary": "Israeli tanks have advanced into the city of Deir el-Balah and targeted Palestinians."
       },
       {
-        "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
-        "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+        "title": "Trump says US report on election fraud and foreign interference submitted",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+        "source": "The Guardian",
+        "published": "2026-12-20T16:10:12.000Z",
+        "image": "https://i.guim.co.uk/img/media/7d6653e7f62633b4b580f73a9916cd4de5d79a0c/369_0_6139_4912/master/6139.jpg?width=140&quality=85&auto=format&fit=max&s=e6481b6905316b81d2d883ca95df7dab",
+        "summary": "Trump says report ‘will be declassified at ​the ​appropriate ⁠time’ without giving further ⁠details Donald Trump said ⁠on Sunday that ⁠a ​report on election fraud ⁠and foreign elec"
+      },
+      {
+        "title": "Fourth baby dies from severe cold in Gaza",
+        "url": "https://www.aljazeera.com/news/2026/12/20/fourth-infant-dies-from-severe-cold-in-gaza?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-20T11:22:43.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b279525-1797756197.jpg?resize=1920%2C1440",
-        "summary": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts."
+        "published": "2026-12-20T16:02:09.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T075226Z_947804697_RC2IZOAYMVO4_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796218498.jpg?resize=1920%2C1440",
+        "summary": "NGOs warn that Israel's obstruction of humanitarian aid into Gaza is putting children and families at risk."
       },
       {
-        "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-20T11:14:22.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-        "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
+        "published": "2026-12-20T15:59:49.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+      },
+      {
+        "title": "Hidden In Plain Sight | True Crime Reports",
+        "url": "https://www.aljazeera.com/video/true-crime-reports/2026/12/20/hidden-in-plain-sight-true-crime-reports?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-20T15:58:26.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797779200.jpg?resize=1920%2C1080&quality=80",
+        "summary": "A house fire leads to a shocking discovery: a 32-year-old man who says his parents hid him away for nearly 20 years."
+      },
+      {
+        "title": "Ranulph Fiennes’ stepson calls for overhaul of power of attorney system",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+        "source": "The Guardian",
+        "published": "2026-12-20T15:57:53.000Z",
+        "image": "https://i.guim.co.uk/img/media/247c411c9864ccfa5f266a8e8244386ab52e1a96/442_0_4835_3868/master/4835.jpg?width=140&quality=85&auto=format&fit=max&s=003caafaf517f54c7e9df0a6426970a2",
+        "summary": "Alex Millington-Cotes says court case against his mother, Fiennes’ wife, was unfortunate but necessary Ranulph Fiennes’ stepson has called for the system of power of attorney to be"
+      },
+      {
+        "title": "Israel funding Palestinian militias in Gaza to fight Hamas, Reuters reveals",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/israel-funding-palestinian-militias-in-gaza-to-fight-hamas-reuters-reveals?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-20T15:57:23.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797782195.jpg?resize=1920%2C1080&quality=80",
+        "summary": "Israel has allegedly provided anti-Hamas militias in Gaza with funds, an investigation by Reuters news agency revealed."
       }
     ],
     "ai": [
+      {
+        "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+        "source": "The Guardian",
+        "published": "2026-12-20T14:00:07.000Z",
+        "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
+        "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a "
+      },
+      {
+        "title": "The people versus the tech bros: reporting on a year of shifting power",
+        "url": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
+        "source": "The Guardian",
+        "published": "2026-12-20T13:00:07.000Z",
+        "image": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=140&quality=85&auto=format&fit=max&s=508a37ae6f2271f6e93fa7e2585ff614",
+        "summary": "It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech bi"
+      },
       {
         "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
@@ -114,7 +130,7 @@
         "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
         "source": "The Guardian",
         "published": "2026-12-20T08:00:03.000Z",
-        "image": "https://assets.guim.co.uk/images/eada8aa27c12fe2d5afa3a89d3fbae0d/fallback-logo.png",
+        "image": "https://i.guim.co.uk/img/media/819788cf648d1900160a612540e2096ee77d1520/33_0_2636_2108/master/2636.jpg?width=140&quality=85&auto=format&fit=max&s=43e20392646e161ba8719d7c27e7c2b5",
         "summary": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sig"
       },
       {
@@ -156,30 +172,22 @@
         "published": "2026-12-19T14:00:39.000Z",
         "image": "https://i.guim.co.uk/img/media/44f13d3754e4dcc1611e79e468ce6683820f59c7/179_0_5356_4284/master/5356.jpg?width=140&quality=85&auto=format&fit=max&s=97f18d0468cf423f74ae02040fec867e",
         "summary": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Franc"
-      },
-      {
-        "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-        "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-        "source": "The Guardian",
-        "published": "2026-12-19T14:00:38.000Z",
-        "image": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&quality=85&auto=format&fit=max&s=eb82542ed74431ecceaf897f2c915990",
-        "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings bec"
-      },
-      {
-        "title": "Of course AI can’t make GTA VI",
-        "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-        "source": "The Verge",
-        "published": "2026-12-19T14:00:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any vi"
       }
     ],
     "fashion": [
       {
+        "title": "Ermanno Scervino Resort 2027",
+        "url": "https://www.vogue.com/fashion-shows/resort-2027/ermanno-scervino",
+        "source": "Vogue",
+        "published": "2026-12-20T17:21:17.000Z",
+        "image": "https://assets.vogue.com/photos/6b041bd2069e6233bc384673/master/pass/00001-ermanno-scervino-resort-2027-credit-brand.jpg",
+        "summary": ""
+      },
+      {
         "title": "By Malene Birger Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger",
         "source": "Vogue",
-        "published": "2026-12-20T12:16:19.000Z",
+        "published": "2026-12-20T17:21:16.000Z",
         "image": "https://assets.vogue.com/photos/6afd77137cef98fe8a89a41b/master/pass/00001-by-malene-birger-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -187,139 +195,131 @@
         "title": "Elisabetta Franchi Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/elisabetta-franchi",
         "source": "Vogue",
-        "published": "2026-12-20T12:16:19.000Z",
+        "published": "2026-12-20T17:21:16.000Z",
         "image": "https://assets.vogue.com/photos/6b212ae4b75ac8e5bc9d5b52/master/pass/00001-elisabetta-franchi-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Ermanno Scervino Resort 2027",
-        "url": "https://www.vogue.com/fashion-shows/resort-2027/ermanno-scervino",
-        "source": "Vogue",
-        "published": "2026-12-20T12:16:19.000Z",
-        "image": "https://assets.vogue.com/photos/6b041bd2069e6233bc384673/master/pass/00001-ermanno-scervino-resort-2027-credit-brand.jpg",
-        "summary": ""
-      },
-      {
-        "title": "Maria McManus Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/maria-mcmanus",
-        "source": "Vogue",
-        "published": "2026-12-20T12:16:19.000Z",
-        "image": "https://assets.vogue.com/photos/6b23e0994a1636ebd03c537a/master/pass/00001-maria-mcmanus-pre-fall-2027-credit-brand.jpg",
-        "summary": ""
-      },
-      {
-        "title": "The Hot List: 20 Must-Have Pieces, According to Instagram’s Favorite Fashion Sourcer",
-        "url": "https://www.vogue.com/article/the-hot-list-with-gab-waller",
-        "source": "Vogue",
-        "published": "2026-12-20T11:00:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b22e40f54d3c1c11453cbe8/master/pass/121626_Gab%20Waller%20Hot%20List%20Collage%2016x9.jpg",
-        "summary": "Gab Waller’s monthly cheat sheet of things to shop now before the most dreaded three words in online shopping appear (“out of stock”)."
-      },
-      {
-        "title": "Here’s Where Vogue Editors Are Traveling This Winter",
-        "url": "https://www.vogue.com/article/where-vogue-editors-are-traveling-this-winter",
-        "source": "Vogue",
-        "published": "2026-12-20T11:00:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b257ca594f323da9c9e943c/master/pass/1090072400",
-        "summary": "From the Alps to Upstate New York, Vogue editors have quite the varied winter travel itineraries—here, 12 ideas to steal for your own trips."
-      },
-      {
-        "title": "Charli XCX on Her Rock ’n’ Roll ‘SNL’ Glam and What She’s Leaving Behind in 2026",
-        "url": "https://www.vogue.com/article/charli-xcx-snl-beauty-glam-interview-2026-12-20",
-        "source": "Vogue",
-        "published": "2026-12-20T10:21:41.000Z",
-        "image": "https://assets.vogue.com/photos/6b27a900e7ced9173f99f0f5/master/pass/IMG_4951.jpeg",
-        "summary": "The star and her makeup artist Yasmin Istanbouli exclusively break down that signature undone smoky eye, their YSL Beauty musts, and 2027 beauty resolutions."
-      },
-      {
-        "title": "How to Keep Winter Weather From Ruining Your Satin Shoes",
-        "url": "https://wwd.com/footwear-news/shoe-trends/how-to-keep-winter-weather-from-ruining-satin-shoes-1239502805/",
+        "title": "Christopher King Creates a Showcase for Ultra Luxury",
+        "url": "https://wwd.com/business-news/retail/christopher-king-townhouse-ultra-luxury-1239502771/",
         "source": "WWD",
-        "published": "2026-12-20T07:00:00.000Z",
+        "published": "2026-12-20T17:07:31.000Z",
         "image": "",
-        "summary": "Valentina Rangoni, founder of her namesake footwear label, offered tips to FN about protecting and caring for satin shoes."
+        "summary": "His passion for Italian artisanship, antiques and natural materials comes to life at his Manhattan townhouse, which launched this month."
       },
       {
-        "title": "The Most Talked-About Shoe Moments in 2026",
-        "url": "https://wwd.com/footwear-news/shoe-trends/2026-biggest-shoe-moments-1239503329/",
+        "title": "Nike’s Classic Air Max 90 Sneaker Is Getting a New Supreme Collaboration",
+        "url": "https://wwd.com/footwear-news/sneaker-news/supreme-nike-air-max-90-release-date-iz5604-001-1239507107/",
         "source": "WWD",
-        "published": "2026-12-20T06:30:00.000Z",
+        "published": "2026-12-20T16:41:58.000Z",
         "image": "",
-        "summary": "Chanel barefoot shoes, chaotic Vans releases, Converse controversy, and more."
+        "summary": "Here's what we know so far about the upcoming project."
+      },
+      {
+        "title": "Prince William and Princess Kate Share Six New Family Portraits for Their 2026 Christmas Card",
+        "url": "https://www.harpersbazaar.com/celebrity/latest/a74752464/prince-william-kate-middleton-2026-holiday-card-six-new-family-photos/",
+        "source": "Harper's Bazaar",
+        "published": "2026-12-20T16:04:59.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/c971a87c-0304-45ef-9c05-df0a89fde33f.png",
+        "summary": "Featuring Prince George, Princess Charlotte, and Prince Louis"
+      },
+      {
+        "title": "Tiffany & Co.’s Jewelry Legacy Thrives on the Red Carpet",
+        "url": "https://wwd.com/accessories-news/jewelry/tiffany-jewelry-legacy-red-carpet-archive-1239506336/",
+        "source": "WWD",
+        "published": "2026-12-20T16:00:00.000Z",
+        "image": "",
+        "summary": "Tiffany & Co. has made its mark on red-carpet history, from its 19th-century beginnings, the 1957 \"Tiffany Ball\" to today's celebrity moments."
+      },
+      {
+        "title": "The Best Dressed Stars of the Week Went Fabulously Festive",
+        "url": "https://www.vogue.com/slideshow/10-best-dressed-stars-zendaya-anya-taylor-joy-rihanna",
+        "source": "Vogue",
+        "published": "2026-12-20T15:59:38.000Z",
+        "image": "https://assets.vogue.com/photos/6b27f49a7d670eecdb1fe5d8/master/pass/GettyImages-2309680028.jpg",
+        "summary": "Shimmering sequins, plushy velvets—this week’s red carpets were a playful primer in holiday dressing."
+      },
+      {
+        "title": "In Aspen, Jacob Elordi Wears His Heart on His Hockey Jersey",
+        "url": "https://www.vogue.com/article/in-aspen-jacob-elordi-wears-his-heart-on-his-hockey-jersey-2026-12-20",
+        "source": "Vogue",
+        "published": "2026-12-20T15:52:05.000Z",
+        "image": "https://assets.vogue.com/photos/6b27f83ca553d728f37de59b/master/pass/BGUS_3764582_010.jpg",
+        "summary": "From matching Arc’teryx jackets to piece of sportswear paying tribute to Kendall Jenner, Jacob Elordi embraces a new era of couple dressing on the slopes."
       }
     ],
     "markets": [
       {
-        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-        "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-19T23:00:00.000Z",
-        "image": "https://images.mktw.net/im-40530185",
-        "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his age.”"
-      },
-      {
-        "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-        "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19T22:00:00.000Z",
-        "image": "https://images.mktw.net/im-73075737",
-        "summary": "“He’s promised to pay me back in full by the end of March.”"
+        "published": "2026-12-20T17:05:00.000Z",
+        "image": "https://images.mktw.net/im-45418197",
+        "summary": "“I’m referring to banks and other institutions being cyber attacked.”"
       },
       {
         "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
         "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-19T22:00:00.000Z",
+        "published": "2026-12-20T16:45:00.000Z",
         "image": "https://images.mktw.net/im-87755380",
         "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
       },
       {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+        "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+        "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-19T21:30:00.000Z",
-        "image": "https://images.mktw.net/im-45418197",
-        "summary": "“I’m referring to banks and other institutions being cyber attacked.”"
+        "published": "2026-12-20T15:01:00.000Z",
+        "image": "https://images.mktw.net/im-37186273",
+        "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year."
+      },
+      {
+        "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+        "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-20T14:59:00.000Z",
+        "image": "https://images.mktw.net/im-07525768",
+        "summary": "All investors want for Christmas is to break even in December."
+      },
+      {
+        "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+        "source": "The Guardian",
+        "published": "2026-12-20T14:00:07.000Z",
+        "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
+        "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a "
       },
       {
         "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
         "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-19T20:15:00.000Z",
+        "published": "2026-12-20T14:00:00.000Z",
         "image": "https://images.mktw.net/im-38260927",
         "summary": "“I cannot get my head around spending.”"
       },
       {
-        "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-        "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19T20:00:00.000Z",
-        "image": "https://images.mktw.net/im-38168048",
-        "summary": "‘I left the jewelry box at my father’s house for personal reasons’"
+        "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+        "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+        "source": "CNBC World",
+        "published": "2026-12-20T13:26:34.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108565201-1796477991724-gettyimages-2307085204-AFP_D93J39G.jpeg?v=1797771234&w=1920&h=1080",
+        "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah."
       },
       {
-        "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-        "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19T19:31:00.000Z",
-        "image": "https://images.mktw.net/im-771629",
-        "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says."
+        "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+        "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+        "source": "CNBC World",
+        "published": "2026-12-20T13:08:38.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
+        "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future."
       },
       {
-        "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
-        "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19T15:13:00.000Z",
-        "image": "https://images.mktw.net/im-27939126",
-        "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday. Here’s why we’re returning to retro devices and analog everything."
-      },
-      {
-        "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-        "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19T15:00:00.000Z",
-        "image": "https://images.mktw.net/im-71332581",
-        "summary": "“She makes $40,000 a year, and I make close to $150,000.”"
+        "title": "Running shoes are booming. Wall Street isn't sold",
+        "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+        "source": "CNBC World",
+        "published": "2026-12-20T13:00:01.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108572495-1797450775968-gettyimages-2207125133-20250324nike3kl.jpeg?v=1797450972&w=1920&h=1080",
+        "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year."
       }
     ]
   }
