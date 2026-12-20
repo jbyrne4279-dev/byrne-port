@@ -1,106 +1,130 @@
 {
-  "generatedAt": "2026-12-20T04:59:53.428Z",
+  "generatedAt": "2026-12-20T12:16:26.879Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "US strike on alleged drug boat in Caribbean kills four",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+        "title": "How severe is Iran’s energy crisis as winter sets in?",
+        "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-20T04:32:33.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-20-at-04.30.00-1797741074.png?resize=1200%2C675",
-        "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean."
+        "published": "2026-12-20T12:08:06.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b27a20cd10e-1797759500.jpg?resize=1920%2C1440",
+        "summary": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend."
       },
       {
-        "title": "Australia’s Department of Home Affairs hit by cyberattack",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T03:55:02.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797738779.png?resize=1920%2C1433",
-        "summary": "Australia’s most powerful government department has come under cyber attack."
-      },
-      {
-        "title": "US Vice President JD Vance jeered at conservative convention",
-        "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T03:47:48.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T233705Z_367449030_RC27BPABJOH6_RTRMADP_3_USA-TURNING-POINT-1797732191.jpg?resize=1920%2C1440",
-        "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'."
-      },
-      {
-        "title": "Thief robs Brazilian reporter live on air",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T03:41:10.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797738034.jpg?resize=1920%2C1080&quality=80",
-        "summary": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro."
-      },
-      {
-        "title": "5.7 magnitude earthquake hits eastern Turkiye",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T03:32:09.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797737513.jpg?resize=1920%2C1080&quality=80",
-        "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning."
-      },
-      {
-        "title": "Christmas flights cancelled as regional pilots battle Qantas over pay and conditions",
-        "url": "https://www.theguardian.com/business/2026/dec/20/qantaslink-regional-domestic-flights-cancelled-pilots-qantas-industrial-dispute",
+        "title": "Israel security minister accuses Netanyahu of fuelling ‘violence and chaos’ after protesters injure police – latest updates",
+        "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates",
         "source": "The Guardian",
-        "published": "2026-12-20T03:19:54.000Z",
-        "image": "https://i.guim.co.uk/img/media/386c9b677bb6a2b6c0e213913f673f0aee7e8e16/0_701_5933_4749/master/5933.jpg?width=140&quality=85&auto=format&fit=max&s=112c6945e74d2931de7843b8b4ec764a",
-        "summary": "Long-running industrial dispute affects QantasLink’s fleet of 18 Airbus A220 aircraft, which covers about 12% of airline’s domestic flights Get our breaking news email , free app o"
+        "published": "2026-12-20T12:00:37.000Z",
+        "image": "https://i.guim.co.uk/img/media/202b341a9a412a4f66b9f06855986cf44aae0e6d/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=edebd81e43469b8abaaf4b6af44f6274",
+        "summary": "At least 45 people were injured after a night of protests stoked by former leader Benjamin Netanyahu The new government is under siege by Netanyahu – Saturday’s rally is the fourth"
       },
       {
-        "title": "Meet Donut, the Instagram-Famous Cat Whose Record-Breaking Meow Is Turning Heads - Parade Magazine",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMlFQbWczcWJWd0p6LVV3aS0tUHgzZVUzTEpLVW1nWXFpUlBKVV9FU3JkSUxTV3NKVW9RbmlHNE5FZVRrNVhFa2VVa2FLZ2JXR1N4XzlDM08tbTJNbjNqWHpRdVVpMXVzUzdlYk9ublVjRnRVM2JqeVNoekJGS0FzdG5saFVkVHVha2lELUt2cURFM0Q3N1FYeTRTRjhCcXAtTnhOeGZ3?oc=5",
-        "source": "Parade Magazine",
-        "published": "2026-12-20T03:18:00.000Z",
+        "title": "‘A pivotal time’: early 20th-century photographs offer glimpse of a vanished Britain",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/20/early-20th-century-photographs-glimpse-vanished-britain-janette-rosing-collection",
+        "source": "The Guardian",
+        "published": "2026-12-20T12:00:10.000Z",
+        "image": "https://i.guim.co.uk/img/media/e66d2f8affe77bf886ca0a5603ac571c7dc69960/1121_0_7051_5640/master/7051.jpg?width=140&quality=85&auto=format&fit=max&s=d77feab66441072429a316635d61af68",
+        "summary": "Janette Rosing amassed large collection that chronicles familiar townscapes before a wave of technological change The images are haunting and lovely: fishing harbours crammed with "
+      },
+      {
+        "title": "FDA approves clinical trial for Chinese national to inject cancer patients with bleach: ‘This is insane’",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/fda-approves-clinical-trial-cancer-bleach",
+        "source": "The Guardian",
+        "published": "2026-12-20T12:00:10.000Z",
+        "image": "https://i.guim.co.uk/img/media/cc199185147afdd154fe78c7b6968f499bdf90f3/1451_0_4549_3642/master/4549.jpg?width=140&quality=85&auto=format&fit=max&s=39555ef738db6a7aca790967c2651b47",
+        "summary": "Group greenlights Xuewu Liu, who calls himself ‘an independent inventor’, using chlorine dioxide on 100 people The US Food and Drug Administration (FDA) has given the green light t"
+      },
+      {
+        "title": "Proposed changes to how personality disorders are classified could change treatment options",
+        "url": "https://www.theguardian.com/us-news/2026/dec/20/personality-disorders-dsm-changes-treatment",
+        "source": "The Guardian",
+        "published": "2026-12-20T12:00:09.000Z",
+        "image": "https://i.guim.co.uk/img/media/43600542990c7260c4fabe43eee57a025535f755/1920_0_5398_4320/master/5398.jpg?width=140&quality=85&auto=format&fit=max&s=b2ea55116a24c803051301d92b1d8345",
+        "summary": "Existing treatments for personality disorders primarily draw from research on borderline personality disorder Experts disagree on whether the proposed “dimensional model” of person"
+      },
+      {
+        "title": "How long can organisations keep my data, and should I be concerned?",
+        "url": "https://www.theguardian.com/technology/2026/dec/20/how-long-can-organisations-keep-my-data-and-should-i-be-concerned",
+        "source": "The Guardian",
+        "published": "2026-12-20T12:00:05.000Z",
+        "image": "https://i.guim.co.uk/img/media/8e778142bf437286e67bac8f69c48015b7299da3/1530_851_5683_4548/master/5683.jpg?width=140&quality=85&auto=format&fit=max&s=efcf2061a3fb13d317704d1131c9f6aa",
+        "summary": "You may have stopped buying from a retailer or closed an account, but your data could still be held for many years Customers of everything from toilet roll brands to football clubs"
+      },
+      {
+        "title": "BREAKING: Former World Champion Announces Retirement; Reveals Date, But There's A Twist For Ex-WWE Star - Sportskeeda",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLXo5VG0tWHpiUWZhNXljN0kzaXhhNS1WSUNUUmE5ZnNfWXBNOFBMaXpDWUh1NG1wdmR4RE1nal9OODNhdEI3SUNFR2dDVjUtVjdBeFZWeC1vNlBLZWFKT3l0RVdZYlVPbW9MUW04MnVjeDJqY002QS1RRjhUejZub0w3NjBvLThmTHFIM3FYVUVkUnB6UUF3Qllxd1U3bnpmdTl3RXdaRVk1ZkRCbnFJRW4zODBKZWJiUXUxVVJqTFhwaVRucnhaS0l6MzVEbFRkOGw0?oc=5",
+        "source": "Sportskeeda",
+        "published": "2026-12-20T11:50:00.000Z",
         "image": "",
-        "summary": "Meet Donut, the Instagram-Famous Cat Whose Record-Breaking Meow Is Turning Heads Parade Magazine"
+        "summary": "BREAKING: Former World Champion Announces Retirement; Reveals Date, But There's A Twist For Ex-WWE Star Sportskeeda"
       },
       {
-        "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
-        "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-20T03:14:20.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2737d52ba4e-1797732309.jpg?resize=1920%2C1440",
-        "summary": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia."
+        "title": "Jordan executes three men over deadly church shooting",
+        "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published": "2026-12-20T11:32:25.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+        "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade."
       },
       {
-        "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
-        "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
-        "source": "The Guardian",
-        "published": "2026-12-20T03:07:36.000Z",
-        "image": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=140&quality=85&auto=format&fit=max&s=a9ec1122c63adb0bdf28f000444c017f",
-        "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership Get our breaking news email , free app or daily news podcast Princ"
-      },
-      {
-        "title": "BREAKING: New AEW Champions Suddenly Crowned At Worlds End - TJR Wrestling",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTh6X1VWVnluNkJNQnlNQmgxblV4MnJMSDI0UnpQWTgtaFVGWXBEOTh4V3BFOXhVUE1kMFh5aVZGUjN2VEVUYW5jYmJzNkhpZENYWFdpWFdmS2hKdG9lX1E1VzhGWUkyM3JQVlBHeDdjZ05ya3NPX2NLMXFmX09MTlRpVS1BSDY0Zjh5ckFRUmRNUQ?oc=5",
-        "source": "TJR Wrestling",
-        "published": "2026-12-20T02:49:42.000Z",
+        "title": "Jumanji: Open World Turns The Franchise Upside Down After Two Movies! - indiaherald.com",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ0IybGo5ZmFBQUdUcGpPbWE4aFVGTXAyUWp3a1hWVVdfMmU1cVVtd1BVMzBWTEE3UzU3Zm16dDJuTHY3OUwzRXlYWUZ4ZDdmaS1SQXRCRjZmMTdseVpCNlgwaVEta2FmVW5GTmRfYmFXNkpwODVDMUJ1WlNpVlJiS182cDdZc2czaWwxYjFFSHpnZDBScExRYS13OWlhX0p1Vlh5TlVMWU0yMHJUdkV5dDlrcTZXcmpWN3o00gG7AUFVX3lxTFBDQjJsajlmYUFBR1Rwak9tYThoVUZNcDJRandrWFZVV18yZTVxVW13UFUzMFZMQTdTNTdmbXp0Mm5Mdjc5TDNFeVhZRnhkN2ZpLVJBdEJGNmYxN2x5WkI2WDBpUS1rYWZVbkZOZF9iYVc2SnA4NUMxQnVaU2lWUmJLXzZwN1lzZzNpbDFiMUVIemdkMFJwTFFhLXc5aWFfSnVWWHlOVUxZTTIwclR2RXl0OWtxNldyalY3ejQ?oc=5",
+        "source": "indiaherald.com",
+        "published": "2026-12-20T11:31:20.000Z",
         "image": "",
-        "summary": "BREAKING: New AEW Champions Suddenly Crowned At Worlds End TJR Wrestling"
+        "summary": "Jumanji: Open World Turns The Franchise Upside Down After Two Movies! indiaherald.com"
       },
       {
-        "title": "Can a US military aircraft sale to Libya unite its rival forces?",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+        "title": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+        "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-20T02:47:23.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/AFP__20180920__19A31O__v1__MidRes__SafricaDefenceEconomy-1780576551.jpg?resize=1800%2C1200&quality=80",
-        "summary": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests."
+        "published": "2026-12-20T11:22:57.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T095715Z_5032116_RC2KBPA9MEER_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797761485.jpg?resize=1920%2C1440",
+        "summary": "Supporters gather in Riad al-Solh Square before a televised address by Hezbollah Secretary-General Naim Qassem."
       },
       {
-        "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-        "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-        "source": "The Guardian",
-        "published": "2026-12-20T02:27:23.000Z",
-        "image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=91ddf935c7c2a9268a249e199cc83801",
-        "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience w"
+        "title": "Weakened but not finished? Lebanon grapples with Hezbollah’s future",
+        "url": "https://www.aljazeera.com/news/2026/12/20/weakened-but-not-finished-lebanon-grapples-with-hezbollahs-future?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-20T11:22:43.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b279525-1797756197.jpg?resize=1920%2C1440",
+        "summary": "Supporters say Hezbollah has filled the state's void, but critics argue the group has undermined state efforts."
+      },
+      {
+        "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+        "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published": "2026-12-20T11:14:22.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+        "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu."
       }
     ],
     "ai": [
+      {
+        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+        "source": "The Verge",
+        "published": "2026-12-20T11:59:15.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, "
+      },
+      {
+        "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
+        "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
+        "source": "The Guardian",
+        "published": "2026-12-20T08:00:03.000Z",
+        "image": "https://assets.guim.co.uk/images/eada8aa27c12fe2d5afa3a89d3fbae0d/fallback-logo.png",
+        "summary": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sig"
+      },
+      {
+        "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+        "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+        "source": "The Guardian",
+        "published": "2026-12-20T07:00:03.000Z",
+        "image": "https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=140&quality=85&auto=format&fit=max&s=4e8c05ccd1429599de3a5d9e5f81e519",
+        "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she nee"
+      },
       {
         "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
         "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
@@ -148,30 +172,6 @@
         "published": "2026-12-19T14:00:00.000Z",
         "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&strip=all&crop=0,0,100,100",
         "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any vi"
-      },
-      {
-        "title": "Our favorite Installer things of 2026",
-        "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-        "source": "The Verge",
-        "published": "2026-12-19T13:00:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old edit"
-      },
-      {
-        "title": "‘It’s me but not me’: can AI give good beauty advice?",
-        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots",
-        "source": "The Guardian",
-        "published": "2026-12-19T12:00:38.000Z",
-        "image": "https://i.guim.co.uk/img/media/f3e8290001ccd1fdcf0c52ffd3599094955efeed/200_0_1255_1004/master/1255.jpg?width=140&quality=85&auto=format&fit=max&s=ae49a1c0fe853a275f2e24b01b6be273",
-        "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI sys"
-      },
-      {
-        "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
-        "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
-        "source": "The Guardian",
-        "published": "2026-12-19T12:00:38.000Z",
-        "image": "https://i.guim.co.uk/img/media/7b1f624edc3adeaa3a0351a7e6aacaec7e204e2f/719_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=892aa38dfb8a51e55645cdf555be932d",
-        "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed fo"
       }
     ],
     "fashion": [
@@ -179,7 +179,7 @@
         "title": "By Malene Birger Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger",
         "source": "Vogue",
-        "published": "2026-12-20T04:56:59.000Z",
+        "published": "2026-12-20T12:16:19.000Z",
         "image": "https://assets.vogue.com/photos/6afd77137cef98fe8a89a41b/master/pass/00001-by-malene-birger-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -187,7 +187,7 @@
         "title": "Elisabetta Franchi Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/elisabetta-franchi",
         "source": "Vogue",
-        "published": "2026-12-20T04:56:59.000Z",
+        "published": "2026-12-20T12:16:19.000Z",
         "image": "https://assets.vogue.com/photos/6b212ae4b75ac8e5bc9d5b52/master/pass/00001-elisabetta-franchi-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -195,7 +195,7 @@
         "title": "Ermanno Scervino Resort 2027",
         "url": "https://www.vogue.com/fashion-shows/resort-2027/ermanno-scervino",
         "source": "Vogue",
-        "published": "2026-12-20T04:56:59.000Z",
+        "published": "2026-12-20T12:16:19.000Z",
         "image": "https://assets.vogue.com/photos/6b041bd2069e6233bc384673/master/pass/00001-ermanno-scervino-resort-2027-credit-brand.jpg",
         "summary": ""
       },
@@ -203,49 +203,49 @@
         "title": "Maria McManus Pre-Fall 2027",
         "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/maria-mcmanus",
         "source": "Vogue",
-        "published": "2026-12-20T04:56:59.000Z",
+        "published": "2026-12-20T12:16:19.000Z",
         "image": "https://assets.vogue.com/photos/6b23e0994a1636ebd03c537a/master/pass/00001-maria-mcmanus-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Ferrari Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/ferrari",
+        "title": "The Hot List: 20 Must-Have Pieces, According to Instagram’s Favorite Fashion Sourcer",
+        "url": "https://www.vogue.com/article/the-hot-list-with-gab-waller",
         "source": "Vogue",
-        "published": "2026-12-20T04:56:59.000Z",
-        "image": "https://assets.vogue.com/photos/6b22a3c0877030fbe9051d95/master/pass/00001-ferrari-pre-fall-2027-credit-brand.jpg",
-        "summary": ""
+        "published": "2026-12-20T11:00:00.000Z",
+        "image": "https://assets.vogue.com/photos/6b22e40f54d3c1c11453cbe8/master/pass/121626_Gab%20Waller%20Hot%20List%20Collage%2016x9.jpg",
+        "summary": "Gab Waller’s monthly cheat sheet of things to shop now before the most dreaded three words in online shopping appear (“out of stock”)."
       },
       {
-        "title": "Saidah Belo-Osagie May Be New to ‘Saturday Night Live,’ but She’s True to New York",
-        "url": "https://www.vogue.com/article/saidah-belo-osagie-snl-season-52-interview",
+        "title": "Here’s Where Vogue Editors Are Traveling This Winter",
+        "url": "https://www.vogue.com/article/where-vogue-editors-are-traveling-this-winter",
         "source": "Vogue",
-        "published": "2026-12-20T00:57:29.000Z",
-        "image": "https://assets.vogue.com/photos/6b2727318968f23dd6d5a153/master/pass/2307555729",
-        "summary": "The new Season 52 cast member, who got her start skewering New York City gentrification on TikTok, has been an exciting addition to the late-night show’s lineup."
+        "published": "2026-12-20T11:00:00.000Z",
+        "image": "https://assets.vogue.com/photos/6b257ca594f323da9c9e943c/master/pass/1090072400",
+        "summary": "From the Alps to Upstate New York, Vogue editors have quite the varied winter travel itineraries—here, 12 ideas to steal for your own trips."
       },
       {
-        "title": "Céline Dion Honors Her Late Husband With a Sweet Anniversary Tribute",
-        "url": "https://www.harpersbazaar.com/celebrity/latest/a74750252/celine-dion-anniversary-tribute-late-husband-rene-angelil-sons-rare-photo-quotes/",
-        "source": "Harper's Bazaar",
-        "published": "2026-12-19T22:27:48.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/3b4d6a97-27d7-4961-b36a-9e3063185a73.jpeg",
-        "summary": "“You are with us every step of the way,” she wrote"
+        "title": "Charli XCX on Her Rock ’n’ Roll ‘SNL’ Glam and What She’s Leaving Behind in 2026",
+        "url": "https://www.vogue.com/article/charli-xcx-snl-beauty-glam-interview-2026-12-20",
+        "source": "Vogue",
+        "published": "2026-12-20T10:21:41.000Z",
+        "image": "https://assets.vogue.com/photos/6b27a900e7ced9173f99f0f5/master/pass/IMG_4951.jpeg",
+        "summary": "The star and her makeup artist Yasmin Istanbouli exclusively break down that signature undone smoky eye, their YSL Beauty musts, and 2027 beauty resolutions."
       },
       {
-        "title": "From Ugg Blankets to Prada Gift Sets, 13 Last-Minute Gifts Under $50 From Macy’s",
-        "url": "https://wwd.com/shop/shop-fashion/best-last-minute-christmas-gifts-under-50-macys-buy-online-1239506735/",
+        "title": "How to Keep Winter Weather From Ruining Your Satin Shoes",
+        "url": "https://wwd.com/footwear-news/shoe-trends/how-to-keep-winter-weather-from-ruining-satin-shoes-1239502805/",
         "source": "WWD",
-        "published": "2026-12-19T20:23:44.000Z",
+        "published": "2026-12-20T07:00:00.000Z",
         "image": "",
-        "summary": "We've found designer brands and easy gift ideas on sale at Macy's, with guaranteed Christmas delivery."
+        "summary": "Valentina Rangoni, founder of her namesake footwear label, offered tips to FN about protecting and caring for satin shoes."
       },
       {
-        "title": "Veronica Beard Alerts Customers to Data Security Incident Involving Yotpo Service Provider",
-        "url": "https://wwd.com/fashion-news/fashion-scoops/veronica-beard-alerts-customers-data-security-incident-yotpo-service-provider-1239506825/",
+        "title": "The Most Talked-About Shoe Moments in 2026",
+        "url": "https://wwd.com/footwear-news/shoe-trends/2026-biggest-shoe-moments-1239503329/",
         "source": "WWD",
-        "published": "2026-12-19T19:35:59.000Z",
+        "published": "2026-12-20T06:30:00.000Z",
         "image": "",
-        "summary": "The brand confirmed no payment information or passwords were compromised, but warned customers to be cautious of potential phishing attempts."
+        "summary": "Chanel barefoot shoes, chaotic Vans releases, Converse controversy, and more."
       }
     ],
     "markets": [

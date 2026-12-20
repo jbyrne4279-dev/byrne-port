@@ -1,106 +1,130 @@
 {
-  "generatedAt": "2026-12-20T04:59:57.257Z",
+  "generatedAt": "2026-12-20T12:16:30.160Z",
   "total": 39,
   "buckets": {
     "interiors": [
       {
-        "title": "Amy Grant and Vince Gill’s Cozy Living Room Is a Study in Layering Patterned Fabrics, Aged Wood, and Florals for a Nostalgic Finish",
-        "url": "https://www.homesandgardens.com/celebrity-homes/amy-grant-vince-gills-layered-living-room",
+        "title": "Habitat’s pretty candle holders are the budget-friendly, last-minute buy to elevate your Christmas decor",
+        "url": "https://www.idealhome.co.uk/all-rooms/habitat-wavy-red-candle-holders",
+        "source": "Ideal Home",
+        "published": "2026-12-20T12:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/Z6gyDBDgX84B3fX5xh6ipH-1920-80.jpg",
+        "summary": "I already liked them before, but now that they're 25% off, they're a must-have"
+      },
+      {
+        "title": "Gwyneth Paltrow's Hanging Wire Sculpture Turned Her Living Room into a 'Gorgeous Field of Punk-Rock Jewelry'",
+        "url": "https://www.homesandgardens.com/celebrity-homes/gwyneth-paltrow-wire-sculpture",
         "source": "Homes & Gardens",
-        "published": "2026-12-20T03:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/dMjHdB2vriZWjN3rHXGA9b-1920-80.jpg",
-        "summary": "At their Nashville farmhouse, the couple skip staged perfection in favor of layered textures and vintage treasures"
+        "published": "2026-12-20T12:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/V9rN99i4zJpNcs6AVP6Eva-1920-80.jpg",
+        "summary": "A woven sculpture by D’Lisa Creager anchors the actress's living room with an avant-garde feel that makes her neutral furniture so much more interesting"
       },
       {
-        "title": "The New Year’s Eve Table Decor Edit – 24 Glitzy and Glamorous Finds to Dress Your Tablescape to the Nines",
-        "url": "https://www.homesandgardens.com/collection/decor/hosting/new-years-eve-table-decor",
+        "title": "This large dehumidifier is perfect for drying mountains of laundry, and costs just 6p an hour to run",
+        "url": "https://www.idealhome.co.uk/house-manual/air-quality/electriq-ecoplus-20l-smart-laundry-dehumidifier-and-air-purifier-review",
+        "source": "Ideal Home",
+        "published": "2026-12-20T11:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/r4hSiBuvUU9ysxLswgcqoC-1920-80.jpg",
+        "summary": "It's ideal for large, damp spaces"
+      },
+      {
+        "title": "The last-minute Christmas house: five fast, easy ways to decorate – from paperchains to cinnamon sticks",
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/last-minute-christmas-decorating-tips-how-to",
+        "source": "The Guardian Homes",
+        "published": "2026-12-20T10:00:02.000Z",
+        "image": "https://i.guim.co.uk/img/media/a527e1c11addb97d28864098446401e504b21d39/366_0_4524_3619/master/4524.jpg?width=140&quality=85&auto=format&fit=max&s=40c0e5fea5fb65126ae756728ff8f5ab",
+        "summary": "Does your home need to go from Scrooge to sensational in seconds, before your visitors descend? Here’s how to make it beautiful, without breaking the bank or your seasonal spirit T"
+      },
+      {
+        "title": "3 things to remove from your kitchen before Christmas",
+        "url": "https://www.idealhome.co.uk/all-rooms/kitchen/things-to-remove-from-a-kitchen-christmas-2026",
+        "source": "Ideal Home",
+        "published": "2026-12-20T10:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/voLpfiPTXEE3BtizFeokPM-1920-80.jpg",
+        "summary": "A quick declutter will ease any Christmas stress"
+      },
+      {
+        "title": "I wanted to see if Shark’s corded stick vacuum could tackle my black cat’s hair – this is how it got on",
+        "url": "https://www.idealhome.co.uk/house-manual/floorcare/shark-powerpro-reveal-pet-corded-stick-vacuum-cleaner-review",
+        "source": "Ideal Home",
+        "published": "2026-12-20T09:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/WR93gpMs6BAXFYQ8gkPA2g-1920-80.jpg",
+        "summary": "It won't suit every pet parent, though"
+      },
+      {
+        "title": "The Biggest Living Room Color Trends of 2027 Are Rich, Expressive, and Full of Personality – Here's What Designers Are Loving",
+        "url": "https://www.homesandgardens.com/decor/living-rooms/living-room-color-trends-2027",
         "source": "Homes & Gardens",
-        "published": "2026-12-20T01:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/bzZ6cfZtY6mCgvAGMGKYWM-1920-80.png",
-        "summary": "Before the ball drops and the new year starts, celebrate with a holiday soiree adorned with chic, shimmering, and stylish New Year’s Eve table decorations"
+        "published": "2026-12-20T08:30:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/5KR73dtX68vjUPSt7huzsn-1920-80.jpg",
+        "summary": "Forget safe neutrals – next year's living room color trends champion bold, eclectic character"
       },
       {
-        "title": "Flooring Trends That Took Over In 2026",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fUW5xaUppd1IxMXplZHdhZjBZeE1JWXRlc0JJVDdsRnNuWkhWTnJMM1k2cDNhbWhUYk9uOUZqSTNpY1BDVzhZOEtvVXhOYkRGZGRMZzgyOWVEd1ZRQ2ZXcW9haGEzejY3NnlicmxYUUpzcWVoa2c?oc=5",
-        "source": "House Digest",
-        "published": "2026-12-19T21:20:00.000Z",
-        "image": "",
-        "summary": "Flooring Trends That Took Over In 2026 House Digest"
+        "title": "This is the one thing to do to make a guest bedroom smell incredible at Christmas",
+        "url": "https://www.idealhome.co.uk/all-rooms/bedroom/one-thing-that-makes-a-guest-bedroom-smell-incredible-at-christmas",
+        "source": "Ideal Home",
+        "published": "2026-12-20T08:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/RXji4ykQu8Zubs5XKNGfM8-1920-80.jpg",
+        "summary": "According to fragrance experts, this is the simple trick that will set guests up for a five-star staycation"
       },
       {
-        "title": "I Tried The Chefman Crisp n' Go – It's The Ideal Air Fryer for Couples, Solo Cooks, and Space-Saving Kitchens",
-        "url": "https://www.homesandgardens.com/household/kitchen-appliances/chefman-crisp-n-go-review",
+        "title": "Don’t Bring Bad Sleep Into 2027 − These Are the 3 Signs You Need a New Pillow, According to Experts",
+        "url": "https://www.homesandgardens.com/household/sleep/signs-you-need-a-new-pillow",
         "source": "Homes & Gardens",
-        "published": "2026-12-19T20:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/ybYYuJ9r49fPVexVNdngiR-1920-80.jpg",
-        "summary": "I'm even sending it with my daughter to college"
+        "published": "2026-12-20T07:30:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/7C9ewZn26nNbDs7bdp89XC-1920-80.jpg",
+        "summary": "Consider age, aches, and odors"
       },
       {
-        "title": "Move Over Basic Bird Feeders – This Clever Edible Birdhouse Is Both a Winter Retreat and a Food Source",
-        "url": "https://www.homesandgardens.com/gardens/amazon-edible-birdhouse",
-        "source": "Homes & Gardens",
-        "published": "2026-12-19T19:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/yK6WbMXtsjS56VjTg2edtb-1920-80.jpg",
-        "summary": "A unique handcrafted feeder that will attract cardinals, chickadees, nuthatch, finches, and more"
+        "title": "How to grow winter jasmine to add colour to your garden when nothing else is blooming",
+        "url": "https://www.idealhome.co.uk/garden/garden-advice/how-to-grow-winter-jasmine",
+        "source": "Ideal Home",
+        "published": "2026-12-20T07:00:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/if3svwJa4oCWDKystJZ3zH-1920-80.jpg",
+        "summary": "Now is the perfect time to get your winter jasmine planted"
       },
       {
-        "title": "Tish Cyrus's 'Christmas Coffee Table' is The Chicest Way to Add Last-Minute Holiday Cheer to a Living Room",
-        "url": "https://www.homesandgardens.com/celebrity-homes/tish-cyrus-christmas-coffee-table",
-        "source": "Homes & Gardens",
-        "published": "2026-12-19T17:30:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/FnkjXmqb7w5XbgxmgdUazd-1920-80.jpg",
-        "summary": "Too late for a Christmas tree? No problem – the entertainer's charming tabletop display is ideal for bringing cozy, neutral holiday energy into your home"
+        "title": "Why London's Vibiest New Coffee Shop Only Serves Its Food and Beverages on Stainless Steel",
+        "url": "https://www.livingetc.com/features/sit-with-us-coffee-shop",
+        "source": "Livingetc",
+        "published": "2026-12-20T06:30:00.000Z",
+        "image": "https://cdn.mos.cms.futurecdn.net/HD2KRhtUhA5JQD8K6gWwHT-1920-80.jpg",
+        "summary": "\"I have a bit of an aversion to interiors that feel too safe…I wanted something between a neighborhood café, a retro canteen, and a contemporary design space\""
       },
       {
-        "title": "Newkid's Toronto office features a 24-foot-long table",
-        "url": "https://www.dezeen.com/2026/12/19/newkid-office-toronto-sara-reid-alan-delaney/",
+        "title": "Batek Architekten adds carrot-pattern stucco and metallic cabinets in Berlin apartment renovation",
+        "url": "https://www.dezeen.com/2026/12/20/batek-architekten-sch33-apartment/",
         "source": "Dezeen Interiors",
-        "published": "2026-12-19T16:00:00.000Z",
-        "image": "https://static-2026.dezeen.com/uploads/2026/12/new-kid_sarah-reid_dezeen_sq1-1024x1024.jpg",
-        "summary": "A dark burgundy band engulfs the centre of this otherwise neutral office space in Toronto, designed by local architect Sarah Reid and furniture designer Alan Delaney. The post Newk"
-      },
-      {
-        "title": "Make Your Garden a Winter Haven for Birds – What They Need Most in December",
-        "url": "https://www.homesandgardens.com/gardens/what-garden-birds-need-in-december",
-        "source": "Homes & Gardens",
-        "published": "2026-12-19T15:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/iLaaBCEqzhvn8nMQgZhFFU-1920-80.jpg",
-        "summary": "Discover how you can support garden birds through winter"
-      },
-      {
-        "title": "A New Orleans local shares interior design trends to leave in 2026 and bring into 2027",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUlF6TUMtNGpaSXFEdzY2RHcxR1YtZUZ2VkVfbV9fZEZSV2lWS1hTeWJLcFBhTkdhczY1NTRSV0NqeHRPOVp5UGFKS2UyalFOWmthdmh3eHh0dnFZSUstS2gwaDZLRnltWmgxcjVTb09uNnhfaTh1cm9pWHBPR2czNGRfaFdFbHhUaTlWTmxIb2h0REdaSDBJeExfYWRDd21UdlFsMmxWaVpFdkk4SFJmWXB4R0tCOTM4LTNQV1RWd3EtY3hT0gHKAUFVX3lxTE9maWg0T1ktSEdzQ2FBbFl2R0w3ZDZsU3NoUl80eGFsYlJYQWJ1XzhEbVRBY29DakxRTnRYVmY1X1U1VmZrdEVFOWtXWXI4V3Q4dG9yYXd6V1BCdlgtMHZzYkNGUU5uVVBvNlotX0IweHRUN3U3SDdRVGh2OEY2MzAxb2xXeFFCUWFTeHlTbWdTM2lwbVU0WlhpdzVSOWZ0V0NGYUxvbFlVN3BfR2dXTXNEYUUwbXJ2UXZVOUdxWG51ZDdfOW4weFJOa2c?oc=5",
-        "source": "NOLA.com",
-        "published": "2026-12-19T15:00:00.000Z",
-        "image": "",
-        "summary": "A New Orleans local shares interior design trends to leave in 2026 and bring into 2027 NOLA.com"
-      },
-      {
-        "title": "5 Unexpected Holiday Decorating Hacks Interior Designers Swear By",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2tFZ0x0al9RUEIwTW5vUXl4c2xFWld5UkJMODlBSkdXQ2J3Y2xiUmplYmp0U0V1VUphOEVEMU81MVRaQjFMMzc0Tmxybl9YdmNhdWFhVkVQTDFkNlRHRjlxVjdGWWFHYUFOUDd5QU15OExEQVcyYmxieFNhUHlKeVczd1JTdktvOThSNVIxbw?oc=5",
-        "source": "Realtor.com",
-        "published": "2026-12-19T14:44:50.000Z",
-        "image": "",
-        "summary": "5 Unexpected Holiday Decorating Hacks Interior Designers Swear By Realtor.com"
-      },
-      {
-        "title": "Removable cover sofas are going to be one of the biggest living room trends in 2027 – the 6 designs I’d buy",
-        "url": "https://www.idealhome.co.uk/all-rooms/sofas/best-removable-cover-sofas",
-        "source": "Ideal Home",
-        "published": "2026-12-19T14:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/CpRaWFKcEakv8hRdZnRsUj-1920-80.jpg",
-        "summary": "Including the one I've actually bought for my own home"
-      },
-      {
-        "title": "Why are my hellebores not flowering? The reason your plants are all leaves and no flowers and what you can do about it",
-        "url": "https://www.idealhome.co.uk/garden/garden-advice/why-are-my-hellebores-not-flowering",
-        "source": "Ideal Home",
-        "published": "2026-12-19T13:00:00.000Z",
-        "image": "https://cdn.mos.cms.futurecdn.net/7vHLkYsjgAeB7B9dv5MqnM-1920-80.jpg",
-        "summary": "What you need to know"
+        "published": "2026-12-20T06:00:00.000Z",
+        "image": "https://static-2026.dezeen.com/uploads/2026/12/sch33-batek-architekten-berlin_dezeen_2364_col_sq-1024x1024.jpg",
+        "summary": "Local studio Batek Architekten has overhauled a \"gutted space\" in Berlin, creating a tactile, contemporary interior with touches that nod to historic apartments in the city. The po"
       }
     ],
     "decor": [
+      {
+        "title": "Hannah Brown Weight Loss and Fitness: Why the Former Bachelorette’s Dancing Transformation Surprised Fans",
+        "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSFJSV21sSjZOc1R4Y3BVdTU4RUFkZTVncE9fU3NhSXdMRGVfeHBMX1oxTldLdWFUUlFtV1ptOS1qaFFhcHZUb3ZwdEFXM2lwZTN6UFpnUlNyVGZHNXlYdFloWXZFT0xWa2ZQcm1jT3BZdEplX1AtOGJsaHdDblNvdzllX1RYdzAtN0VHOVBtdFB0NXV6aHZoVmFlbldYNV8ya1p4SmNfdHJLcDdVNmdxMTh0NWpaaEU0STVwcWJhU3ZiRFdxMHM1UUwxbHNrOVpJa05fRkZYeFctbXJJNHk1MFdselZGYkd2d2NJcUZITVNLVzJ5bDBvdEVMajcwX09UeU1UY2NteWU3dDhZeExIVWEwV0JIbGtfSlJCNXBKajdzNGdUN2oyeQ?oc=5",
+        "source": "NTNU",
+        "published": "2026-12-20T12:11:59.000Z",
+        "image": "",
+        "summary": "Hannah Brown Weight Loss and Fitness: Why the Former Bachelorette’s Dancing Transformation Surprised Fans NTNU"
+      },
+      {
+        "title": "MLB notes: Ex-Red Sox ace should feel great about Hall of Fame vote trend",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaU1qRjNwYzRJaG85MW52eXBTM1JENTFnaTFPLVV5RjRJWFNuZXFGQ1k4ZS1TSG1Fa0swMEE5c0Q4MllvY0sweEFrUFczc1lXLVRKRzdpUnNZR295NTRGQ0ZnSGtRSU9VLWY1VlZrX1h0YXN0YlFkRnJwREVLWG53VFBvc2tJWVluYmRndEtWWWRiZWFmMzI4Q3ZrRkVxX2RBTkVYR1hVUDlHdVg3b0hlM0IwNA?oc=5",
+        "source": "Boston Herald",
+        "published": "2026-12-20T10:31:32.000Z",
+        "image": "",
+        "summary": "MLB notes: Ex-Red Sox ace should feel great about Hall of Fame vote trend Boston Herald"
+      },
+      {
+        "title": "Pantonee's Aqua Splash: Color of the Year 2027",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxMEF2VHJXdTNPSUF6M2dsbjVhMnJQSS13ZTdybjhDUHQydWNWMm50cWdOY1BhbWVPb1phUmN2eXJ3eEZmTTJGSWJJenI5U1dLclo5QWtzQk5xQmpNSnAzeDhxR203c3BqRG5zdGY0aw?oc=5",
+        "source": "DesignWanted",
+        "published": "2026-12-20T09:08:00.000Z",
+        "image": "",
+        "summary": "Pantonee's Aqua Splash: Color of the Year 2027 DesignWanted"
+      },
       {
         "title": "The Rarest Flower Color in Nature is the 2027 Garden Color of the Year",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcERPdFRfOFVsMXZEbzlsNnY4eEs0ZXdSZU1oNHJYaXpabExhRmZ3Uld0UXVOekh0dmdIZ0IxZkU3Rmg1UFM5cmpNbHh5NWM4cGVSS0xaNWpCUTBZNlBxdFhhamEtZ0ZrcEhQVDQ3Qm05bGs5N2FubEVpWkVXWDl0QllGOFFfdW04Z2JrUzVrOV9vTVM4SnhTZ0Z1RlRJdTBpekZSRXFldw?oc=5",
@@ -116,6 +140,14 @@
         "published": "2026-12-19T21:30:00.000Z",
         "image": "",
         "summary": "Pantone's 2027 Color Of The Year Is A Refreshing Hue Inspired By Water House Digest"
+      },
+      {
+        "title": "Hidden Markov Regime Engine — Indicator by Forex_Vvip_Signals",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rRW5jUHQyVzBjZzhBYlJmMGQzbS1DeVpoeHBCNk5FaldfT1Y2T01Kb0JCU0RHbnBRMmQ5V0dfTzEySXZIaldUSzkweVlTaThFTUtMUWlyczluUTBPdjBHT21RLU5SNFNTSVVIT2g5M2g0Sk01UkZIekszMjA?oc=5",
+        "source": "TradingView",
+        "published": "2026-12-19T19:29:02.000Z",
+        "image": "",
+        "summary": "Hidden Markov Regime Engine — Indicator by Forex_Vvip_Signals TradingView"
       },
       {
         "title": "Christmas decor on vehicles could land motorists in court",
@@ -140,48 +172,16 @@
         "published": "2026-12-19T18:00:00.000Z",
         "image": "",
         "summary": "Regina business offers memorial ornaments as heartfelt holiday gifts 980 CJME"
-      },
-      {
-        "title": "Martha Stewart shares peek at her Christmas decor",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFJlV3EwLXBtVTZWSC1NSC1nbDM1cHJOR1FIYnZCNzZHR1VSaEt4bXB1STlsaXVtS1otbzJEMFRKSDdIX0plbmhUVVlTc281NnhUaUptTlU4ellITFZCOVNpeVE2SElwTEJfandiX040dy1NcDNjSWNHaDRfOXVPSVNLanBMRlJtcEZmNzExNzVNTWJtVUHSAZIBQVVfeXFMTmMzREVINlNIalF4QXdKQzc4cEdDNGxfREVodkxpcFNPZlZOSWszalRVam9aLXZlLWZ1WklCUWtlSWFWcG5JYkpDWHJFT1dNUlJQbExSRHJDODF4SHhTNGlCQ1BBY2ZFcGloTzFtQnZqb2F0OWNsVHhjRHpWNDhSOUZnb2ZIcGYtQzBpdDJnUHZLaUE?oc=5",
-        "source": "The News International",
-        "published": "2026-12-19T17:59:00.000Z",
-        "image": "",
-        "summary": "Martha Stewart shares peek at her Christmas decor The News International"
-      },
-      {
-        "title": "Have you seen the Color of the Year for 2027? Here it is",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQjdkTlRlWUpiY2tlMjJlNFBsX3R6RklEbFJCMl9PenhNUEdtMDE5dk1TMllzbURPdHdoX0RiTnh5X2ZESzF2cy1mZ25xQ1Z6WG1XM0F5NUw5VkZBaUwzQ1RzVHFaN2k0RUJyRmdRNGpUWDE5Mkt4bnpGUWwyeWV6SEtaUk4xVExnMzBRMFVObDNsaldKbF9OeUl3?oc=5",
-        "source": "Orange County Register",
-        "published": "2026-12-19T17:55:17.000Z",
-        "image": "",
-        "summary": "Have you seen the Color of the Year for 2027? Here it is Orange County Register"
-      },
-      {
-        "title": "Tish Cyrus's 'Christmas Coffee Table' is The Chicest Way to Add Last-Minute Holiday Cheer to a Living Room",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX0NZOGhwTGFqUlNqelpDTVRwUUJZdF9ncjhlckNrQnF3MElrZElNY1daem1wbDdaaExsZVAzLUVkdXRHWVh3aVVRdHpWNDBsaGVTTWJFbnJ0XzhWeERoOGhlSVZDR2lCMnJaV1l4SnZtN2UteENtVERMc2p1ZGtvRkNvSEpJWkNt?oc=5",
-        "source": "Homes and Gardens",
-        "published": "2026-12-19T17:30:00.000Z",
-        "image": "",
-        "summary": "Tish Cyrus's 'Christmas Coffee Table' is The Chicest Way to Add Last-Minute Holiday Cheer to a Living Room Homes and Gardens"
-      },
-      {
-        "title": "Design Trends: From Italian Sofas to Christmas Decor",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLXNRTGxnSXVmUXVEd2poYkxSaHQ2aFF2TjNRTkpMV05kb3lUYUpwVEVHRm5qYjM5blBndXppMXBRbWwtX2Joc000LWIycGprN3dQLUFpOUs1MnF3cHk4cjJpem1ZXzRlbHdUR0c0TDkwOFN5SU1FTmxTbV9EODJwNlh0SnZJMzVQaHlzQ0owMGctek1zaVE?oc=5",
-        "source": "Yahoo",
-        "published": "2026-12-19T17:00:00.000Z",
-        "image": "",
-        "summary": "Design Trends: From Italian Sofas to Christmas Decor Yahoo"
       }
     ],
     "shows": [
       {
-        "title": "Sotheby's Will Close 2026 With Its Highest Annual Sales Total Ever, and Other News",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkFlUTFWRWQ4X2NlNDVXV3g1VlY4MC1EOWk4TnlDNlhPYkhGcGt3TjJ3b2YxVDNXYUc4dUVxMU9TbHFuRXNJRVo1MzFfeGI0dlZsaHJMUFVLMEpLOG9ydHRHY1RTOHIxWVItQ19xRS1GNkdoTHdVczVyUlRLOFhRaDFTVDltSlJQbmp6cGRR?oc=5",
-        "source": "www.surfacemag.com",
-        "published": "2026-12-18T21:58:44.000Z",
+        "title": "two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcFlTd05OV0MyYnQ4ZzhqamtVUUZSb2d2YnczVzRPVGlqZEI0dEV3elNLRDVVaVZFZndFUnBTdkoxdVFyaW5qS2ZydzN4UzNWR3ZKMTBjQUp5Vkg4SDd0X0pYejJRdlMwRUVoR0R3Uk5mS1BiSnFjOGZidXI4VkNLaFlkSEVRQXVHVEZnS2h1UW8ySGtGSzBSamlfWEViSkpYNzV6cWZDR1FOQmdIYkJmRGdUQk5yRTlvLTZMTFczYzBWM0U?oc=5",
+        "source": "Designboom",
+        "published": "2026-12-20T06:47:44.000Z",
         "image": "",
-        "summary": "Sotheby's Will Close 2026 With Its Highest Annual Sales Total Ever, and Other News www.surfacemag.com"
+        "summary": "two corner-hinged doors shift configuration of brushed-aluminum and steel cabinet Designboom"
       },
       {
         "title": "TOP 10 installations of 2026",
@@ -250,12 +250,12 @@
     ],
     "retail": [
       {
-        "title": "Adam Engstrom loaned to Laval Rocket",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaXRNc3NjUGgxUXNrN0xyU1RYSkdwX3pSOERqS0lfSHF0UktZUGhSSmNYdnMzY3ZfT283dV9aNXNFblRBeXAtS3VET1lsQWttaV9HbUZvLUhnaXFnZlo3UVRqc0x6Yk5YclZqOVlKWExoWklVcFhibGVTZUUtYmJkc0w5NFIyZkpDQnhZ?oc=5",
-        "source": "NHL.com",
-        "published": "2026-12-20T04:32:35.000Z",
+        "title": "Dunelm's 'sumptuous' £32 bedding 'oozes style' and needs 'no ironing'",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQXV5WnozbDcyM0Y3c083bWx4dmwzOVpOT3lHZWlGc1o3LXFnYlNiYWJac2ZHME1MMFYzZG5jdHhMVy1FeV82UHV1Y0xfdldFaWFrTXZoNmV0enVGdDFfczNLck8wS0RhaF9hWGZCVjBjOW9td05lWFlsdEQwbHJiYkRBSHhiS3pWdkg2VC0tM3JramfSAZgBQVVfeXFMTkN3ZEpscDlMajRsU3NoX2tCdVRSQlJwMF9zOGVyVWplcEVDanFzODU3cVhlOXpHSW9adGlWcFZkQVNXZjlEZVdsa215dFZacVdiS3RBRzlwOVpxdGZaX0dPWTd4a3lsbmE4RGZEVERWRkF6UjR5Z09qMzdDZXF3cjFvdF8wVW9pV3NSWGY4V0pTWkJyZUlDbHY?oc=5",
+        "source": "The Mirror",
+        "published": "2026-12-20T07:03:00.000Z",
         "image": "",
-        "summary": "Adam Engstrom loaned to Laval Rocket NHL.com"
+        "summary": "Dunelm's 'sumptuous' £32 bedding 'oozes style' and needs 'no ironing' The Mirror"
       },
       {
         "title": "Bridge of Allan homeware store announces closure after eight years",
@@ -264,14 +264,6 @@
         "published": "2026-12-19T18:55:17.000Z",
         "image": "",
         "summary": "Bridge of Allan homeware store announces closure after eight years The Courier"
-      },
-      {
-        "title": "WATCH: Rush 11, Rock 6",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iMVc5V1FMcXNOUWxMazZLVEZENDNvbXlDQzlZMm1CT3BmM05FRjU1TWlHU1dRWkM3M3R0ZVJmdTF6MUdrMmpfeUpsUUV2blBVZHlNb19IMDVMSEpHWWtN?oc=5",
-        "source": "Toronto Rock",
-        "published": "2026-12-19T16:48:03.000Z",
-        "image": "",
-        "summary": "WATCH: Rush 11, Rock 6 Toronto Rock"
       },
       {
         "title": "Game Preview - LAK @ CBJ",
@@ -314,12 +306,20 @@
         "summary": "Countdown on for Merry Hill favourite as closing month set Birmingham Live"
       },
       {
-        "title": "Florian Xhekaj loaned to Laval Rocket | Montréal Canadiens",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMC10cXMwS3dWZWZsM0VXNEsteDRZQ2VhRU96aUdQTy1UUzNRblFQQXQtQWR0UVNXUzdVcHpLMmw2cTZ5eTV2bkNBQ2xFdXd5UFBUZC1kb3pGbHEwVkhlWlJlY1ZUQXRLdnZXUmxPU0wteHVuZzhIOUNMV242MXRyeDFDRmk0OWlsVWVzVw?oc=5",
+        "title": "Rangers vs. Predators: Postgame Notes",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQVNJaE5ldmRxbzFuQWFGOTZuWU1wcTdnRmVYekNGWDgwT1BWU0dXdEZTNHk3d1I0b0hqWThKSEtpbXo3OGtUc2lSdzJ0LVh0Z2lQV0s5NzB6ZnhoQmc2OE5tLVZkMDdqOGUtR2FWNDJzNmg1QVYtUjYyWFAxXzQ2YXVYbw?oc=5",
         "source": "NHL.com",
-        "published": "2026-12-19T05:29:53.000Z",
+        "published": "2026-12-19T03:37:05.000Z",
         "image": "",
-        "summary": "Florian Xhekaj loaned to Laval Rocket | Montréal Canadiens NHL.com"
+        "summary": "Rangers vs. Predators: Postgame Notes NHL.com"
+      },
+      {
+        "title": "Caledonia Gladiators Deliver an Early Christmas Present",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNay0yaVRMVjlKTlYwcFE4VExFY0F2enEyaF9BQUF4dHJpZjRxanBqbzJLbHlwNlh1bTU1MkZkUHV6N1N0dGJ6QVFPVlgwcmdpaG85OEt3R050cXVkY2RkUEJFcWNwS20wcGNVLXh1SFdWSDQxQjlmZHpDOUdnUnVSUHRWOVd6M0lZYk5LeHVCSy1WZw?oc=5",
+        "source": "Caledonia Gladiators",
+        "published": "2026-12-18T23:17:32.000Z",
+        "image": "",
+        "summary": "Caledonia Gladiators Deliver an Early Christmas Present Caledonia Gladiators"
       }
     ]
   }
