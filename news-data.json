@@ -1,106 +1,154 @@
 {
-  "generatedAt": "2026-12-21T05:40:09.577Z",
+  "generatedAt": "2026-12-21T15:20:27.867Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "BREAKING: Shah Rukh Khan’s King creates HISTORY at Gaiety-Galaxy; to have its earliest show in the WORLD at 5:30 am; bookings open to general public - Bollywood Hungama",
-        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQbjcwSllvTHcxRGxXeHBRVW1fNUlSRjRWX3FEWFpERGg2dW1nTEh4VTRweXA5czNwMGJLQWlCZXlWbTdNcjJtZk9yb296dEtrVW10bXJfY1UwdzU5czJtTzBNcFlBbHlZN1ZjM2FOYUswS1pINFRSbVJaYk95eXNRTFE5cE0xZnd2bV9DYXRuXzUtTjdpNm8wVlczdDQ2U2VqNG01QVBfeEZIRU9sOUh3MjhndGR0S2FTZ0UyNVRVMjJlWWdWZDZyX2hVa19ZU01NRXd6T2dpejdJc1Y4TnhtZTJxQkF6ZGRXQjBrYWRKMjJOOU9sSzNzNVIyNnp2c0VZVm9jams5eEJ6WkotaWF0d3JYZ1hidlVQaUFJRA?oc=5",
-        "source": "Bollywood Hungama",
-        "published": "2026-12-21T05:27:58.000Z",
+        "title": "EU and UK agree to suspend tariffs on each other’s EV exports",
+        "url": "https://www.theguardian.com/business/2026/dec/21/eu-uk-suspend-tariffs-ev-exports-car-industry-brexit",
+        "source": "The Guardian",
+        "published": "2026-12-21T15:07:24.000Z",
+        "image": "https://i.guim.co.uk/img/media/718602ea9c3c76fe8e4e943a9d293df813662d7c/657_0_4593_3674/master/4593.jpg?width=140&quality=85&auto=format&fit=max&s=e1c43e646e7004ee5a7124a1c917cf57",
+        "summary": "European car industry hails two-year delay of levies required under Brexit deal as it battles Chinese rivals The EU and the UK have agreed to suspend upcoming tariffs on each other"
+      },
+      {
+        "title": "Joanne Young is ‘hero of our times’, judge says, as Philip Young given life sentence for drugging and raping her – latest updates",
+        "url": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-21T15:04:52.000Z",
+        "image": "https://i.guim.co.uk/img/media/a5b81dcd19155a539ac0008674064e9a8d873f07/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=c1d0fd6572eb7275cb643afee06b3d34",
+        "summary": "Young, a former Conservative councillor, is being sentenced ahead of five other men who abused her at the couple’s Wiltshire home Opening the case against Philip Young, Sarah Jones"
+      },
+      {
+        "title": "Anglo American shares fall amid Chilean copper mine pollution crisis; Imperial Brands rejects fourth takeover approach – business live",
+        "url": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-21T15:03:30.000Z",
+        "image": "https://i.guim.co.uk/img/media/9f7788d608195ad47f68a4a87b205f4f647b35d3/160_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=6409e21974c6f4afe74f87325d8a23fd",
+        "summary": "Rolling coverage of the latest economic and financial news UK retailers are worried that January will be tough, as households struggle amid the cost of lving squeeze. The latest po"
+      },
+      {
+        "title": "Joanne Young says being raped by husband and strangers has left her ‘broken’",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/21/joanne-young-court-rape-husband-impact-statement",
+        "source": "The Guardian",
+        "published": "2026-12-21T14:56:26.000Z",
+        "image": "https://i.guim.co.uk/img/media/b4d88f6cb930d74a00945532b1be473cd25fca52/492_0_4917_3933/master/4917.jpg?width=140&quality=85&auto=format&fit=max&s=82b214875848de48a73c829b6434743f",
+        "summary": "Emotional victim impact statement tells of a life ‘filled with pain, humiliation, shame, anxiety and panic’ Ex-husband given life sentence - latest updates A woman who was drugged "
+      },
+      {
+        "title": "Amy Klobuchar appoints Representative Kelly Morrison to replace her in Senate",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+        "source": "The Guardian",
+        "published": "2026-12-21T14:54:25.000Z",
+        "image": "https://i.guim.co.uk/img/media/3a9e1149ab526bfcae3bf12ebc637a484c8ba1a0/458_0_4585_3667/master/4585.jpg?width=140&quality=85&auto=format&fit=max&s=c3c89194745cf24a5a0fd154c5e90678",
+        "summary": "The Minnesota senator, who will become governor of the state in January, made announcement on social media Amy Klobuchar on Monday appointed Kelly Morrison, a Democratic US represe"
+      },
+      {
+        "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+        "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "published": "2026-12-21T14:53:39.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+        "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
+      },
+      {
+        "title": "House to vote on bill to tighten export controls on advanced chips after Nvidia scandal – US politics live",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-21T14:52:22.000Z",
+        "image": "https://i.guim.co.uk/img/media/072498959c560560089b9e4c0abd7904e9cd3093/417_0_4167_3334/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=cfa840ef225a0c3a61a30a35d5389465",
+        "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email Minnesota Governor-elect Amy Klobuchar, a Democrat"
+      },
+      {
+        "title": "Paraplegic asylum seeker told she must take inaccessible ‘no-choice’ Home Office accommodation",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/21/asylum-seeker-no-choice-inaccessible-home-office-accommodation",
+        "source": "The Guardian",
+        "published": "2026-12-21T14:48:01.000Z",
+        "image": "https://i.guim.co.uk/img/media/c4ac42c6a2ca29c88fd4081129bed827f69ac222/1004_0_7201_5760/master/7201.jpg?width=140&quality=85&auto=format&fit=max&s=7cb72b4f7a34b6a604dbbe26de3277f6",
+        "summary": "Roberta Henry, 58, who has been paralysed for a decade, was told she must climb two flights of stairs or face homelessness An asylum seeker who is paralysed from the waist down was"
+      },
+      {
+        "title": "Luke Littler Accused of Breaking Little-Known Rule During Match at World Darts Championship - GiveMeSport",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObmNob3ZBSlF0bTBtTkhmVWVIYkFGRFRHNHNPUFFTYmlQU0dEeFBYTWwzeGhWNWI0U2xvQm95U3NwaTVmR0dQR0doVzdhcXNBbzN3clZlQ19Vck1FZnBCd2xzQ21WREgxeHJiUEQ5aEs2UlhMXzdFWWtCb3JZYjlEZjc5NjJhRVZOdXdaWDFTV3lDMF8zRVdZQW52c0tfT0Z6WFZj?oc=5",
+        "source": "GiveMeSport",
+        "published": "2026-12-21T14:43:21.000Z",
         "image": "",
-        "summary": "BREAKING: Shah Rukh Khan’s King creates HISTORY at Gaiety-Galaxy; to have its earliest show in the WORLD at 5:30 am; bookings open to general public Bollywood Hungama"
+        "summary": "Luke Littler Accused of Breaking Little-Known Rule During Match at World Darts Championship GiveMeSport"
       },
       {
-        "title": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
-        "url": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+        "title": "Burnham says he wants to ‘take action’ against those behind anti-Palace briefings – UK politics live",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates",
         "source": "The Guardian",
-        "published": "2026-12-21T05:01:25.000Z",
-        "image": "https://i.guim.co.uk/img/media/d68dcc3084d34d5d2cd271afd709eeda6d95c213/671_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=b225f373ae47fa3c463ebb5e78eb75ec",
-        "summary": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket Get our breaking news email , free app or daily news podcast Woolwort"
+        "published": "2026-12-21T14:40:49.000Z",
+        "image": "https://i.guim.co.uk/img/media/2ab565bca4de16692765af214cbbe6f271e9bff6/871_230_6033_4826/master/6033.jpg?width=140&quality=85&auto=format&fit=max&s=1719779d083a20789d666bdf45d4a51e",
+        "summary": "PM says investigation under way as No 10 continues to play down rift over scrapping House of Lords Andy Burnham said his pledge to tackle homelessness “isn’t just for Christmas” bu"
       },
       {
-        "title": "Medicine supply crisis putting patients at risk in England, pharmacists warn",
-        "url": "https://www.theguardian.com/society/2026/dec/21/medicine-supply-shortages-patients-risk-pharmacists-england",
+        "title": "Is China Breaking the World’s Economy or Exposing the Weaknesses? - Mapepeza",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZGRlQ0N0bERya3RhRjlkNlFVc19KOGJIZnMwcVF4S2U2Y29fZDJUSEhKT1NsdHlBWkV0dENTbE82bEdLcFdVTWdmLUlaOXpHdnQwenhXa2tDa19vSzlqNWZXalBsR2RoWUFvMjlYcko0T1lfTTFueExKenpFblJJOF9zWU1aajVKOEJtS1lNLVptb3FEMVhn?oc=5",
+        "source": "Mapepeza",
+        "published": "2026-12-21T14:40:32.000Z",
+        "image": "",
+        "summary": "Is China Breaking the World’s Economy or Exposing the Weaknesses? Mapepeza"
+      },
+      {
+        "title": "Ohio man rescued alive after being trapped bottom of a silo for nine hours",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/ohio-man-rescued-silo",
         "source": "The Guardian",
-        "published": "2026-12-21T05:01:25.000Z",
-        "image": "https://i.guim.co.uk/img/media/64d4a87e2d63f5bc4ea3d3926225dfdd6130bdf7/324_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=1598a952df5f030a945f07a3e050f5cb",
-        "summary": "More than 100 shortages flagged so far this year and nearly one in 10 are said to pose a high risk to patient safety Shortages of medicines have become an everyday occurrence in En"
-      },
-      {
-        "title": "‘Disgraceful’: UK researchers condemn new residency rules as threat to science",
-        "url": "https://www.theguardian.com/science/2026/dec/21/uk-researchers-residency-rules-threat-science",
-        "source": "The Guardian",
-        "published": "2026-12-21T05:00:26.000Z",
-        "image": "https://i.guim.co.uk/img/media/114733b3e4c094eb3016e3877cae2a03133b1c03/351_54_2894_2315/master/2894.jpg?width=140&quality=85&auto=format&fit=max&s=8829b1155944c59cb18efa35181f8314",
-        "summary": "Doubling of waiting time before skilled foreign workers can apply for permanent residency causing upheaval, scientists warn Scientists who have worked in Britain for years have had"
-      },
-      {
-        "title": "Thai police launch trafficking probe as 240 foreigners found on islands",
-        "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-21T04:56:57.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
-        "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say."
-      },
-      {
-        "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-        "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-        "source": "The Guardian",
-        "published": "2026-12-21T04:51:16.000Z",
-        "image": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba",
-        "summary": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water "
-      },
-      {
-        "title": "Israel suspected in Iranian scientist assassination",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-21T04:47:03.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797828402.jpg?resize=1920%2C1080&quality=80",
-        "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran."
-      },
-      {
-        "title": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
-        "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-21T04:34:18.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-09-04T051254Z_1416057861_RC2G13ADI4O2_RTRMADP_3_MALAYSIA-POLITICS-1797825081.jpg?resize=1920%2C1440",
-        "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election."
-      },
-      {
-        "title": "Frankie Valli, frontman with vocal group the Four Seasons, dies aged 92",
-        "url": "https://www.theguardian.com/music/2026/dec/21/frankie-valli-frontman-with-vocal-group-the-four-seasons-dies-aged-92",
-        "source": "The Guardian",
-        "published": "2026-12-21T04:31:44.000Z",
-        "image": "https://i.guim.co.uk/img/media/a1a24bc4cdfb01e9b04e7ca52dec1278db570f8e/0_1058_2912_1746/master/2912.jpg?width=140&quality=85&auto=format&fit=max&s=3f159dcac2ac28e06a06be2ef618c3b9",
-        "summary": "Leader of band whose chart-topping story became Jersey Boys musical was a powerful vocalist known for hits such as Working My Way Back to You and Walk Like a Man Doo-wop, psychedel"
-      },
-      {
-        "title": "Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
-        "source": "The Guardian",
-        "published": "2026-12-21T04:07:50.000Z",
-        "image": "https://i.guim.co.uk/img/media/1e6e783805a84dbdca0bb37732e2f081c5caf2a8/439_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=44f6b914894b836eb50b34c686fe0ebc",
-        "summary": "Mass rally in Melbourne CBD on first day of new parliament over premier Jess Wilson’s pledge to repeal First Nations treaty Get our breaking news email , free app or daily news pod"
-      },
-      {
-        "title": "Iraq, Kurdish authorities reach border deal amid tensions",
-        "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-21T03:41:30.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b289625ba-1797821989.jpg?resize=1920%2C1440",
-        "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders."
-      },
-      {
-        "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-        "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-21T03:20:39.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-        "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades."
+        "published": "2026-12-21T14:38:28.000Z",
+        "image": "https://i.guim.co.uk/img/media/9b708f59abfd4b7fc55a1d5e7bab8804fc659ee1/0_0_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=ef5d9d6726f4a26821f67ffc6a10f2b3",
+        "summary": "Rescue teams found man ‘buried up to his chin in a product with a consistency similar to extremely fine sand’ An Ohio man was rescued alive after becoming buried in a sand-like sub"
       }
     ],
     "ai": [
+      {
+        "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+        "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+        "source": "The Verge",
+        "published": "2026-12-21T15:00:00.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervis"
+      },
+      {
+        "title": "What is Yotpo? The third-party company in every cyber-attack email notice",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/yotpo-cyber-attack-email-notice-online-shopping",
+        "source": "The Guardian",
+        "published": "2026-12-21T14:00:38.000Z",
+        "image": "https://i.guim.co.uk/img/media/fcc2571d25b03ef10c1b3955d0d4e6fa844589ee/341_0_5303_4242/master/5303.jpg?width=140&quality=85&auto=format&fit=max&s=1ebf5835784924105f7d331154c44bda",
+        "summary": "Ikea, Liverpool FC and Kmart Australia are among thousands of companies worldwide that use the online shopping platform and allow it to store customer data Millions of online shopp"
+      },
+      {
+        "title": "Instinct is the first AI agent given access to Amazon listings",
+        "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+        "source": "The Verge",
+        "published": "2026-12-21T14:00:00.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI "
+      },
+      {
+        "title": "OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry",
+        "url": "https://www.theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry",
+        "source": "The Guardian",
+        "published": "2026-12-21T12:35:50.000Z",
+        "image": "https://i.guim.co.uk/img/media/8a3da7067948bc38e259ea32c36e8586b07df1e1/392_0_2917_2333/master/2917.jpg?width=140&quality=85&auto=format&fit=max&s=58b13ba7185296424abe89c24aad685d",
+        "summary": "Unusual communal behaviour spotted on Saturday after an OpenAI employee connected an unvetted, experimental model to the internet OpenAI has hastily shut down an internal model aft"
+      },
+      {
+        "title": "When we look at AI all we see is ourselves",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+        "source": "The Verge",
+        "published": "2026-12-21T12:00:00.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and"
+      },
+      {
+        "title": "Bank cyber-attacks: how to pick a second account so you can get cash",
+        "url": "https://www.theguardian.com/money/2026/dec/21/bank-cyber-attacks-what-can-you-do-to-make-sure-you-can-access-cash",
+        "source": "The Guardian",
+        "published": "2026-12-21T07:00:28.000Z",
+        "image": "https://i.guim.co.uk/img/media/c479cbfb9096ae113204df275ffe8b472bd74020/0_0_7212_5773/master/7212.jpg?width=140&quality=85&auto=format&fit=max&s=a096396d2dd1ee69c743251ddc92e18e",
+        "summary": "From a back-up account to a credit card, precautions you can take to help you if your primary account is out of action There has been growing concern about the threat to our financ"
+      },
       {
         "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
         "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
@@ -124,202 +172,154 @@
         "published": "2026-12-20T22:03:31.000Z",
         "image": "https://i.guim.co.uk/img/media/72f71c7648dac961d176464bcec81c1ed1797ed1/293_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=41d53a4811350bb3c4db46916a68b921",
         "summary": "Imagine how much it’s worth to hold an entire country’s food supply hostage. Can you see where this is going? They’re calling it the “Vulnpocalypse”. Driven by AI, designed to find"
-      },
-      {
-        "title": "As AI upends cybersecurity, ‘bug bounty’ hunters navigate a rapidly changing industry",
-        "url": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
-        "source": "The Guardian",
-        "published": "2026-12-20T14:00:07.000Z",
-        "image": "https://i.guim.co.uk/img/media/82a7df93003efe65c8d2c6044b2c4d64bb620cc6/508_0_4770_3818/master/4770.jpg?width=140&quality=85&auto=format&fit=max&s=b88db8ff14afe64fa4efd32f92a082c3",
-        "summary": "‘Software maintainers’ worry that an ever-increasing number of bugs will lead to major cybersecurity breaches In 2025, software maintainers like Daniel Stenberg began describing a "
-      },
-      {
-        "title": "The people versus the tech bros: reporting on a year of shifting power",
-        "url": "https://www.theguardian.com/membership/2026/dec/20/the-people-versus-the-tech-bros-reporting-on-a-year-of-shifting-power",
-        "source": "The Guardian",
-        "published": "2026-12-20T13:00:07.000Z",
-        "image": "https://i.guim.co.uk/img/media/265d229aad9f1a5228e00bd3cd1bda624e4bf3d4/579_0_6693_5357/master/6693.jpg?width=140&quality=85&auto=format&fit=max&s=508a37ae6f2271f6e93fa7e2585ff614",
-        "summary": "It has been a whirlwind year to cover the tech industry. But it has also been a reminder that people have more power than they realise Week after week this year, a group of tech bi"
-      },
-      {
-        "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-        "source": "The Verge",
-        "published": "2026-12-20T11:59:15.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, "
-      },
-      {
-        "title": "Slide two hands across the face: how experts create AI-related signs for BSL",
-        "url": "https://www.theguardian.com/society/2026/dec/20/slide-two-hands-across-the-face-how-experts-create-ai-related-signs-for-bsl",
-        "source": "The Guardian",
-        "published": "2026-12-20T08:00:03.000Z",
-        "image": "https://i.guim.co.uk/img/media/819788cf648d1900160a612540e2096ee77d1520/33_0_2636_2108/master/2636.jpg?width=140&quality=85&auto=format&fit=max&s=43e20392646e161ba8719d7c27e7c2b5",
-        "summary": "A team of 46 deaf scientists, educators and linguists share their process for adding 100 new terms, which included AI slop, chatbot and deepfake Inventing new signs for British Sig"
-      },
-      {
-        "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
-        "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
-        "source": "The Guardian",
-        "published": "2026-12-20T07:00:03.000Z",
-        "image": "https://i.guim.co.uk/img/media/ce0845237069786721d28e9ed0614fff296f3c35/2088_419_5104_4082/master/5104.jpg?width=140&quality=85&auto=format&fit=max&s=4e8c05ccd1429599de3a5d9e5f81e519",
-        "summary": "Tech is making it easier than ever for fraudsters to impersonate people, but there are ways to protect yourself Your sister calls and says her bank card has been stolen and she nee"
-      },
-      {
-        "title": "Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor",
-        "url": "https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse",
-        "source": "The Guardian",
-        "published": "2026-12-20T02:27:23.000Z",
-        "image": "https://i.guim.co.uk/img/media/016b42ef5b3365037da639af246c11a0b8ad800a/468_0_4680_3744/master/4680.jpg?width=140&quality=85&auto=format&fit=max&s=91ddf935c7c2a9268a249e199cc83801",
-        "summary": "With scores of businesses and millions of customers already affected, Australians are being warned to expect more AI-fuelled data breaches Reader callout: tell us your experience w"
       }
     ],
     "fashion": [
       {
-        "title": "By Malene Birger Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/by-malene-birger",
+        "title": "Sportmax Pre-Fall 2027",
+        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/sportmax",
         "source": "Vogue",
-        "published": "2026-12-21T05:39:02.000Z",
-        "image": "https://assets.vogue.com/photos/6afd77137cef98fe8a89a41b/master/pass/00001-by-malene-birger-pre-fall-2027-credit-brand.jpg",
+        "published": "2026-12-21T15:19:35.000Z",
+        "image": "https://assets.vogue.com/photos/6b23fcc9121216a9c5109f27/master/pass/00001-sportmax-pre-fall-2027-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "Elisabetta Franchi Pre-Fall 2027",
-        "url": "https://www.vogue.com/fashion-shows/pre-fall-2027/elisabetta-franchi",
+        "title": "Jacob Elordi Gives a Sweet Nod to Kendall Jenner With His Custom Hockey Jersey",
+        "url": "https://www.harpersbazaar.com/celebrity/latest/a74759498/jacob-elordi-custom-hockey-jersey-kendall-jenner-nod-aspen-colorado-trip-photos/",
+        "source": "Harper's Bazaar",
+        "published": "2026-12-21T15:18:39.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/711535d4-8cf1-47b1-b8d3-bc50af69d7a7.jpg",
+        "summary": "He’s all about “Kenny”"
+      },
+      {
+        "title": "Op-Ed: A Bipartisan Opportunity to Strengthen American Textile Manufacturing",
+        "url": "https://wwd.com/sourcing-journal/industry-news/op-ed-a-bipartisan-opportunity-to-strengthen-american-textile-manufacturing-ncto-1239503057/",
+        "source": "WWD",
+        "published": "2026-12-21T15:00:00.000Z",
+        "image": "",
+        "summary": "The November midterm elections reshaped Washington's political landscape, opening the door to a pivotal moment for American textile manufacturing."
+      },
+      {
+        "title": "Cos Taps Global Brand Ambassador Cai Xukun for Spring Festival Campaign",
+        "url": "https://wwd.com/fashion-news/fashion-scoops/cos-brand-ambassador-cai-xukun-spring-festival-campaign-1239507803/",
+        "source": "WWD",
+        "published": "2026-12-21T14:37:52.000Z",
+        "image": "",
+        "summary": "The campaign will be accompanied by an immersive experience in Beijing in January, part of a broader Asian expansion push."
+      },
+      {
+        "title": "When Garment Workers Speak Up, What Happens Next?",
+        "url": "https://wwd.com/sourcing-journal/industry-news/primark-bangladesh-garment-worker-grievance-helpline-1239506370/",
+        "source": "WWD",
+        "published": "2026-12-21T14:00:00.000Z",
+        "image": "",
+        "summary": "Nearly one in five garment workers surveyed in a Primark-commissioned study reported retaliation after using an independent helpline."
+      },
+      {
+        "title": "EXCLUSIVE: Alix Earle Steps Up Her Wellness Game With Gorgie’s New Limited Edition Energy Drink",
+        "url": "https://wwd.com/pop-culture/new-fashion-releases/alix-earle-gorgie-kiwi-lime-energy-drink-1239505639/",
+        "source": "WWD",
+        "published": "2026-12-21T14:00:00.000Z",
+        "image": "",
+        "summary": "The 26-year-old content creator is set to launch a Kiwi Lime flavor with the beverage company on Dec. 21."
+      },
+      {
+        "title": "Sportmax Pre-Fall 2027: Little Twists, Big Energy",
+        "url": "https://wwd.com/runway/pre-fall-2027/milan/sportmax/review/",
+        "source": "WWD",
+        "published": "2026-12-21T14:00:00.000Z",
+        "image": "",
+        "summary": "The design team addressed warmer days with easy-to-pack wardrobe staples that conveyed high impact with minimum effort."
+      },
+      {
+        "title": "Fashion Executives Need to Set a Practical AI Mandate for 2027, According to Report",
+        "url": "https://wwd.com/sourcing-journal/industry-news/fashion-executives-need-to-set-a-practical-ai-mandate-1239506869/",
+        "source": "WWD",
+        "published": "2026-12-21T13:52:00.000Z",
+        "image": "",
+        "summary": "A new playbook from Future Fashion Assembly and PDS Ventures reveals why skills—not budgets—are the biggest barrier to adoption."
+      },
+      {
+        "title": "Where Fashion’s Supply Chain Stands at the End of 2026",
+        "url": "https://www.vogue.com/article/where-fashions-supply-chain-stands-at-the-end-of-2026",
         "source": "Vogue",
-        "published": "2026-12-21T05:39:02.000Z",
-        "image": "https://assets.vogue.com/photos/6b212ae4b75ac8e5bc9d5b52/master/pass/00001-elisabetta-franchi-pre-fall-2027-credit-brand.jpg",
-        "summary": ""
-      },
-      {
-        "title": "My First Job in Fashion: Manolo Blahnik",
-        "url": "https://www.vogue.com/article/my-first-job-in-fashion-manolo-blahnik",
-        "source": "Vogue",
-        "published": "2026-12-21T05:30:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b256569be776b42085086f3/master/pass/-story%20-%202026-12-18T165344.424.jpg",
-        "summary": "The Spanish shoe designer started as an assistant at Feathers, the London boutique opened by legendary retailers Joan and Sidney Burstein. He didn’t do much selling there."
-      },
-      {
-        "title": "What Do Americans Want From Their Tailor? Richard and Molly Anderson Think They’ve Found the Answer",
-        "url": "https://wwd.com/menswear-news/mens-designer-luxury/savile-row-tailor-richard-anderson-knows-dress-americans-1239504266/",
-        "source": "WWD",
-        "published": "2026-12-21T05:01:00.000Z",
-        "image": "",
-        "summary": "The father-and-daughter team at Savile Row tailor Richard Anderson travel to the U.S. every few months, serving up a rainbow of colored checks, tweeds and lightweight separates for"
-      },
-      {
-        "title": "Bala Teams Up With Ulta Beauty",
-        "url": "https://wwd.com/beauty-industry-news/wellness/bala-teams-up-ulta-beauty-1239505877/",
-        "source": "WWD",
-        "published": "2026-12-21T05:01:00.000Z",
-        "image": "",
-        "summary": "Fitness accessory brand Bala joins forces with Ulta Beauty to bring its products to about 1,000 stores and online starting Dec. 26."
-      },
-      {
-        "title": "Tiffany & Co. Brings Its Private Residence Concept to São Paulo",
-        "url": "https://wwd.com/accessories-news/jewelry/tiffany-co-bring-private-residence-concept-sao-paulo-brazil-1239506941/",
-        "source": "WWD",
-        "published": "2026-12-21T05:01:00.000Z",
-        "image": "",
-        "summary": "The jeweler’s expanded Cidade Jardim boutique features a facade by Shigeru Ban, original works from Oscar Niemeyer’s archives and a trio of Bird on a Rock brooches created for the "
-      },
-      {
-        "title": "Robert Barakett Coming Out of the Shadows After 30 Years",
-        "url": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525/",
-        "source": "WWD",
-        "published": "2026-12-21T05:01:00.000Z",
-        "image": "",
-        "summary": "The designer has signed Pico Manufacturing for sleepwear and underwear and plans call for tailored clothing and womenswear launches next year."
-      },
-      {
-        "title": "Sunspel Targets U.S. Growth as CEO Raul Verdicchi Sees Market Becoming British Brand’s Biggest",
-        "url": "https://wwd.com/menswear-news/mens-retail-business/sunspel-u-s-growth-raul-verdicchi-1239504834/",
-        "source": "WWD",
-        "published": "2026-12-21T05:01:00.000Z",
-        "image": "",
-        "summary": "The brand recently opened stores in Willamsburg in Brooklyn and Paris that also showcase its womenswear."
-      },
-      {
-        "title": "They Are Wearing: Holiday Shopping in Berlin",
-        "url": "https://wwd.com/fashion-news/street-style/they-are-wearing-holiday-shopping-berlin-1239506962/",
-        "source": "WWD",
-        "published": "2026-12-21T05:00:00.000Z",
-        "image": "",
-        "summary": "With heavy downpours giving way to snow and back to rain, Berliners are fighting the elements in style."
+        "published": "2026-12-21T13:30:00.000Z",
+        "image": "https://assets.vogue.com/photos/6b256744091412cf396a872b/master/pass/-story%20-%202026-12-18T170044.732.jpg",
+        "summary": "As tariffs changed between order and delivery, and the cost of recovering a late shipment climbed, the year’s sourcing decisions hinged on adapting to uncertainty."
       }
     ],
     "markets": [
       {
+        "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+        "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+        "source": "CNBC World",
+        "published": "2026-12-21T15:16:25.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108471082-1793218589052-108471082-1793137958265-gettyimages-2300588268-AFP_D3UD8G4.jpeg?v=1795884525&w=1920&h=1080",
+        "summary": "Microsoft CEO Satya Nadella warns AI could make cyberattacks faster and more frequent, giving firms less time to respond and raising the cost of staying secure."
+      },
+      {
+        "title": "Forget the dot-com bubble. The AI boom looks eerily like 1969 — and a 35% S&P 500 drop could be next.",
+        "url": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21T15:05:00.000Z",
+        "image": "https://images.mktw.net/im-85505274",
+        "summary": "Just because the market hasn’t panicked and capitulated entirely in the fourth quarter, don’t think a more severe drawdown won’t happen, warns Panmure Liberum strategist Joachim Kl"
+      },
+      {
+        "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
+        "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21T14:59:00.000Z",
+        "image": "https://images.mktw.net/im-69618437",
+        "summary": "How to prepare your kids for those pervasive consumer installment loans."
+      },
+      {
+        "title": "The firm behind 2026’s viral AI doomsday report says oral health is a good bet for 2027. Here’s what it’s warning investors about.",
+        "url": "https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21T14:59:00.000Z",
+        "image": "https://images.mktw.net/im-80398551",
+        "summary": "Citrini Research went viral for an alarming artificial-intelligence doom post at the start of the year. The firm has some fresh thoughts on where investors should be putting their "
+      },
+      {
+        "title": "Capital One to buy Cars.com for about $993 million",
+        "url": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+        "source": "CNBC Markets",
+        "published": "2026-12-21T14:43:00.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108433896-1792439512411-gettyimages-2301016381-capitaloneheadsintoq32026report0009.jpeg?v=1792439656&w=1920&h=1080",
+        "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator."
+      },
+      {
+        "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+        "url": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+        "source": "CNBC World",
+        "published": "2026-12-21T14:37:49.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108554244-1795016014396-gettyimages-2305717102-6k4a2892_vmlaymeh.jpeg?v=1795016036&w=1920&h=1080",
+        "summary": "OpenAI is making a new model called GPT-Ada, which has been \"transformative\" internally, available through Voyager."
+      },
+      {
+        "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+        "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21T14:18:00.000Z",
+        "image": "https://images.mktw.net/im-37186273",
+        "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Micron next year."
+      },
+      {
         "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
         "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
         "source": "CNBC World",
-        "published": "2026-12-21T05:04:04.000Z",
+        "published": "2026-12-21T14:10:04.000Z",
         "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080",
         "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict."
       },
       {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-21T04:30:00.000Z",
-        "image": "https://images.mktw.net/im-88436405",
-        "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses."
-      },
-      {
-        "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-        "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-21T04:15:00.000Z",
-        "image": "https://images.mktw.net/im-87755380",
-        "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”"
-      },
-      {
-        "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
-        "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-21T04:11:00.000Z",
-        "image": "https://images.mktw.net/im-57862345",
-        "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work."
-      },
-      {
-        "title": "Nvidia customer Megaspeed could face further action in Singapore",
-        "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+        "title": "Treasury yields rise as holiday-shortened week begins",
+        "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
         "source": "CNBC World",
-        "published": "2026-12-21T03:38:01.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108557352-1795441644995-gettyimages-2304467664-boivin-illustra261113_npoNv.jpeg?v=1795441697&w=1920&h=1080",
-        "summary": "Nvidia customer Megaspeed could face further action in Singapore, days after the U.S. blacklisted its Indonesian unit over chip diversion risks."
-      },
-      {
-        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-        "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-        "source": "CNBC World",
-        "published": "2026-12-21T01:35:58.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
-        "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding."
-      },
-      {
-        "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-        "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-        "source": "CNBC World",
-        "published": "2026-12-20T23:45:53.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108549236-1794422029821-CNBC_INVSTNG_CLB_BB_110626_0338.JPG?v=1794423061&w=1920&h=1080",
-        "summary": "There are meaningless technical indicators, and there are meaningful ones."
-      },
-      {
-        "title": "SpaceX aborts Starship test flight due to fuel leak",
-        "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-        "source": "CNBC World",
-        "published": "2026-12-20T22:39:30.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108551595-17946921552026-11-14t212643z_1486324575_rc2xnoaitehx_rtrmadp_0_space-spacex-starship.jpeg?v=1794692167&w=1920&h=1080",
-        "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said."
-      },
-      {
-        "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-        "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-        "source": "CNBC World",
-        "published": "2026-12-20T20:06:14.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080",
-        "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act"
+        "published": "2026-12-21T14:05:11.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&w=1920&h=1080",
+        "summary": "U.S. Treasury yields were slightly higher on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading."
       }
     ]
   }
