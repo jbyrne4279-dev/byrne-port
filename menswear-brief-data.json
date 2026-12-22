@@ -1,748 +1,139 @@
 {
-  "generatedAt": "2026-12-22T10:13:50.033Z",
-  "total": 108,
+  "generatedAt": "2026-12-22T19:22:37.633Z",
+  "total": 18,
   "buckets": {
-    "catwalk": [
-      {
-        "title": "What Does Black Tie Mean For Men Today?",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVzgzeGFqTVc2dk8zbmM0cUd1ZmxtTDFCd3J0VEthLUFjcThCYXc0T21fblByck15RXZMS0kzbnNqWXA1blBCRW1qYUUyT2sxT1FmcENRTkxrUHBINWtnWmduemYySWlDb1JUVXU2c25rWldMNC1xOHh4OEZWQXhHYTBjcy1jQnMzTndySEVvZE1lZWc?oc=5",
-        "source": "Harper's Bazaar Singapore",
-        "published": "2026-12-22T06:35:19.000Z",
-        "image": "",
-        "summary": "What Does Black Tie Mean For Men Today? Harper's Bazaar Singapore"
-      },
-      {
-        "title": "10 Years After ‘Train to Busan,’ a Daughter Calls Her Dad in ‘Colony.’ Someone Else Answers",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHhTanByLVFxR3R6Zmp3MnE4UV9MLTJPR0p1UmZLZzBlY2g0d3E2TDlqRXNqN0ZFWmpGRW5RbTV5N280X0FJNzJhb0dfeW1ZaVgtSVc1UlJIcTdjWDQ2d2dWc3pkek9YdkMwbzhGMlV2MVFqeWRqSHRjXzFyVUNFTHhUUEhQWXhtNmVVbGkyRmx2eWdIc0prQm5ERnRKdVNrZ3dEWmtCNDNqTXg0aTl5Y0Rn?oc=5",
-        "source": "Creepy Catalog",
-        "published": "2026-12-22T06:23:36.000Z",
-        "image": "",
-        "summary": "10 Years After ‘Train to Busan,’ a Daughter Calls Her Dad in ‘Colony.’ Someone Else Answers Creepy Catalog"
-      },
-      {
-        "title": "Paris Fashion Week Menswear Fall/Winter 2027-2028 Official Schedule and Participating Brands",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1pBTmFhbk1taEhQd1gzWTlpb0huWVBiaElVcW1UOWg0N045UGxtOEN4UG9oTUlWYXpxRS00WTJFc1VfaXZtT1o1TjJDRXVMa1d0bTBuaE9SNDU2Z24xTDdYYzZRemY4UEk5LVUtMmdoOWFUYjFzZXNlSUczZzNZWU5FU2h6ZjdRNVFuSWFEaDZpVmtWMmtCazN2SWg?oc=5",
-        "source": "Oui Speak Fashion",
-        "published": "2026-12-21T23:03:07.000Z",
-        "image": "",
-        "summary": "Paris Fashion Week Menswear Fall/Winter 2027-2028 Official Schedule and Participating Brands Oui Speak Fashion"
-      },
-      {
-        "title": "Hermès, Louis Vuitton, Dior Homme, Saint Laurent: What to Watch for at Paris Men's Fashion Week",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOblRkN0xGY2Vvd25VbUdtRGlBS2NBNDg4eUUyU1hLeTIyXzNqMzRFbnRQMnJxTVpiQU9INnlNOEdvUm1qMjZsR0lQWnF2Zmx5TmZ4dm5MdVg3bjl0NzY5Q01WT00xcVJOSzhaSHVqdVhxLXc0RUV0TlZvdzQtbXFYeGFvNEFoRGlJVk1wU3FiRnktSGFENGxyWQ?oc=5",
-        "source": "marieclaire.ua",
-        "published": "2026-12-21T21:00:09.000Z",
-        "image": "",
-        "summary": "Hermès, Louis Vuitton, Dior Homme, Saint Laurent: What to Watch for at Paris Men's Fashion Week marieclaire.ua"
-      },
-      {
-        "title": "Who Is Simone Rocha? Why the 'Subversive' Designer Just Won Menswear Designer of the Year 2026",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQX2c1bVNPdWR4dU1NeExjUUU5TVZ2TDZRT2xUeU91MEFVZjFxQ3ZVNGhGTFV2RUdrWnFKMHlPcGRtVjJoM2M0bXpkZnBVbzVISVItMXZGekFDSkZzV09zMGRLSTByNXFyS1FlMTBxTGRMb2d1R2pMTEF2WnhieU1lTzdQNVVybkY1YVhDWm1KNVk?oc=5",
-        "source": "Fashion Times UK",
-        "published": "2026-12-21T20:38:38.000Z",
-        "image": "",
-        "summary": "Who Is Simone Rocha? Why the 'Subversive' Designer Just Won Menswear Designer of the Year 2026 Fashion Times UK"
-      },
-      {
-        "title": "From Zegna to Giorgio Armani: Who Will Showcase Their Collections at Milan Men's Fashion Week",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUtIWmxhUV9aYV9BVkM1VWptb0VwOWpMWGUxZ1RudXQxTm5TenV3WnhuMm15YXN0VGlnOEdsR3VaWjZ5Y01ia1RkTFJQQVpvdXBBZzhBTlVZcjUtRnROQmxjZ1Z4bE5hWm5OUXdBUDZyS3BSNklUMkw5VFJTaXYzRDVVZ0ppbWhsOXlzcWdfUDQwNFRHbXdB?oc=5",
-        "source": "marieclaire.ua",
-        "published": "2026-12-21T20:00:29.000Z",
-        "image": "",
-        "summary": "From Zegna to Giorgio Armani: Who Will Showcase Their Collections at Milan Men's Fashion Week marieclaire.ua"
-      },
-      {
-        "title": "Paris Fashion Week Men’s FW27 Unveils Its Official Calendar",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUxrMUFTQ2pYUzBFYnFla1dBV2pRZzBVeWVuSTZFcXFyQW9HX1BhTkltZC11dUJLd1huejdveG1qWkFncWVvYVlrQmJYOU5nUzRwV3d0c3RXVnVyUDQyUlJIcXdZQURhUEFYMjIwV3VuUU5LYi1kVlM5S29UYS14bmY3R2E?oc=5",
-        "source": "dscene magazine",
-        "published": "2026-12-21T19:59:58.000Z",
-        "image": "",
-        "summary": "Paris Fashion Week Men’s FW27 Unveils Its Official Calendar dscene magazine"
-      },
-      {
-        "title": "Paris Fashion Week Fall-Winter 2027-2028: Men’s fashion shows to watch via livestream and video",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOV3FRdWJNMHh6ZjNlVi1OUjM4SXVPb09QeHJNQUNVbmQyZ05EZXotbFBPOTlaQk5oS3hVQjNTNERVRkRXZWdaNUd0N09TdFFURDYyWjRhdjBHRVZsQzJ3bDluY3dtcmdHcHpRbjdBYk9vMGdBQjNmSFhOcmhmZERyOHRvTEFjOFRHQkJRZnZCZGtwbDhGVUhKRUstNng1RGNZUjZ1elV6VVBUTW5GLVl2SXIxLXdxWjBXMUg5czM0RC1PbW42ZFRyTG00Mm5RQ1RYcGdQUVlISzlUT1A3VWF0WGo5dWZtQWhHMmJEMW5UY1VCLWpsSXlDandkSWNwaUI0Mm1ENWJWU05CZHM?oc=5",
-        "source": "Sortir à Paris",
-        "published": "2026-12-21T16:50:16.000Z",
-        "image": "",
-        "summary": "Paris Fashion Week Fall-Winter 2027-2028: Men’s fashion shows to watch via livestream and video Sortir à Paris"
-      },
-      {
-        "title": "Paris Fashion Week: Provisional Schedule of Men’s Fall/Winter 2027–2028 Fashion Shows",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZW92cTNFd3pWREtSN1ZVTmE0VzRDYlZOclBqNGNkUm4ydU1QajR5T24xNFBxTTk0a2RrRllIS2tQbVY1eEFZVTlfQUhnWXlITGwySEU3YlV4blA2RDlOcFI1ajVQa2JfcVEwOFhxdWNibHdNTGtPSVU0aU5ZazVLUkxpZkRoZ004elR2MlVFX29Qc1pvTVNPVjY0bXItTVd4eXRvN0Z2aWFKUEZ0Tmt5TVByTVZXX3JCOS13SHVQekpNclFMdHVKTXZSY2pXYW9WV1JxMjJiV3ltSXNKdVBtM3doek9DVlRobkJpTW40QVVqT0d4cWtyQU9uaDB4QQ?oc=5",
-        "source": "Sortir à Paris",
-        "published": "2026-12-21T15:41:54.000Z",
-        "image": "",
-        "summary": "Paris Fashion Week: Provisional Schedule of Men’s Fall/Winter 2027–2028 Fashion Shows Sortir à Paris"
-      },
-      {
-        "title": "Odio Mimonet Celebrates Three Decades In Fashion, Debuts Menswear",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcE94NWczSVpXV3dQcUVmYWt1c25pcWFTcjB5YzBxMjZVWkE1R0FJR2xzT1hJdW5wMlM0MTkwTzA5NmI3ZTRYemNTZzRWblRETmdkN2dsSzdGdzQ2Z3V3RGdZTjhtMWotWF9qWnRiekc0eUJzVlBZUjI3THJ1aFJWR3dwOXYwR2p4Mm84MTM3TQ?oc=5",
-        "source": "Arise News",
-        "published": "2026-12-21T15:06:32.000Z",
-        "image": "",
-        "summary": "Odio Mimonet Celebrates Three Decades In Fashion, Debuts Menswear Arise News"
-      },
-      {
-        "title": "Paris Fashion Week Men's January 2027: More catwalk shows, fewer presentations",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbEk5R1E2dUgwT2syMWEybmJ5bXgyNGVXN1liZVVma3NFSGNJQkFCZU11bEVOUDlWX1dxVmowRHJxMDRXNENrZF9IYUx6bFRNZjdTS2dLN3VLalpOREVsREotVUtEc0hxWW5Gam1lelhlb09Gb3c1cXRkTlRmaVREWl9WbVpnYzhlT0NKaEdzQmxnc2gtUWtRYVRYTFlmLVd3NTVEb1dGS0RBbDNnUnhNN2tfaUZDUWRLTGZaX2VueDNsb0M2d1p3?oc=5",
-        "source": "FashionUnited",
-        "published": "2026-12-21T10:10:29.000Z",
-        "image": "",
-        "summary": "Paris Fashion Week Men's January 2027: More catwalk shows, fewer presentations FashionUnited"
-      },
-      {
-        "title": "How NFL Tunnel Walks Became Fashion’s New Runway",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNnJNd3VNWXlLX0s0UVQyWWtST2NEb3dmbEYzU1htRUZ1SVBZTXdvU0dDakM5cjhLM0xaYklacjl6NUpKd0NLeWF6RnRhcFhDRnI5Z3lrTzdoa0prRkdNTkI4ZkM4X0VxdVNQMkhlV0xXWFBhcmlDeHFuYlA3ZGl1YWU2MUdBWW1I?oc=5",
-        "source": "Men's Journal",
-        "published": "2026-12-21T04:35:00.000Z",
-        "image": "",
-        "summary": "How NFL Tunnel Walks Became Fashion’s New Runway Men's Journal"
-      }
-    ],
-    "aspirational": [
-      {
-        "title": "| Who won the apparel market in 2026? five brands that stood out",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbUJBVkQ5U2RURE0xU2tXWmJKaEoyWFM2RUVOT1ZhTmtpUDBncjJrX21DcmJ5NTRUTHJIdWZLZkJvYVYwY09vaUVGczdGVmhocXItYmNtMFRFdkJuVGdnZEl2enotYzlEN205WnJZSjhUVzFoN2xlRG1XM0R6ejU3SXg0U2lPM0hUTzJhdEFLOWFJYmpXY2hvZjdFaVR0aXF0YXctWGZDNnNLcnRwRmVPTC1aVmpESTlDdHRyQm9qTm5kYlcyYmdMUUxYU1dnclVyYVRxZ1JJQWZRYjlrR0VhUXFKbw?oc=5",
-        "source": "Fibre2Fashion",
-        "published": "2026-12-22T05:14:10.000Z",
-        "image": "",
-        "summary": "| Who won the apparel market in 2026? five brands that stood out Fibre2Fashion"
-      },
-      {
-        "title": "Tom Ford Fall 2026 Eyewear Campaign Review",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkYTI2ZS1ORklBc2xHVWRhUGZXeGg1WlZTMHNWSGdFcnZQeVMtTDF6ck01TUtzTV8tWDhiYXdXSGtCWHNoY1JmUEFsdlM2cmFVY3cwN0NDWW4zRHdPT01tc0FEVVdCc2k5Y0paYlFHVzRRVEU1eU5TblQxZks?oc=5",
-        "source": "The Impression",
-        "published": "2026-12-21T20:55:37.000Z",
-        "image": "",
-        "summary": "Tom Ford Fall 2026 Eyewear Campaign Review The Impression"
-      },
-      {
-        "title": "Paris Fashion Week Men’s FW27 Unveils Its Official Calendar",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVUxrMUFTQ2pYUzBFYnFla1dBV2pRZzBVeWVuSTZFcXFyQW9HX1BhTkltZC11dUJLd1huejdveG1qWkFncWVvYVlrQmJYOU5nUzRwV3d0c3RXVnVyUDQyUlJIcXdZQURhUEFYMjIwV3VuUU5LYi1kVlM5S29UYS14bmY3R2E?oc=5",
-        "source": "dscene magazine",
-        "published": "2026-12-21T19:59:58.000Z",
-        "image": "",
-        "summary": "Paris Fashion Week Men’s FW27 Unveils Its Official Calendar dscene magazine"
-      },
-      {
-        "title": "Who Was Your Best Dressed Of The Year: Menswear Edition?",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOFVHcDI0Nm93UFZxNElqNDByUGVzb1pnU2ZSOEVveVlEeXpGSEcyalVERlRuRFRKVW1mbHo0eTdSU3d5YjVXbDZYRmVQbWdCS3FzbWlrZ2ZmbE1LUHpUWkdEclVFcGxRUnNDSmNRRHltSkNCTHdmNEtyVGVQV1d1eWJ0ZkdlOVM4SkJlNThkanQwMXJPbEIwTVpEeGlZMUZUSElFamhORDlmNFNO?oc=5",
-        "source": "Red Carpet Fashion Awards",
-        "published": "2026-12-21T19:59:53.000Z",
-        "image": "",
-        "summary": "Who Was Your Best Dressed Of The Year: Menswear Edition? Red Carpet Fashion Awards"
-      },
-      {
-        "title": "Moncler Group Brands Guide: Moncler and Stone Island Explained [2026 Update]",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1pSmV6UVM2RGZaSk5qYVFzclZvWnVxT0ZOQ2tnbXRmV3hzQUp6YjNRM2VfSGNhd0pUNEdoYzhVMy1tUUN2ZkYtbTdNOGJZUVFVQ1RGNDNjXzBvTDhtNUd2WkJCQ2tfZw?oc=5",
-        "source": "Oui Speak Fashion",
-        "published": "2026-12-21T17:13:30.000Z",
-        "image": "",
-        "summary": "Moncler Group Brands Guide: Moncler and Stone Island Explained [2026 Update] Oui Speak Fashion"
-      },
-      {
-        "title": "Ermenegildo Zegna (ZGN) chair Zegna disposed of 154,981,350 units",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRk9IN01lSDd1TTBXNHlNWEhHUVpUeE90ZnRvTGotcjBrRHlMNFNuQkw0dHlyRExhVFdfQ3ZSYTJlbDVOYzYzX3l1WHlDbGFDMTFrMEREM254LXBpbWFXcU04RjdhcGpKQlVrUXhQQVZJU2hVQ0VHZU9iQS0wbGZzejZJSlBLME9jb1RMVmJXZ3J2S0NqT0xWWVdzcW9nUGIyam10N19DelpCeWgxZm14THU4bEg?oc=5",
-        "source": "Quantisnow",
-        "published": "2026-12-21T15:49:26.000Z",
-        "image": "",
-        "summary": "Ermenegildo Zegna (ZGN) chair Zegna disposed of 154,981,350 units Quantisnow"
-      },
-      {
-        "title": "Brooks Nader Makes Winter White Seriously Daring in Brunello Cucinelli Top",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjB2RkNIWkFSZXhHN194dVcwTTNyX1puVDcydFBYd0FieGQ1SnJLNHhORXNBd2RUZ1BlcTRnWkZHVzZnUXZIeHJ4OU9KLW52YTFhN1o2eFUzMk9vb053NUxtMmFybTNqeHdrTDltaEZDMElBZF9XNWgyYUJmelpwRkdNYw?oc=5",
-        "source": "AOL.co.uk",
-        "published": "2026-12-21T12:48:31.000Z",
-        "image": "",
-        "summary": "Brooks Nader Makes Winter White Seriously Daring in Brunello Cucinelli Top AOL.co.uk"
-      },
-      {
-        "title": "Mytheresa and Brunello Cucinelli host a breathtaking mountain-top takeover in Verbier",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQc280cWZDZnVrenpxUUtweHd5Z0hLSzJCSTVyNi1jS1VNUjBhaDRMTU0zVF92UXVXVkNkcFRwb3o1UUloODhUb2lUaTZ5Tk1JLThNdWRTQUl0cFhTZHltUWU5NmNxNnVxUlFGS1d3WER1Ym53M09WWGppanU0d2NzakFuaGRLczI3TzdZc2pQWlFrdw?oc=5",
-        "source": "Harper's BAZAAR",
-        "published": "2026-12-21T11:43:57.000Z",
-        "image": "",
-        "summary": "Mytheresa and Brunello Cucinelli host a breathtaking mountain-top takeover in Verbier Harper's BAZAAR"
-      },
-      {
-        "title": "Sleigh the day: Macy’s Last Minute Gift Sale is a procrastinator’s dream",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaTcyQ3g1by1KUFRDSkVNNndYZDR2MnlWT01LbTJkMDVVRklMRllmeU9HeWNvY2dNRXRSSVhMVlZsU0NEal92d05JUENHT2g5SjNEMGZtUUVLdWZVYTNrTlMtNy1kX01Xcnk2bnVqLTBZU3hlbENhWDlzdDVEanluSFlOekVJZmUxMkRHU2xNdEc0el8yNXNrRDZTWmt2TWFERHdwaVptTkdlblBPVGtRT2FLdw?oc=5",
-        "source": "New York Post",
-        "published": "2026-12-21T10:30:00.000Z",
-        "image": "",
-        "summary": "Sleigh the day: Macy’s Last Minute Gift Sale is a procrastinator’s dream New York Post"
-      }
-    ],
-    "online": [
-      {
-        "title": "The best men’s sales and fashion finds of the week",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOV9wb1BMenhvQWdNR21LU1JQRFlwTWRyQlFZLXFsOW96dXhtMUVlZEZRYkxNSWVybVVMSmVLR3NQR2FBanR3ZU9MYUJRWW1Qc2p1LWFuTkg4dUdsM3VGRi1KS084bjhTRnV6dGNsVWxlTXM3REdMMDY2dnJCcWdST004aw?oc=5",
-        "source": "British GQ",
-        "published": "2026-12-18T14:27:55.000Z",
-        "image": "",
-        "summary": "The best men’s sales and fashion finds of the week British GQ"
-      },
-      {
-        "title": "Skims CMO, McQueen creative director and more: this week’s fashion retail people moves",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWUF5aElCUTlVQ3F6MVV5dGlTaXdPNW5KdlVCbVI4VWVXbVRpbFU1dEF5MUxKM09XYi1BOU53NmMzMXMxR1E4T1NRTThaOFpQWEpYbnJpWmlDYTloMkhTckd4TTlnZ09CY0pkanVzbnJKQUh4V3l1a09RSUMzRXhzQlF0d2p1N1FoNkczUDZOdjRGRjdIWVpLTE9yMGc2MXhNbWcxQ1dQbE9zTF9yNnc?oc=5",
-        "source": "Drapers",
-        "published": "2026-12-17T23:41:10.000Z",
-        "image": "",
-        "summary": "Skims CMO, McQueen creative director and more: this week’s fashion retail people moves Drapers"
-      },
-      {
-        "title": "The 20 Best Menswear Deals of the Week",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QSkxtaF90SmdSeUhqTmdtMlpYSFh6azZqSW5xdFhNRUFOOXBjZWVRMDltbk9UNUJOY3BGMHJSeXVrVklCWFNXUXp1VFl3NmkybnA0N3p3eDh2SnIwSTAzag?oc=5",
-        "source": "GQ",
-        "published": "2026-12-17T21:01:02.000Z",
-        "image": "",
-        "summary": "The 20 Best Menswear Deals of the Week GQ"
-      },
-      {
-        "title": "The Best Chelsea Boots for Men Who Appreciate Good Shoemaking",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nWW1seHl2WE5vZ2dBV0RjME5ZQll2TlRyUC13czM0UWZmbmpveWlKWlZjVzZzMVpvRGk3S1I2SXExZndORkpJdWdkSVJiRWNvLWJTWDhtcEZsVXFMQUE?oc=5",
-        "source": "Style Rave",
-        "published": "2026-12-17T19:52:42.000Z",
-        "image": "",
-        "summary": "The Best Chelsea Boots for Men Who Appreciate Good Shoemaking Style Rave"
-      },
-      {
-        "title": "A fashion writer’s guide to the best high street clothing shops",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUzBzbURLU2RXNUVaYzIwTk5QY0hVQ28wdFpsdHlMbmJJQ012Q2draGJGZnFseFZBZ1ZoS3dfVjFpVTFQeFpRSy1sbGRwajVWT2kzTjJHRW91TUhDU3NMblh6MzZIUTJNcGVWaFNncGkzeXk5ekp5LXpPWU5YRFlNM01HWmUwSU05LXlxak9XcjNNc0JmZHBJdmFjQU94TkwtLWdaTGVyNkpVa0VCM1lHbw?oc=5",
-        "source": "The Independent",
-        "published": "2026-12-17T15:11:00.000Z",
-        "image": "",
-        "summary": "A fashion writer’s guide to the best high street clothing shops The Independent"
-      },
-      {
-        "title": "The best ties and tie brands to bring your suiting to life",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sVVBsaWQ2WGRVWDhUQ3dmb01jcFVWTkdLODBVR0dQdUR5NzJ2TlhsSnYxOHAwVmk1TGZ4VnNINkJ6d3NhdlNaUS1NcHdWTVcwMG43NDh5MElQYkJKb0xfOXZ5TE9fZw?oc=5",
-        "source": "British GQ",
-        "published": "2026-12-17T13:53:31.000Z",
-        "image": "",
-        "summary": "The best ties and tie brands to bring your suiting to life British GQ"
-      },
-      {
-        "title": "AI-powered men’s fashion startup Holy Drip in talks to raise seed round from Peak XV, Cred, Activate",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQMU5JTFdvalctSl9rdG5GQ3ZzSWZaUkRicXphREEzalZLdlhNZUZhd0dkVHQ3Xy1JTFREX2hETTFwbC02OC16anA0bTMxTXFFeUZSLUJxQ3VvOVhVQVJVUWlTb0RpMDVJUXdpODVEVGZZNDUwLWdQUkpQWUF4TWJ5a1JmcUVOS3BrR0E4dXZSY2VHQTc3WmN6MkYwVVZpOUU4QS1KOFAzNkswdTdrUlpxVWFOUUdnMlBjSW1TRkMtLUpkRjVYVGlUc182NktUT1p3ektlM1p5MTBPVkxwaXlWeGhjSC1HTjZVd01qT3VFaDNiUmtfZUHSAfsBQVVfeXFMTU5YU0hFYW9NSnFYdkJqc1FMZDVlWGVhXzJIdGJEejI1dUhpenpnNTc0ckt1MFFWMTdDdi1Vc0N4UHlwS2IyeTNPQVdRT2VXM0hoOG9ZYm8xanVwT0NRTjhqNHJ1ZkFqanZVOUluWEU3eFg4WnNQTTZsbnRvc3VTZURPZ2x6ZXRvN3BGS0hoYlRldFBSUjllczhCU254SjJPSFdlUkpQeHJxX3JfWnI2VURzQWRtRXVZT1AtYlRNeTBDajd1cHZZR0lSMUVSTGhscDJDMFotSVZ3QjRveEsxcE5vb1o3cmRZSkUxZk9DNklhSzFSV0Jpc1NXXzg?oc=5",
-        "source": "Moneycontrol.com",
-        "published": "2026-12-17T11:15:27.000Z",
-        "image": "",
-        "summary": "AI-powered men’s fashion startup Holy Drip in talks to raise seed round from Peak XV, Cred, Activate Moneycontrol.com"
-      },
-      {
-        "title": "25 Best Men’s Sweatpants – Look Good and Feel Cozy in 2026",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BenFyME80ZGdHVzBQUmM2OGJld1UwUG80SkptbTZyT0dtVmFxQmFuTDRpQnI0NmxWX2tyRFJNT05BQS1McGlXLW9VNlZtZlE5dHJjdE9LY0dEVEY5d05ZcE9LaDNHcU1Sb0E?oc=5",
-        "source": "FashionBeans",
-        "published": "2026-12-17T08:00:00.000Z",
-        "image": "",
-        "summary": "25 Best Men’s Sweatpants – Look Good and Feel Cozy in 2026 FashionBeans"
-      },
-      {
-        "title": "12 Best Men’s Online Clothing Stores in Australia",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqTFRkZGpVVE1WRUY1TGFYTE9tT3Y0WkU4QVVLZEtmelNVSFJwR3RQNFlqY21qTGp5dVI1b0Z4MWxIWWwyYWxQQnU0X2ROZTJmVDZrVWxIRmVweEFQSlpHS2VwTUxESVNQR1NoeW40ME92R013NmR5VWRR?oc=5",
-        "source": "Man of Many",
-        "published": "2026-12-16T08:00:00.000Z",
-        "image": "",
-        "summary": "12 Best Men’s Online Clothing Stores in Australia Man of Many"
-      }
-    ],
-    "retail": [
-      {
-        "title": "H&M exits textile recycling startup it co-founded",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVTBwSFpiY2xOc0ZiLUxQV0YzalBsM1ZjX2pWNjJQVUo2d3c1QlhkM0REY0EyRlpXbEEwSHhkdlRKajZOd1ZMWk5fYjRLZzc4cl9OWG1jejhIWGV1TGhMVUlMRS1OdHE4SkFUc1hTeDJFamViY3JYZGlJNmtzTV93VkI5UkNld2x2SVNGTld4dEZhbU03Y2g1aGQyOTZFZw?oc=5",
-        "source": "Drapers",
-        "published": "2026-12-22T09:11:15.000Z",
-        "image": "",
-        "summary": "H&M exits textile recycling startup it co-founded Drapers"
-      },
-      {
-        "title": "Kering writes down Valentino investment",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CMmo2TkI1T0szR3FDX1VxdVplNHNXVjg2UEg2OFRRR0tzTUN3OFFPZW1zOGdZY1hHQVNiRVpTcVB1bGo2WnVTVTc0cGFuWUxBajhsM2Vsa2lUX0tYcmRPclVyTGRXa0NFUFRTcWlRaFMya2taNXhaemhPS2dXNnM?oc=5",
-        "source": "Drapers",
-        "published": "2026-12-22T08:16:34.000Z",
-        "image": "",
-        "summary": "Kering writes down Valentino investment Drapers"
-      },
-      {
-        "title": "V-Bazaar Opens 17 Stores Across 5 States",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQeFd4dXk1MmlNcld2NV9CZUx2Y3Y3NkI2eUtwZkZnVFpucmw2VmZvWTlQN1l0T2k2cUhjeFhMV2RzbmVPNHpzeU9jOUdiYnlabzNKamg3aS14bWRuRlprTlhMODF6S251Mi1wNlkxNVEyMG1kSWZyN1BlRExDd3M1VE1RczM1WEVtTVpFQmtFc0RsQ01CdzhmNUJaNVhGUQ?oc=5",
-        "source": "Indian Retailer",
-        "published": "2026-12-22T05:42:58.000Z",
-        "image": "",
-        "summary": "V-Bazaar Opens 17 Stores Across 5 States Indian Retailer"
-      },
-      {
-        "title": "Out-of-town retail centre welcomes four new occupiers in the run-up to Christmas",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWjZfTmZ3Y1ZYb00xa3dpd1hyN1VDdXVRS2U0SWxWQUFfZmZJQVpzQUNNVUpfcUUxQzlNTi0waDZyRDVuNDdMNUF3bGpSOUNEcEt5Z0xzQjBsdGF5Mlk5R0Q3ZWlOYXZXZDRxTHZPbGRlekZhTVZycUVQMmtyNzNmV2ZlYnFXXzYzaDFxZWM5QVNvM29ESzBqLS10a2NXXzZVUUNJZDRGVlI2LUNUelRkNWxNRXZJOUpINlNad3lYcnRFMXp1RjFqbThB?oc=5",
-        "source": "TheBusinessDesk.com",
-        "published": "2026-12-22T00:56:14.000Z",
-        "image": "",
-        "summary": "Out-of-town retail centre welcomes four new occupiers in the run-up to Christmas TheBusinessDesk.com"
-      },
-      {
-        "title": "Q4 2026 Apparel & Fashion: Canadian Fashion Retailers Rethink Where to Invest",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMndFdHptOVIwaUdnNU10RGxmSkdieXh1UVJXQjBQY3RaTkg2NXQzMHd2YW9PMW9oRFBFQk1oamk1QzRSVTZwUUQ5eWhlOG0yWklsU2VDeW9zRnkzWUxkTFRrQzkzd052VUxOU1g0bnY2SjJQZDFHVExXaHVHQUJVUTBXQUdHbGZYZzhWbkFLVFJobmotSDVwZktTVnh2bGxlTzY0eHUtaTc1T19zNHhvM2tzZF80R0IxS3c?oc=5",
-        "source": "Retail Insider",
-        "published": "2026-12-21T21:08:55.000Z",
-        "image": "",
-        "summary": "Q4 2026 Apparel & Fashion: Canadian Fashion Retailers Rethink Where to Invest Retail Insider"
-      },
-      {
-        "title": "Madewell - Denim and everyday apparel",
-        "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9pNUJUaDdFc1R2dkZoTElhRG9TeVFoNTN1SFZicmY3a3NFZHV4UnZVYkpMcS1lUk1TcXpTUXFGaHRyQQ?oc=5",
-        "source": "yespress.io",
-        "published": "2026-12-21T17:18:37.000Z",
-        "image": "",
-        "summary": "Madewell - Denim and everyday apparel yespress.io"
-      },
-      {
-        "title": "Garage grows UK footprint with new Birmingham store",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQWhPNVRzOHhMeHpwRjFUSzJVZEdKdmN2UFdGazNhM0NsVmhQdnJJTXlqRHBzUTNEVHYwbE4yZjBIVjlVeVpzRm1kNzBSYmFsT3RIZG5WaVJNZUZjem8wUjRhSXZyZ1VmV2sybWlVSmhnMVE3WUMwLW01elY1Zm8xUjhpNFBqd00zbVJxUWtYWQ?oc=5",
-        "source": "Drapers",
-        "published": "2026-12-21T17:06:32.000Z",
-        "image": "",
-        "summary": "Garage grows UK footprint with new Birmingham store Drapers"
-      },
-      {
-        "title": "Dubai label badibanga opens permanent store at Alserkal Avenue",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSjRBNl9WeDJ2SnAyaU80QW1TMXhEQ2ZtTzhEYzY2bl9GNF95QXF0V3BwZ2RZT2ZtNmhiRVNXRWVtQS1jYng5SjFid1ZfcW4wcjRBTWVkZ2gtWFJ5bXptZTBrMDlEcUtrcmVpYk1iektYbUw5VDBoQzY4YzN3WXAtcjlwSWplLU5RQnlEQzI3RGNVOVhxMzNhY3FzMUMzZUExdHQzOXhKRjlhOGFodWpYNk45Y0pOZw?oc=5",
-        "source": "FashionUnited",
-        "published": "2026-12-21T16:53:13.000Z",
-        "image": "",
-        "summary": "Dubai label badibanga opens permanent store at Alserkal Avenue FashionUnited"
-      },
-      {
-        "title": "Drapers most-read of 2026: Sainsbury’s winning womenswear and Coleen Rooney’s Primark drop",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN3dUWjV0ZFg5R0JLcGozS3pWbE85SXl3a1FDUXZLU1V5VVAwaWtzelcxdHJGZENBdy1qQ1dmWkd2SzJPNDVudTgxZ2VnbHVrcHRhSWNsZWFtSTJuZ2p6bFl0R0FZZUNMclBZMVduZkdhdVZyMmNxd1Q4S2RERENPalRWTXAzbVREaXlieTduSENVS0tvNzdmM0xCR0pndlRxUVY1Wms2ZkNvekN2endSVWkxdkFHc3NzWGczOXZnNDFVOGJKdTJxUDFoZkJEdjg?oc=5",
-        "source": "Drapers",
-        "published": "2026-12-21T16:34:34.000Z",
-        "image": "",
-        "summary": "Drapers most-read of 2026: Sainsbury’s winning womenswear and Coleen Rooney’s Primark drop Drapers"
-      }
-    ],
-    "emerging": [
-      {
-        "title": "Hotels, restaurants and fashion chain plunge into administration — well over 100 jobs lost",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUpyTzZLOGZ1OURiTk1ndlB5VUpJWXNfRFZ0SXR6QkNPU3RNY21MSkJneFVkZDJXeHRJRXc3RVNVMDU3ZVVYUzBrMHozcFRKVjZQZTJZbjZ3Y2xldjBLQ0lfM29yV3Nsa1hSYm5LMy1GWm9icGQ2VUdITWJuX25ucVZZRlYyOXR6d2fSAY8BQVVfeXFMTTBESTBuY2FyWTFNQ2J3RWkwUmhacm41U2p5UlJfTFp3ZFJicGQ1RWhIMmZYaXRaSHpFU1JtTmoyZk5jdVNCTjlzOU1faXJLZ183MU5ydWNsNWs3ZWR1SDRybktYVnJTelFTWkhYRFZheF9Zc05TcS1qX2ZmSFV3dTU0cThjLUpFNXd1OVo2OW8?oc=5",
-        "source": "Daily Express",
-        "published": "2026-12-20T06:35:00.000Z",
-        "image": "",
-        "summary": "Hotels, restaurants and fashion chain plunge into administration — well over 100 jobs lost Daily Express"
-      },
-      {
-        "title": "19 suit brands you really do need to know about in 2027",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wTDNkMTFLcVBTNDJZWWUwSG5iRTN6VFVlNDNGOFNERnBwUUNwT2ZySS1NdTczZE0xcE9kbElfUWxabDlOYkx4M0xPenctRTB1Rk5NYkFMWXVSVFc2N1pHTnBfWEI?oc=5",
-        "source": "British GQ",
-        "published": "2026-12-18T16:31:07.000Z",
-        "image": "",
-        "summary": "19 suit brands you really do need to know about in 2027 British GQ"
-      },
-      {
-        "title": "Paris Men’s Fashion Week, January 2027: Debuts, Comebacks, and New Creative Horizons",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYV9FbFhLOTlPTFNSS2NFdzM0ejhtQ2ZvZXFRQ2FEbk5VYTlDZFZ6dm03MmltQXc0aG5GLTgyUTRZcTNBTzFfRTh2OHBBUk56VHpBR1FDLUZwOXdBTmlRZXVVeU8tV1ItWUlrWm1BMFdXY1Q2enRLSXRQX0lTR2hnSjNsNG1uUmpEeG5ZeVJJOXd1bmYxOUpaMV9PQzVvd3N3RTJtdnJRMEtMM1U?oc=5",
-        "source": "Whoopsee",
-        "published": "2026-12-18T12:05:50.000Z",
-        "image": "",
-        "summary": "Paris Men’s Fashion Week, January 2027: Debuts, Comebacks, and New Creative Horizons Whoopsee"
-      },
-      {
-        "title": "The Best Quarter Zips for Men, Tested by a Finance Bro",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRHRfamNBb0I2dmUweWw2TnBuX1V5eDRTNDI3eTBfNklXdDBtbjVkWlNUaWxINnM3bktBN1hTME1lMWlTeHQtd09QTUFaUUxNWUFBYU8tczlCdW1yM2JzOTRrRFV1cVEwaElEaktiencxVkgyTnNGcFN2WFBGOUFjN1NaTl9BNzVFUFZCci1YMTFLcVRqZ1lraG1DcWV6d3hrU0JhcGFwZ19TN3VXNEww?oc=5",
-        "source": "Rolling Stone",
-        "published": "2026-12-17T20:46:00.000Z",
-        "image": "",
-        "summary": "The Best Quarter Zips for Men, Tested by a Finance Bro Rolling Stone"
-      },
-      {
-        "title": "A fashion writer’s guide to the best high street clothing shops",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUzBzbURLU2RXNUVaYzIwTk5QY0hVQ28wdFpsdHlMbmJJQ012Q2draGJGZnFseFZBZ1ZoS3dfVjFpVTFQeFpRSy1sbGRwajVWT2kzTjJHRW91TUhDU3NMblh6MzZIUTJNcGVWaFNncGkzeXk5ekp5LXpPWU5YRFlNM01HWmUwSU05LXlxak9XcjNNc0JmZHBJdmFjQU94TkwtLWdaTGVyNkpVa0VCM1lHbw?oc=5",
-        "source": "The Independent",
-        "published": "2026-12-17T15:11:00.000Z",
-        "image": "",
-        "summary": "A fashion writer’s guide to the best high street clothing shops The Independent"
-      },
-      {
-        "title": "The best ties and tie brands to bring your suiting to life",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sVVBsaWQ2WGRVWDhUQ3dmb01jcFVWTkdLODBVR0dQdUR5NzJ2TlhsSnYxOHAwVmk1TGZ4VnNINkJ6d3NhdlNaUS1NcHdWTVcwMG43NDh5MElQYkJKb0xfOXZ5TE9fZw?oc=5",
-        "source": "British GQ",
-        "published": "2026-12-17T13:53:31.000Z",
-        "image": "",
-        "summary": "The best ties and tie brands to bring your suiting to life British GQ"
-      },
-      {
-        "title": "These Athletic Brands Make Working Out Look Good",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mUk1yalhKVkNQZDYtNlM0RWdCa0NrdFVPdHpzZExGc1AyN0p0RWpzc24xY0hIWHM5ajhkNU1sOXZ2TFRydmhoN3E1Rm9JQ2Z3VU1nUEp6aEZTY0Fj?oc=5",
-        "source": "GQ",
-        "published": "2026-12-16T22:26:52.000Z",
-        "image": "",
-        "summary": "These Athletic Brands Make Working Out Look Good GQ"
-      },
-      {
-        "title": "Fashion brand stocked by Next enters administration",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjB5c213UHoyWENlSHlRMlFEdFZsMjJ2aXpnNzMwczYyY3I0cnFiU2FEYXNNNDJVc2VSR0xlTUo0T0w0M25UWngwdlBZdVN5bVMxU0ZiQlJpMnJFbTFwZEtFSGNNVzk1cmFCbzFQY3ZYN3ltUUJkcjJURlJZLVNaNjBhN3pWa0pJZUFjMEhTaktMS1JWTzV4ekdpMFRaaGNWNG9SaHlNOXllRDEtd1ZIRA?oc=5",
-        "source": "News Shopper",
-        "published": "2026-12-16T14:45:44.000Z",
-        "image": "",
-        "summary": "Fashion brand stocked by Next enters administration News Shopper"
-      },
-      {
-        "title": "The 11 Most Comfortable Dress Shoes for Men, Tested by T+L Editors",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTXZtaUJ2R3hDUEI3T3VNTGtORndoazUtbXdfa1RzbGN6MnJ5czUxLVc3blBVbExQSzJDX0w5QmNPcktOQ0RvbGR4UkN3ZzdxR0EyY0FJOU9ha243TGtSelhfR0ZJenlPTUF0S3dPRVFZY2lvNXlGcW4zdHVNbmgxZUhn?oc=5",
-        "source": "Travel + Leisure",
-        "published": "2026-12-16T08:00:00.000Z",
-        "image": "",
-        "summary": "The 11 Most Comfortable Dress Shoes for Men, Tested by T+L Editors Travel + Leisure"
-      }
-    ],
-    "onlinesales": [
-      {
-        "title": "Retail Insider’s Canadian Retail Monitor: December 2026 — Retail Sales Retreat as Growth Remains Selective",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSWVpamx6eXhZVUZQUi04ZjZicEVaS1lOSk9ucDZkVkJtM3lhUE5SMUUwQ0hCT2ZwdHE4aFdhYXhYZVFuVTNLUlR0bWExYmFVOHJMVUhQQkk2clJfcmxUdHdOdmtTTWVmRXJTenFFaXNMYkNJNGV5UjdWT0ZFYnhCUEVSTmNJT1g5S0RvWGUwNE1SbmxZVlFBMm1QeTZHZGg5WVRvUXpHTzVyaHhsVDJQM3lpTFdzTjByOXRrUENJV0RvLUlpSjZ4aEFjUjBuU1hkaWRqeGs4ZTJIdV94SHpZ?oc=5",
-        "source": "Retail Insider",
-        "published": "2026-12-21T19:19:00.000Z",
-        "image": "",
-        "summary": "Retail Insider’s Canadian Retail Monitor: December 2026 — Retail Sales Retreat as Growth Remains Selective Retail Insider"
-      },
-      {
-        "title": "Ashley Stewart",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1mSVozWllXZEp3SmVDaEpYYjNES2NBUTdSQUlNQ25ydDg2cjFQNGJ5eW9VZExOanpScXFHckI2aTBoblBoYmp0Z2xR?oc=5",
-        "source": "yespress.io",
-        "published": "2026-12-21T17:18:41.000Z",
-        "image": "",
-        "summary": "Ashley Stewart yespress.io"
-      },
-      {
-        "title": "{Funding Alert} Drip Club Enters India’s Men’s Fashion Market with $9 Mn Seed Funding",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZG9keEwtbWdsdHFvbE9nNDlPM1M5TjJuVUFjVHJEcHJTVXNuQXl6THVzTVpqNmE0cU1BOTI1Z2lQZWtUNkJwdkNvN0tNMXRPYkhKcjFONVZheTc0cDc1NWExdU9BUTZfLXE2QmZXUVFYNW5fSmY0WW1SOGZxOEZNSDMxRmkyX21LN21nbVZZZ1RCSWh5VGkzMl9iM2RtNjNuT29JeHJtX3duTi1tdVpQQw?oc=5",
-        "source": "Indian Retailer",
-        "published": "2026-12-17T12:59:34.000Z",
-        "image": "",
-        "summary": "{Funding Alert} Drip Club Enters India’s Men’s Fashion Market with $9 Mn Seed Funding Indian Retailer"
-      },
-      {
-        "title": "Camisole Market Forecast (2026–2036)",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyNjlrejJxMDl4c2tLdmhmLXlyTURpdFByUUx5ZURDWnphS1d1ZXdKWGJURVVoMnBzNjJ6SzFTRVhCWVhBb0M5SWVrYkVyY285Tlp4ckc0RUhLTmFiVWh3dzk1b3dwVU01NXJUNQ?oc=5",
-        "source": "Future Market Insights",
-        "published": "2026-12-16T14:22:08.000Z",
-        "image": "",
-        "summary": "Camisole Market Forecast (2026–2036) Future Market Insights"
-      },
-      {
-        "title": "Boot Market Size, Share, Report 2025-2035 | CAGR of 5.9%",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE91UTc2MVNyNzJEMmlWalh3ejM1U1B0SzRaVl9hUVhram5NVnAtOVRNUk5wWjlJY1FzcTNlOW5UVEZBNUZDUklNcEppY0tOQQ?oc=5",
-        "source": "Market.us",
-        "published": "2026-12-16T08:00:00.000Z",
-        "image": "",
-        "summary": "Boot Market Size, Share, Report 2025-2035 | CAGR of 5.9% Market.us"
-      },
-      {
-        "title": "Apparel Retail Is Evolving Fast. Here’s How Marketers Can Keep Up.",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ1I4bUIzYldIZTJ0T3VoNjhNZ19LOVVOUldBSjJWc0lXdjVRTFBTRHZEWkZIMm9HVUl4a3dsWFVNVUU1RU1sck9xem5jSkN4NGtCYVV6NllfSUo3Z3RwdElJRXdZUzVXYUdBd1lWNk12N0JRRTAzVXRUOFB0X2JYM19Qem14Zk1BZm55ZXkyOFp3aEEwSWU2S1VJaXJtR0w0SjFHU21FQW9leEExYUUzWjdrMjhyWGRkN1dkSGNZSXhoUVJL?oc=5",
-        "source": "Retail TouchPoints",
-        "published": "2026-12-14T12:55:45.000Z",
-        "image": "",
-        "summary": "Apparel Retail Is Evolving Fast. Here’s How Marketers Can Keep Up. Retail TouchPoints"
-      },
-      {
-        "title": "Top 10 Best eCommerce Companies in Ukraine (2025–2026)",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkd2FHZUVUTjVEd25RdFNHb2doMkFSOUlFdDdYd1NmZ0M4bVgzWUtNN2p4RWNtOUc4dlE0LXpjTFMtMGh2UGVrRTZKZGNPX21USDRBV3hMWGNCWnRubC1FbTVkMnJHLUFIVE9oUGloQzNJWmc?oc=5",
-        "source": "ClickPost",
-        "published": "2026-12-11T08:00:00.000Z",
-        "image": "",
-        "summary": "Top 10 Best eCommerce Companies in Ukraine (2025–2026) ClickPost"
-      },
-      {
-        "title": "50 Best Shopify Stores To Inspire Your Own (2027)",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zWFNaSlZpcDdzV1JxbkFXTk9sYk1rdkJVcmt0cnJFQmZ0cDhQNnJ1Z1kyU01XMXJNWWgtMkoxMlMtNFEyanNmRFpzdEZqZXlmbHpSZFlGaEZYUQ?oc=5",
-        "source": "Shopify",
-        "published": "2026-12-10T08:00:00.000Z",
-        "image": "",
-        "summary": "50 Best Shopify Stores To Inspire Your Own (2027) Shopify"
-      },
-      {
-        "title": "Holiday Returns Statistics 2026: National Returns Day & Trends",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBUYTF2M1FOS2FHU0xZOTJYOUZvM29ZQnpva0R5UjhNdTMxZXhiNVBOMFVPTk5pQ3dCYkpQT3dpWm42eHhfend6OVlmWVRhM2hjNDhYS1NBMXBJbFV0QnRXTW1JUHh1dmd4ay1jdkhDdw?oc=5",
-        "source": "ClickPost",
-        "published": "2026-12-10T08:00:00.000Z",
-        "image": "",
-        "summary": "Holiday Returns Statistics 2026: National Returns Day & Trends ClickPost"
-      }
-    ],
-    "fabric": [
-      {
-        "title": "Mai Atafo Presents ‘Gentlemen of Sartoria Elegance’ At Menswear Fashion Show",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUjN3SjdEYVkzYWV4TlN6R18xNHVyXy13aFdvaVFJNjdoZ1JCZ1QzcVlaWDVBQ29oNTJRclk3ekstem0zbWlNTkpOZ21KS1ozRHRkcGl2Qld2akF6dG1kRklNdlpOR2x4WVRWWVdnUmxTYVFZSmNWZFNTMUlWUXNBX1YtdTJiYUhiZlktenBtSEFVU05xOUFzYjh5S0lMOU5T?oc=5",
-        "source": "P.M.EXPRESS",
-        "published": "2026-12-22T05:44:35.000Z",
-        "image": "",
-        "summary": "Mai Atafo Presents ‘Gentlemen of Sartoria Elegance’ At Menswear Fashion Show P.M.EXPRESS"
-      },
-      {
-        "title": "2027 fashion trends for men and women – what to shop next",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTlVLTRWUU9oMnBsejQyYXMwWV9NZE1uV2N4LUxxZVJuU2lid0RZWllDWV93QUd3VnU1TnFMNTc2enVrejU5OW9ab25qQ21RaG45aXVLUjBKLVRXRU5kdUpyNVROblVMeHZGejZQSV9ZcWFoTVpad1BUdHQ1ZDdUa3p4RUZwZ1ZHcG9vSjRQNE44Q1VmQmt3YXRDZy1xdHlHSmJpZWhDamVyZDRwd28ybUZXOUpuaDVCbWZaWg?oc=5",
-        "source": "Rest Less",
-        "published": "2026-12-22T01:27:21.000Z",
-        "image": "",
-        "summary": "2027 fashion trends for men and women – what to shop next Rest Less"
-      },
-      {
-        "title": "12 Beanies as Good-Looking as They Are Functional",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQzJ1SGhhNTJ4WG5mU3lkNG9GTjJuSlVVV3VwSWtYUUFkUS1oZktpTi1odGR4N0xJcEszVEF2VFdYcGxPRlBCa1ZXeHk4ZzRweGtqU0E5X25zLWstcVBhZHhlZFZ4Y255dmZlY3h1Q05qWG56VzlvRm40R3AwQUdqZ19HMWFTV1dQ?oc=5",
-        "source": "Esquire",
-        "published": "2026-12-21T20:17:06.000Z",
-        "image": "",
-        "summary": "12 Beanies as Good-Looking as They Are Functional Esquire"
-      },
-      {
-        "title": "Top 10 Best Menswear Brands In India In 2027",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM0M5eWxSVXlqeEsxNjZwZGVPU1NYaUlCZ3RicE5YRnRzVG5RWDdfMmtCdFR3TjNudU5ET20wZnp4T19aa1JmbVdCbTZDbmlNdG0xcEstMXJCTDU4QklXUWxBYmcxdjlkUWFxRDJpMjJGSFFwQXFhUkVIdFlfLUk0YnlJRmxVdm8?oc=5",
-        "source": "Inventiva",
-        "published": "2026-12-21T19:25:42.000Z",
-        "image": "",
-        "summary": "Top 10 Best Menswear Brands In India In 2027 Inventiva"
-      },
-      {
-        "title": "7 Lululemon Pieces I'd Buy Before the New Year",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQTZGS2ZYdlJZaG0wdm1CRnpkdGRTSENnVmV5cUtkTk9LZU5scUg4TkZ4X0xvSGtrVmlLc2ljMzFPbWVrNzZDbEtXT0Z3bmtyZDZGLThqRjk3NDBUWW9OWVVnZkJjcklRLTRWaVdOOGItbVgyT0hJdVBCNU1vTDR3VA?oc=5",
-        "source": "Men's Health",
-        "published": "2026-12-21T17:27:00.000Z",
-        "image": "",
-        "summary": "7 Lululemon Pieces I'd Buy Before the New Year Men's Health"
-      },
-      {
-        "title": "Columbia's $290 Winter Jacket Can Withstand Sub-Zero Alaskan Conditions—It's 50% Off in 5 Colors",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYlM3UUJaTzlid3dxd0xhZFR0cGdxZ1JXUWhLZnZZbzhRMjJIWlB2NFV0SGEzMDFwQVZacFZSZkY3X1ZZbzFaUGhldmR1REhfMEZJejdLOTMta19OSHVQYW5CbGFmSlowLXNMeU9qY29SQmgxOW9JbXFSaEtOMnFLbV9seUF6dXc3T3FmR0VvbFlnRDU2X3RPWjcwT1k?oc=5",
-        "source": "Men's Journal",
-        "published": "2026-12-21T13:30:00.000Z",
-        "image": "",
-        "summary": "Columbia's $290 Winter Jacket Can Withstand Sub-Zero Alaskan Conditions—It's 50% Off in 5 Colors Men's Journal"
-      },
-      {
-        "title": "Source Fashion to highlight global menswear sourcing in 2027",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVU4tSnd5LTBLWXYyLVJLR0FmZnY1UVg1UmZXRVNmajhPRllnU0xwbnMyM0RfSC1WYUllbW1TYUUyOE4tSlJuLTlPcjV4Ymhmend1NThpYW9RdXVSbi1wUzRzYjB4MnZEb0xLd0J0cWhyZk4wUEpFc3R1Z3otaEtzU0c3enZQellXM3JmV3MyM01JbWtOLVN6eGdNbEpwMnRlWnFOUnlmMW5zeDRNT0RUbnU3ZmpVSTM1QnhlZE81ZUhKOFRMVUtUVHVrQQ?oc=5",
-        "source": "Fibre2Fashion",
-        "published": "2026-12-21T13:11:03.000Z",
-        "image": "",
-        "summary": "Source Fashion to highlight global menswear sourcing in 2027 Fibre2Fashion"
-      },
-      {
-        "title": "Men in velvet jackets: Ranveer Singh to Shah Rukh Khan, the winter trend that bring back old school glamour",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSTBkZlFsLVl4NXBmNTZCaHBPc1pZWVp6VVVabWNPcGpVQnNDWFlia3hfVzV3eGRNa0lDb0QxZ1B0WDY3NmJwcFVWUnREMnRJV29LUWhELWFpaTREYWRYQ21VR29pR1NvS3JiZ1dsanMxMThwX2tjbUFRa2lMdVk1dDlrNkdrckQwc3NtcUxIY1JSc2kyb1NrRWlsdnIzNno3WUhxX1drNWhxRU5pVDBRLXBNa0FGbnpLMjJIZkUwb1YzeTJaMjFrSV9fWlpiYVpKNUV4eTdBcGNHRFRYNGNEZg?oc=5",
-        "source": "Urban Asian",
-        "published": "2026-12-21T10:52:00.000Z",
-        "image": "",
-        "summary": "Men in velvet jackets: Ranveer Singh to Shah Rukh Khan, the winter trend that bring back old school glamour Urban Asian"
-      },
-      {
-        "title": "Top 10 Layered Hoodies for Men in India for a Stylish Winter Look",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdlgyaldzdzJId0tKRVQtZkR3WHlwbUFNMHl1clZ5S29pZEZMSjVtX3JlZlRTR0w4YUdMdW9oZlZGRE5FYmdSN3BVLV9HQzZxQ1VGaW1HR05taGVpRVYwZVlZSTJCZ3djT2RnbWh5ay0xaC1IaTd0ZXg3UU5rMTJvNE8yNUR2eXM5V0tiaVhsa0V3ZkMwMjJsVUdLSWFJWnVCS05IWFpzY0tQYk1sczNBNVNEQTllV2U3UUM4QUJEYWcxV0NB?oc=5",
-        "source": "Indian Retailer",
-        "published": "2026-12-21T09:47:04.000Z",
-        "image": "",
-        "summary": "Top 10 Layered Hoodies for Men in India for a Stylish Winter Look Indian Retailer"
-      }
-    ],
-    "colour": [
-      {
-        "title": "2027 fashion trends for men and women – what to shop next",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTlVLTRWUU9oMnBsejQyYXMwWV9NZE1uV2N4LUxxZVJuU2lid0RZWllDWV93QUd3VnU1TnFMNTc2enVrejU5OW9ab25qQ21RaG45aXVLUjBKLVRXRU5kdUpyNVROblVMeHZGejZQSV9ZcWFoTVpad1BUdHQ1ZDdUa3p4RUZwZ1ZHcG9vSjRQNE44Q1VmQmt3YXRDZy1xdHlHSmJpZWhDamVyZDRwd28ybUZXOUpuaDVCbWZaWg?oc=5",
-        "source": "Rest Less",
-        "published": "2026-12-22T01:27:21.000Z",
-        "image": "",
-        "summary": "2027 fashion trends for men and women – what to shop next Rest Less"
-      },
-      {
-        "title": "13 Nollywood Actors Who Gave Us Some of 2026’s Best Menswear Looks",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9oOTB4UzZuellyR1FaODBWOXBVWkxfMl9Rd1k5V21idmQ5cERiR1lERlIwUkRmZThaR2lRRTJtQmFZT0tuQkFBUXVnVktzOEhRWkxnUGNCMzI5bnpTUlJLbk8ySzJmM1BuM2FWLVAyOA?oc=5",
-        "source": "BN Style",
-        "published": "2026-12-21T15:03:22.000Z",
-        "image": "",
-        "summary": "13 Nollywood Actors Who Gave Us Some of 2026’s Best Menswear Looks BN Style"
-      },
-      {
-        "title": "Top 10 Layered Hoodies for Men in India for a Stylish Winter Look",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdlgyaldzdzJId0tKRVQtZkR3WHlwbUFNMHl1clZ5S29pZEZMSjVtX3JlZlRTR0w4YUdMdW9oZlZGRE5FYmdSN3BVLV9HQzZxQ1VGaW1HR05taGVpRVYwZVlZSTJCZ3djT2RnbWh5ay0xaC1IaTd0ZXg3UU5rMTJvNE8yNUR2eXM5V0tiaVhsa0V3ZkMwMjJsVUdLSWFJWnVCS05IWFpzY0tQYk1sczNBNVNEQTllV2U3UUM4QUJEYWcxV0NB?oc=5",
-        "source": "Indian Retailer",
-        "published": "2026-12-21T09:47:04.000Z",
-        "image": "",
-        "summary": "Top 10 Layered Hoodies for Men in India for a Stylish Winter Look Indian Retailer"
-      },
-      {
-        "title": "Very Peri: Pantone's Colour of the Year 2022 and How to Wear It",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMGtOT2FSMkhSRWlGU1c3Sm1uUzE4TW44VnJDTmlUNmtZWnhNWjNnSTA5WWcwdTFZY2ViZXpMLTJ6MGtndDNUQmtZNjhOc3lIMkRQTVpIa2ZsZDRFaTBnTkN2MzRaZ0RfQktuQjBTaFpNVWNGWWhPd1NWZU1JSlZYUjBTdVRDMUhfb3BVLUY0dTRRQkU?oc=5",
-        "source": "UrduPoint",
-        "published": "2026-12-21T04:15:24.000Z",
-        "image": "",
-        "summary": "Very Peri: Pantone's Colour of the Year 2022 and How to Wear It UrduPoint"
-      },
-      {
-        "title": "2027 Colour Predictions: Shades That Could Take Over Indian Women's Wardrobes",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeVBBQmxicXVOX0ZUZTJyTFNlV3U5Z2hhcnFwZGZ6VTZIQTNCN2lfWTRuMEpZN1FyRm5hTVV1Z3ZwdGFmX3pfamUwclZrU0dMeGhxc2JhZVV1enNSTS1CeUdtWW54VnFyVy0wZ0lGdXN1bHpkNDF1My1aMG5TOGhjOFlrQjJVUzVKM0ZoVVlwMVFhYXJTR2haRGcyZmd1Q3V4OF9fMk0wM1RuRlc1N3kzT0NkcTdvQ24tcjhpWNIBwgFBVV95cUxNWTFGcWloelNRNURIdUROUGEtcnNheG5ZWkZrN2pZc2llN3Y1SzlORW80ZzlhVXlQQTU2UEhDVUU2UjVBbWZFUUY4ODFJeDl0dGpocjlCVkNLSmkxelRoekQ0NnczTFdkbGpmZzEydHJWemtodXZ0eVJEcGs1OXVqUTlydzRla1FsUVNCd1BEalNINFpicFh4U2JTMEVYSFo2TEF1MGRQTEFqaVVxbGlVdGRrN0tkY1hPcnA5akp4YWJadw?oc=5",
-        "source": "iDiva",
-        "published": "2026-12-20T17:15:16.000Z",
-        "image": "",
-        "summary": "2027 Colour Predictions: Shades That Could Take Over Indian Women's Wardrobes iDiva"
-      },
-      {
-        "title": "Marie-France van Heel proves new 'aqua splash' trend is the most elegant style for women over 50",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWF9CZkJHT25xVnFLUzU2cnpRZUJVbWdybDZLZXlWM0t2ZGFRQ2Z1elg3UE4yWTE1NWpKZkZNY05QR3N0RDRuN1R0TEw3Uk41enYxV1MxeFR5dnl2YmxKQ0R2eUsySUN1Z19mU1BRMG0zb3B6c2t3bGQ3allCV2ZUR29xaGlGVmhqeFJDSFhZZzR3eGtQM0ZB?oc=5",
-        "source": "Harper's BAZAAR",
-        "published": "2026-12-20T11:54:58.000Z",
-        "image": "",
-        "summary": "Marie-France van Heel proves new 'aqua splash' trend is the most elegant style for women over 50 Harper's BAZAAR"
-      },
-      {
-        "title": "Aqua Splash: Pantone’s Color of the Year 2027",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAxMEF2VHJXdTNPSUF6M2dsbjVhMnJQSS13ZTdybjhDUHQydWNWMm50cWdOY1BhbWVPb1phUmN2eXJ3eEZmTTJGSWJJenI5U1dLclo5QWtzQk5xQmpNSnAzeDhxR203c3BqRG5zdGY0aw?oc=5",
-        "source": "DesignWanted",
-        "published": "2026-12-20T09:08:00.000Z",
-        "image": "",
-        "summary": "Aqua Splash: Pantone’s Color of the Year 2027 DesignWanted"
-      },
-      {
-        "title": "Pantone’s 2027 colour of the year is Aqua Splash, but how best to wear it?",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMXBIS1l1LVhZOXBvVDVDRVpiSDhqWW1iYS1Cc1VJcHhNRXlHRWFpVnN6d2lUcTVRRkpVRnUxX3VWT1ZHaVVzWnhhMGNfa3Nma3lfOXI0UlZ5b3BYSDd0aGxsbkpoZXNneXY0YmJOUmFDaXVTc2pnaWtjek5uVzEwNzY0Wm80UklPS0YwYzZfQ3Q2bURuZTlOSWFtX05maUtaQTVYTkUydW1jcS1iYk12MXI5Y0JKZVUzQU9xeGdIRlVKWURHNG81OdIByAFBVV95cUxQbVJ0bTlQdnV3ZjhQOWtmZG1zcm5idXNmVktJY2JNSEtpSTNNamlJakhYZE9RT3JOT1E3Um56ZUZWdlo1bkJQRklPb3h6R283bXFwRjJ4VXVibVlFTUtKQ05iQnM0dWFtZEx5WlVhc2dsUl9Vb3ZGNld1TlU3emgtV0RwSTlLNDJaSldCWmhkd1RrWTJZQ1pfU040a1ViWlhpRGNjSm9ORzh2R1ZjTVZEcVZqc1dWQWF0T2ZCVGE3TzBWcGM3OW5yMg?oc=5",
-        "source": "South China Morning Post",
-        "published": "2026-12-20T07:15:05.000Z",
-        "image": "",
-        "summary": "Pantone’s 2027 colour of the year is Aqua Splash, but how best to wear it? South China Morning Post"
-      },
-      {
-        "title": "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVeG9ZX2dQazhZSXNjUUNtbWJWRWI0MXBLMTh2bloxMHQwUXRGQVd6cTFtMmhiN04yREZmRllIYlVBdHc2dm9TUE1sMXZnVXYwSVFTNDMwTnhHR1lULVJVVldFamloVFJOaV9nME16UmhXMGpJUkZYRQ?oc=5",
-        "source": "Who What Wear",
-        "published": "2026-12-20T03:00:00.000Z",
-        "image": "",
-        "summary": "Move Over, Beige—These Are the 7 Dynamic New Colour Trends Set to Shake Up 2027 Who What Wear"
-      }
-    ],
-    "customer": [
-      {
-        "title": "Christmas self-gifting: what Americans plan to buy for themselves",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa04yYlJVWUhvMElEYjJKOGx5NTFZbEh5VkktRXF0bHlGYmppeDV2NkpJVDM0Sm5MWTRGUm9EQTh3SXVTNDNqRDVhcVh2TjAxcVRfYThGUy10Ti1lOG9ETUtsM2E5NGNmYW10WWVtenAzaEFsTU9adHVhSjhZYXZ5Q3lSNW5XM3lMdzljcjB5NjBTQU84Z2ZjMXJnX3ZabEJvUXhHMXdEOA?oc=5",
-        "source": "YouGov",
-        "published": "2026-12-18T13:21:07.000Z",
-        "image": "",
-        "summary": "Christmas self-gifting: what Americans plan to buy for themselves YouGov"
-      },
-      {
-        "title": "Survey finds 28 percent of Britons plan to buy themselves Christmas gifts",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSVRzamhFVEd2SVVMUU00MXZHb0w3ZjlFZE9XOEhhMzl6TWdabXRkSzFaeGY2YzVaVnJCc1JZai0xU2E3cnFWQTI2REJpRU5QTV9jWTRFemdyWG1QWlZaTHNLeHctd2M0SzVPLXFNaC1sZFl2QV8waThqN0phUXc5eHVmOTk1R1RzZE4takpVQ1dkOTVPWFNYcFRyaHU?oc=5",
-        "source": "Ticker News",
-        "published": "2026-12-17T13:14:39.000Z",
-        "image": "",
-        "summary": "Survey finds 28 percent of Britons plan to buy themselves Christmas gifts Ticker News"
-      },
-      {
-        "title": "Gen Z’s Shopping Habits Reveal a Divide Between Basics and Temu",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQclpkWVA2S0hScTYxMGhDTzNBYmJLenZYZGZocFRDRl9PRUxFSVhDSHliRE5hbGY2dmtEZGRvV05udXNLeXZFb3Jrb1JDOXU1cjVHM05pdzA0dDJ1dGVkVG5ITEFMOVV0bFk1aGYyUVlVaG16cUZnNkRNdnBfSUNvTm9mX1lnamx0cmE5b3JsOV9oRjF4bWxKbkZ4Y3BpQm1xNmthUQ?oc=5",
-        "source": "WWD",
-        "published": "2026-12-16T14:04:59.000Z",
-        "image": "",
-        "summary": "Gen Z’s Shopping Habits Reveal a Divide Between Basics and Temu WWD"
-      },
-      {
-        "title": "Why Gen Z Is Choosing Vintage and Thrifted Fashion Over New Luxury Clothes",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUDZ2SC13R3NHN1l3aWZBT0xKandCSmNwbXpsNk5WWTFjcDRYMDVYcnI4Tk9vVmdHZERMX2V0MlRvSDA1VlFib2lCZmtJZFVTaUl1UERWN2lycnZ1b2U3dm5TS0FaU0VWcWhDT3RvbEJwSXY3cUg2d0NjZkc2YXJjNVFaeFM?oc=5",
-        "source": "Fashion Times UK",
-        "published": "2026-12-10T08:00:00.000Z",
-        "image": "",
-        "summary": "Why Gen Z Is Choosing Vintage and Thrifted Fashion Over New Luxury Clothes Fashion Times UK"
-      },
-      {
-        "title": "Slower growth in fashion in 2027 as consumer habits shift",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQm1UdFFDSHVJbGFvMlViSlU3enA0NTNhN0kyeHpsNEpwSm0zT2NhQWV4LUhHMG52N2p1UGFpWjFLZjhkNjB2QzFwN2RBSlNDSk1vaGtjSXVWZmhrSFBZUDBMUV8xN1ZvRFZTaEhBcThDcDV6cEJLSjF2T2tMc1V5RExZcHBDOHEtdHZkYTZTcWZ5YmN5WFlIcm1n0gGfAUFVX3lxTE5QdEI3TmNqMGp3ZURidFFfRkk4cG5TclBPME94YkpwTktEMXJmRzNmYmVib096NkhQTHlvS1ZobURmaGctQjhiczRoMTJhcE1UODRoTmV6bDU5WUVtc3NTVDNhaVBQNUktdklscmZ3VVZ4SE9VTnh4UVVfeF9lU0YxYjFjMEF2QmdnNHBuWDA1cjBVaVlhZlhRTU1MSV9Ucw?oc=5",
-        "source": "Consulting.us",
-        "published": "2026-12-09T08:00:00.000Z",
-        "image": "",
-        "summary": "Slower growth in fashion in 2027 as consumer habits shift Consulting.us"
-      },
-      {
-        "title": "Menswear Market Size, Share, Trends & Forecast to 2035",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OcEcxd2pTbVczcTNBNmRVc0ZIOVhlNnF2NnJiaUtDTkxSS2xUWXlGbTVwWjZLSnlrVWp6aDIyX3VaQl9YODZsOWUyQWFDcXVzUzMycw?oc=5",
-        "source": "IMARC Group",
-        "published": "2026-12-09T08:00:00.000Z",
-        "image": "",
-        "summary": "Menswear Market Size, Share, Trends & Forecast to 2035 IMARC Group"
-      }
-    ],
+    "catwalk": [],
+    "aspirational": [],
+    "online": [],
+    "retail": [],
+    "emerging": [],
+    "onlinesales": [],
+    "fabric": [],
+    "colour": [],
+    "customer": [],
     "drops": [
       {
-        "title": "Only Y-3 Can Make a Distorted adidas Shoe Look This Luxe",
-        "url": "https://www.highsnobiety.com/p/adidas-y-3-tokyo-warped/",
-        "source": "Highsnobiety",
-        "published": "2026-12-22T10:08:24.000Z",
-        "image": "https://www.highsnobiety.com/static-assets/dato/1797877074-adidas-y-3-tokyo-warped-0.jpg",
-        "summary": "adidas Y-3 releases new Tokyo Warped sneakers in fresh colorways like black/off-white. Here's everything on the drop."
-      },
-      {
-        "title": "Nike Gave Its Thicc Running Shoe a BBL (Big Beautiful Logo)",
-        "url": "https://www.highsnobiety.com/p/nike-vomero-plus-natural/",
-        "source": "Highsnobiety",
-        "published": "2026-12-22T10:05:44.000Z",
-        "image": "https://www.highsnobiety.com/static-assets/dato/1797876945-nike-vomero-plus-natural-0.jpg",
-        "summary": "Nike's Vomero Plus running shoe gets a \"Natural\" makeover complete with an oversized logo."
-      },
-      {
-        "title": "Nike's Brand-New Dad Shoe Is a Saucy Air Max Wannabe",
-        "url": "https://www.highsnobiety.com/p/nike-triax-fire/",
-        "source": "Highsnobiety",
-        "published": "2026-12-22T09:32:29.000Z",
-        "image": "https://www.highsnobiety.com/static-assets/dato/1797876821-nike-triax-fire-0.jpg",
-        "summary": "Nike debuts the Triax Fire, a new stylishly chunky sneaker that resembles running models from the brand's past."
-      },
-      {
-        "title": "Nike’s Running-Coded Skate Shoe Is Fuzzy in All the Right Places",
-        "url": "https://www.highsnobiety.com/p/nike-sb-ps8-pear/",
-        "source": "Highsnobiety",
-        "published": "2026-12-22T09:15:45.000Z",
-        "image": "https://www.highsnobiety.com/static-assets/dato/1797876634-nike-sb-ps8-pear-0.jpg",
-        "summary": "Nike SB releases a new PS8 \"Pear\" skate shoe, featuring bold hairy suede details. It's one of the best-looking problem-solvers yet."
-      },
-      {
-        "title": "This Inaugural Jordan Pays Homage to Six Rings",
-        "url": "https://www.highsnobiety.com/p/air-jordan-1-low-summit-white-new-slate/",
-        "source": "Highsnobiety",
-        "published": "2026-12-22T09:11:20.000Z",
-        "image": "https://www.highsnobiety.com/static-assets/dato/1797598258-nike-jordan-six-rings.jpg",
-        "summary": "Arriving in Spring 2027, the Air Jordan 1 Low Summit White/New Slate ties Michael Jordan’s first model back to his full six-ring run."
-      },
-      {
-        "title": "EVISU Unveils Its “Mahjong Social Club” Capsule Collection",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbVgwcXZSZDBNME5ETkthVWc3MDlMdWlmN0t6TzNNQW1vYlQzS2tDeWdQN2RaNExwVHZOb2g5M3hfNTNrVFQ4YjhHSzBQTkxYZzNSWXQzZlJfUHVfSnVDR19BRTlSTjE5ZUtrZ0J1VnVybjNwTmpubEhjY3hKZmJ3QUtsVkktc3JPc1prU2x4MA?oc=5",
+        "title": "Drake’s NOCTA x Nike Air Modmax Surfaces in “Volt” and “Black/Light Racer Blue”",
+        "url": "https://hypebeast.com/2026/12/nocta-nike-air-modmax-volt-light-racer-blue-iq6711-700-iq6711-001-first-look",
         "source": "Hypebeast",
-        "published": "2026-12-22T04:30:20.000Z",
-        "image": "",
-        "summary": "EVISU Unveils Its “Mahjong Social Club” Capsule Collection Hypebeast"
+        "published": "2026-12-22T11:46:57.000Z",
+        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fnocta-nike-air-modmax-volt-light-racer-blue-spring-2027-00.jpg?w=800&cbr=1&q=90&fit=max",
+        "summary": "Summary Two new colorways of Drake’s NOCTA x Nike Air Modmax have surfaced following November’s “Pink Spell” debut“Volt” carries the neon shade through the sole, while “Black/Light"
       },
       {
-        "title": "New Balance’s Spring-Worthy Dad Shoe Is (Almost) in Full Bloom",
-        "url": "https://www.highsnobiety.com/p/new-balance-992-faded-poppy/",
+        "title": "The Best (and Most Controversial) Watch Collaborations of 2026",
+        "url": "https://hypebeast.com/2026/12/the-best-and-most-controversial-watch-collaborations-of-2026",
+        "source": "Hypebeast",
+        "published": "2026-12-22T11:00:45.000Z",
+        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fthe-best-and-most-controversial-watch-collaborations-of-2026-000.jpg?w=800&cbr=1&q=90&fit=max",
+        "summary": "Over the past 12 months, the watch industry's most talked-about collaboration drew overnight queues, police cordons and heated debates over who luxury watchmaking is really for, al"
+      },
+      {
+        "title": "Nike Adds a “Baroque Brown/Seal Brown” Variant to its 24.7 Recovery Boot Lineup",
+        "url": "https://hypebeast.com/2026/12/nike-24-7-boot-baroque-brown-seal-brown-baroque-brown-seal-brown-ironstone-ir0450-201-official-images-release-info",
+        "source": "Hypebeast",
+        "published": "2026-12-22T09:21:12.000Z",
+        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fnike-24-7-boot-baroque-brown-seal-brown-baroque-brown-seal-brown-ironstone-ir0450-201-official-images-release-info-0.png?w=800&cbr=1&q=90&format=png&fit=max",
+        "summary": "Name: Nike 24.7 Boot “Baroque Brown/Seal Brown”Colorway: Baroque Brown/Seal Brown/IronstoneSKU: IR0450-201MSRP: ￥23,760 JPY ($147 USD)Release Date: 2027Where to Buy: NikeNike expan"
+      },
+      {
+        "title": "After Selling Out Las Vegas in 10 Minutes, LISA Is Bringing “VIVA LA LISA” to Macau",
+        "url": "https://hypebeast.com/2026/12/lisa-macau-mini-residency-concert-show-dates-announcement-info",
+        "source": "Hypebeast",
+        "published": "2026-12-22T09:06:38.000Z",
+        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2FLISA-Macau-Mini-Residency-concert-show-Dates-Announcement-Info-1.jpg?w=800&cbr=1&q=90&fit=max",
+        "summary": "Summary LISA is bringing 'VIVA LA LISA' to Galaxy Arena in Macao on February 20 and 21, 2027The new dates follow her November residency at The Colosseum at Caesars Palace in Las Ve"
+      },
+      {
+        "title": "Here's Your First Look at the FIDAN NOVRUZOVA x adidas Originals \"STAN SMITH LO PRO\"",
+        "url": "https://hypebeast.com/2026/12/fidan-novruzova-adidas-originals-stan-smith-lo-pro-release-info",
+        "source": "Hypebeast",
+        "published": "2026-12-22T07:53:11.000Z",
+        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fdidas-originals-stan-smith-lo-pro-001.jpg?w=800&cbr=1&q=90&fit=max",
+        "summary": "Name: FIDAN NOVRUZOVA x adidas Originals \"STAN SMITH LO PRO\"Colorway: BlackSKU: TBCMSRP: TBCRelease Date: 2027Where to Buy: adidasMoldova-based brand FIDAN NOVRUZOVA and adidas Ori"
+      },
+      {
+        "title": "This Art Director Just Wants To Dress Like a \"Sopranos\" Extra",
+        "url": "https://www.highsnobiety.com/p/chris-luu-models-own/",
         "source": "Highsnobiety",
-        "published": "2026-12-21T22:58:02.000Z",
-        "image": "https://www.highsnobiety.com/static-assets/dato/1797877320-new-balance-992-faded-poppy-0.jpg",
-        "summary": "New Balance's 992 \"Faded Poppy\" is a half black, half pastel orange take on the famous dad shoe."
+        "published": "2026-12-11T16:49:04.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1796816923-ed_models_own_04.jpg",
+        "summary": "Skater, model, and designer Chris Luu talks about his Paulistano chair, his favorite pants, and his favorite Aussie menswear stores."
       },
       {
-        "title": "Nike G.T. Force NRG “Duke”",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5OdC1NcUU5NlVBb2pzbTJiYnNodnRxQTNmQnVhSV9nUFJPdFJyOEdWWDhxSVNSVXZrc1NCS3lFT0V0MGNUU3VVTkxvMFpuTzZiTUdJNkRJUnVJSW93ZW1JTjFwS2NPMlhZZ3pwUmdIMWg4WVo1bWc?oc=5",
-        "source": "Nice Kicks",
-        "published": "2026-12-21T19:53:54.000Z",
-        "image": "",
-        "summary": "Nike G.T. Force NRG “Duke” Nice Kicks"
+        "title": "Why Is Nike ACG Making Hockey Jerseys for a Small Italian Town?",
+        "url": "https://www.highsnobiety.com/p/whats-nike-acg-doing-at-an-italian-hockey-game/",
+        "source": "Highsnobiety",
+        "published": "2026-12-11T16:25:20.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1797000126-29a.jpg",
+        "summary": "A weekend in Cortina d'Ampezzo with the new Lava Flow Ultralight puffer."
       },
       {
-        "title": "Nike G.T. Uptempo NRG “Duke”",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9CNlJkR2RMeElBeXZwczVSTi1FdldwOS1paGJfVVV5WHdaQ05jbThvX0hvT2RCMDRpSzVFSDBHQUs2emhjWWxab1FuZmZHSm9VRmhYXzZtTk9zQU80WEZrSnpyeGcyMDNIWlB5VjhmNmg5TE5OdThkSg?oc=5",
-        "source": "Nice Kicks",
-        "published": "2026-12-21T19:53:53.000Z",
-        "image": "",
-        "summary": "Nike G.T. Uptempo NRG “Duke” Nice Kicks"
+        "title": "Nike Serves Up a Bowl of 3D-Printed Oatmeal",
+        "url": "https://www.highsnobiety.com/p/nike-air-max-1000-oat/",
+        "source": "Highsnobiety",
+        "published": "2026-12-11T11:22:01.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1796659942-3-13.png",
+        "summary": "The Air Max 1000 has been built out in several generations. Refining the sculptural blueprint for better wearability, Nike drops the Nike Air Max 1000.3 Oat."
+      },
+      {
+        "title": "Dr. Martens Can Actually Collab With Anybody",
+        "url": "https://www.highsnobiety.com/p/dr-martens-collabs/",
+        "source": "Highsnobiety",
+        "published": "2026-12-11T11:02:26.000Z",
+        "image": "https://www.highsnobiety.com/static-assets/dato/1796936427-living_room_still_life_dm-x-labrum_0370_r5-4-5.jpg",
+        "summary": "The British boot brand is really on a generational run with its very curated collaborations. Everyone, from metal heads to fashion girls, is represented here."
       }
     ],
     "trends": [
+      {
+        "title": "The Esquire Watch Awards: The Most Impressive Timepieces of 2026",
+        "url": "https://www.esquire.com/style/mens-accessories/a74773310/esquire-watch-awards-2026/",
+        "source": "Esquire",
+        "published": "2026-12-22T19:14:31.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/7582f53b-b08a-43b9-9c0f-7fd59100d58e.jpg",
+        "summary": "From record-breaking slimness to mind-bending innovations, our worthy winners do far more than tell the time."
+      },
+      {
+        "title": "15 Best Workout Shorts for Men of 2027: Ten Thousand, Vuori, Nike, and More",
+        "url": "https://www.gq.com/story/best-workout-shorts-for-men",
+        "source": "GQ",
+        "published": "2026-12-22T18:13:49.000Z",
+        "image": "https://media.gq.com/photos/67feb516bb9a3b173ff47116/master/pass/2502-GQR-February-WorkoutShorts_B7A0531%201.jpg",
+        "summary": "The shorter the shorts, the greater the gains. It's gym science."
+      },
+      {
+        "title": "The 4 Best Self-Cleaning Electric Razors",
+        "url": "https://www.esquire.com/style/grooming/a74760050/best-electric-razors-with-cleaning-stations/",
+        "source": "Esquire",
+        "published": "2026-12-22T17:45:46.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/7620840a-5957-41b8-b9fd-349ca1354ef5.jpg",
+        "summary": "Shave, pop it on its stand, and watch it clean itself—the future is now."
+      },
+      {
+        "title": "11 Best Topcoats for Men 2027, According to Chilly GQ Editors",
+        "url": "https://www.gq.com/story/best-mens-topcoats",
+        "source": "GQ",
+        "published": "2026-12-22T17:14:11.000Z",
+        "image": "https://media.gq.com/photos/6938604792f42ce09d308692/master/pass/2511-GQR-November-TopCoats.jpg",
+        "summary": "When the mere thought of real clothes makes your whole body shiver, throw one of these over whatever you're wearing and saunter on undeterred."
+      },
+      {
+        "title": "19 Best Men's Puffer Jackets 2027, According to GQ Editors",
+        "url": "https://www.gq.com/story/the-best-puffer-jackets",
+        "source": "GQ",
+        "published": "2026-12-22T15:33:06.000Z",
+        "image": "https://media.gq.com/photos/690cd4df57d3c16b765d75c6/master/pass/GQR_Puffers-Dyp-1.jpg",
+        "summary": "Don't wait until January to buy a legitimately warm winter coat."
+      },
+      {
+        "title": "The 50 Best Christmas Movies of All Time",
+        "url": "https://www.esquire.com/entertainment/movies/a74745663/best-christmas-movies-all-time/",
+        "source": "Esquire",
+        "published": "2026-12-22T13:00:00.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/christmas-movies-1-1638382439.jpg",
+        "summary": "Choosing a film to watch on Christmas gets harder every year. We can help."
+      },
       {
         "title": "The 10 Best Small Watches for Men, from Seiko to Tudor",
         "url": "https://www.esquire.com/style/mens-accessories/a74763341/small-watches-for-men-2026/",
@@ -766,129 +157,8 @@
         "published": "2026-12-21T20:04:46.000Z",
         "image": "https://media.gq.com/photos/6b296b86e658279cbf9a914d/master/pass/Jordan%20Bin%2023.jpg",
         "summary": "Jordan Brand’s upscale Bin 23 line is bringing a little yeehaw energy to the beloved AJ4."
-      },
-      {
-        "title": "16 Best Hiking Shoes for Men 2027, According to GQ Editors",
-        "url": "https://www.gq.com/story/best-hiking-shoes-for-men",
-        "source": "GQ",
-        "published": "2026-12-21T19:25:39.000Z",
-        "image": "https://media.gq.com/photos/67c9ebd602e3b637666b50d2/master/pass/GQR-HIKINGBOOTS-LEDE.jpg",
-        "summary": "To help you conquer the trails with as little effort as possible, GQ went deep on the gorpiest, grippiest, all-around-greatest kicks on the market."
-      },
-      {
-        "title": "16 Best Face Wash for Men in 2027, Tested and Reviewed",
-        "url": "https://www.gq.com/story/best-face-wash-for-men",
-        "source": "GQ",
-        "published": "2026-12-21T19:07:35.000Z",
-        "image": "https://media.gq.com/photos/6b29686bef375e7255e11d27/master/pass/SCR-Lede.jpg",
-        "summary": "Allow our expert to help you clean your handsome face (without stripping it dry)."
-      },
-      {
-        "title": "The 10 Best Pants of 2026",
-        "url": "https://www.gq.com/story/10-best-mens-pants-of-2025",
-        "source": "GQ",
-        "published": "2026-12-21T16:56:08.000Z",
-        "image": "https://media.gq.com/photos/6b240f616e0a05de660a2bcf/master/pass/2026%20pants_web.jpg",
-        "summary": "This was the year of big selvedge denim, brash tailored trousers, and anything but performance chinos."
-      },
-      {
-        "title": "The 10 Best TV Shows of 2026",
-        "url": "https://www.esquire.com/entertainment/tv/a74732358/best-tv-2026/",
-        "source": "Esquire",
-        "published": "2026-12-21T13:00:00.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/132a4bd5-281b-4487-b189-9f75c51f0547.jpg",
-        "summary": "From East of Eden to Widow’s Bay and The Pitt , these are the series we might just watch all over again before the new year rolls in."
-      },
-      {
-        "title": "Austin ISD may move this all-boys academy. Families have concerns.",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaTJBUm9zT19uRVY2TUNVVm9ReDExdWtWRHdVYWFwMTQ3Tkh1c0dZZFFlOGswa1BnMDVxVXA5NFF1WDJYc0p5aEt1czdiUHVoRTBsRVlCVURGWi1IbTJtSmcxUEJ0b19PcWFDMUtNOURsTEtvMERac2c2cnNsVFNCNDRmQzBqMnl1RUpXLWl0RkRQeEtBclZmT01Tel9Ddm9JM3czbkp2SVM?oc=5",
-        "source": "Austin American-Statesman",
-        "published": "2026-12-21T11:37:13.000Z",
-        "image": "",
-        "summary": "Austin ISD may move this all-boys academy. Families have concerns. Austin American-Statesman"
-      },
-      {
-        "title": "Napoli owner blasts own players before calling live TV to back manager Massimiliano Allegri",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWE1UVVlOTkxtUDZ4aDFYM1NFeVc1NzJaR0FBM3pYNm1JNkF5OUJYcWlmTGNtR1ozUHB4cE1KU3JkV29oOVotaEdUQlJ0Rm9VZlVfNnRfV0FZWDhiNlRvQXh5Tl83b3VraUlZY25pOVlUS3hiT2dTRldfaGJxQUw0VG1LakdfRURSanJnWS1mcTJlQlM5b2w2czFxOEZYQU5fSjVTT3VERV8wSDRWY1NjT1U0VGw?oc=5",
-        "source": "The Straits Times",
-        "published": "2026-12-20T23:13:00.000Z",
-        "image": "",
-        "summary": "Napoli owner blasts own players before calling live TV to back manager Massimiliano Allegri The Straits Times"
       }
     ],
-    "design": [
-      {
-        "title": "Paris Fashion Week Menswear Fall/Winter 2027-2028 Official Schedule and Participating Brands",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQN1pBTmFhbk1taEhQd1gzWTlpb0huWVBiaElVcW1UOWg0N045UGxtOEN4UG9oTUlWYXpxRS00WTJFc1VfaXZtT1o1TjJDRXVMa1d0bTBuaE9SNDU2Z24xTDdYYzZRemY4UEk5LVUtMmdoOWFUYjFzZXNlSUczZzNZWU5FU2h6ZjdRNVFuSWFEaDZpVmtWMmtCazN2SWg?oc=5",
-        "source": "Oui Speak Fashion",
-        "published": "2026-12-21T23:03:07.000Z",
-        "image": "",
-        "summary": "Paris Fashion Week Menswear Fall/Winter 2027-2028 Official Schedule and Participating Brands Oui Speak Fashion"
-      },
-      {
-        "title": "The Macallan Joins ATAFO to Celebrate Craftsmanship at Menswear Fashion Show",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLWpyWExNWl9XeDFFV2NudURLLTh4cHBvUzRGRFhNemJyel93RWdTa3ZGc2JTZ3R1bkVmMDRXMjcyZTlXQnFMTzB3R3NYdnA1cnBiVjItR25SWVNlcXhrbldOcjVSYk5jRHNwcTgwUXN0RU9qcE8teXU4ei1NcmFRT0lVbDNSUEc3?oc=5",
-        "source": "Brand Icon Image",
-        "published": "2026-12-21T20:26:00.000Z",
-        "image": "",
-        "summary": "The Macallan Joins ATAFO to Celebrate Craftsmanship at Menswear Fashion Show Brand Icon Image"
-      },
-      {
-        "title": "Top 10 Best Menswear Brands In India In 2027",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQM0M5eWxSVXlqeEsxNjZwZGVPU1NYaUlCZ3RicE5YRnRzVG5RWDdfMmtCdFR3TjNudU5ET20wZnp4T19aa1JmbVdCbTZDbmlNdG0xcEstMXJCTDU4QklXUWxBYmcxdjlkUWFxRDJpMjJGSFFwQXFhUkVIdFlfLUk0YnlJRmxVdm8?oc=5",
-        "source": "Inventiva",
-        "published": "2026-12-21T19:25:42.000Z",
-        "image": "",
-        "summary": "Top 10 Best Menswear Brands In India In 2027 Inventiva"
-      },
-      {
-        "title": "French menswear label Octobre Éditions debuts first dedicated UK store in London",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSVBMVVR5dUdPbklLUnBuYTEwTzQtZUFvVTEySjRpU3E2UGl5dFZwX21hbXFHTEd1cDFua201TFd4RWxHemc3SVBlOGlybGRwLTZTMTVwQ29kaWhucngyOHdhQ0dmQTY2OUhnRklmLVNqMGtJZFRKblhEUmRyS0s1Q0VYbzZSRUpsVUJuaEVXODl4cWlmVkRjQ0ZkWTJDZXZWQ191V0hiV2dxZFhPVnR6VmRBM1Nod0V1Q19FaUZYSDJ0V2tFa0dKSlBuVQ?oc=5",
-        "source": "FashionUnited UK",
-        "published": "2026-12-21T11:16:17.000Z",
-        "image": "",
-        "summary": "French menswear label Octobre Éditions debuts first dedicated UK store in London FashionUnited UK"
-      },
-      {
-        "title": "Paul & Shark opens dedicated womenswear space at KaDeWe",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSi1EdDIwVTZ6ZmxWTzBJZDJBYTR3bW1OUVViQWo4VVlZTHJOTG5oQktaOHpqRmhyYVVNWDI3Vm84aEY2cVlKanhpbnlZdlZzNDQ0LVZRZzdaaU11YTBBYzRqRUpjVVh5WVF1VVBhZmVCa2k0eW5ZWUh1RHZTRENQcHZWOXhKcjFNSnZJd3FWdlVVSUJ1ODU4a1IteDZTN0pVbFdWYXhmOA?oc=5",
-        "source": "FashionUnited UK",
-        "published": "2026-12-21T10:01:17.000Z",
-        "image": "",
-        "summary": "Paul & Shark opens dedicated womenswear space at KaDeWe FashionUnited UK"
-      },
-      {
-        "title": "Top 10 Layered Hoodies for Men in India for a Stylish Winter Look",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdlgyaldzdzJId0tKRVQtZkR3WHlwbUFNMHl1clZ5S29pZEZMSjVtX3JlZlRTR0w4YUdMdW9oZlZGRE5FYmdSN3BVLV9HQzZxQ1VGaW1HR05taGVpRVYwZVlZSTJCZ3djT2RnbWh5ay0xaC1IaTd0ZXg3UU5rMTJvNE8yNUR2eXM5V0tiaVhsa0V3ZkMwMjJsVUdLSWFJWnVCS05IWFpzY0tQYk1sczNBNVNEQTllV2U3UUM4QUJEYWcxV0NB?oc=5",
-        "source": "Indian Retailer",
-        "published": "2026-12-21T09:47:04.000Z",
-        "image": "",
-        "summary": "Top 10 Layered Hoodies for Men in India for a Stylish Winter Look Indian Retailer"
-      },
-      {
-        "title": "SNITCH continues retail expansion, opens 150th store in Bengaluru",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbmZ2WHFuamJVZFN6X083NExTbzROOXFCMG5DZENoRV85T3BIeU52eW1aSG9SVHYzbWJxNHVkaUh1cm5uVzJDMkwtOGkzVE9fSDJjN0ZwZngxeXc5cUVEcGhEYzdaUG1BbWR6SHpSTGRsVndwN0I3MFVJdlA4bHNocHhsSU5FeExGUDFOVFNLc0Vuci1WLTFPVFdQbnRrLTFHaW1NVktFNA?oc=5",
-        "source": "Retail4growth",
-        "published": "2026-12-21T05:48:53.000Z",
-        "image": "",
-        "summary": "SNITCH continues retail expansion, opens 150th store in Bengaluru Retail4growth"
-      },
-      {
-        "title": "Citizens of Humanity Group Appoints Menswear Designers",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWcwREs3Y0c4VEtkZUpZUnhfN3k4ZlJzVnRBOU1MZDZTTjJ6LUxUSUhDYktkYjVvNVZQc0xicC1ORFlBdHBHVnlaUnVLcGFOWjA4MHNjTUJCVTNPei1GcXdLZXBBa0tubnhkU3VrTnlvaTZNeGkxTmJnb1psQV8wQ1k5T2xrNFBlTC1rMFZEZ0dhSDJobC1MeEk5WDU2ZVNkOFM0?oc=5",
-        "source": "The Business of Fashion",
-        "published": "2026-12-21T05:30:00.000Z",
-        "image": "",
-        "summary": "Citizens of Humanity Group Appoints Menswear Designers The Business of Fashion"
-      },
-      {
-        "title": "The Paris Fashion Week Men’s Fall/Winter 2027 Calendar Is Here",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX1d2RVU3NDI3aDdOb21RekhCYVhzNk9BWG9NS013eVVRVjZOdTQ5dlNwM0J5b3VsNVpMZ0h5cU1SVXFIcWpwemJFam85OXc2RmFLN1pQLTRCa0l6WXlqUk0zejRTSy1BajJkZDBzekktVmVZRW5FVExqcmg5NEtVek9ZcS1XMU1VVkMwcDNWUjVlNDFtTTBUVlpNNDNEaGoxTVJpWVNBb3BOVk1hX24tbklwS0xHTmpYZE9YSFFPblVYUQ?oc=5",
-        "source": "L'Officiel Philippines",
-        "published": "2026-12-19T15:34:57.000Z",
-        "image": "",
-        "summary": "The Paris Fashion Week Men’s Fall/Winter 2027 Calendar Is Here L'Officiel Philippines"
-      }
-    ]
+    "design": []
   }
 }
