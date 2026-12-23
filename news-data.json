@@ -1,113 +1,137 @@
 {
-  "generatedAt": "2026-12-22T19:20:25.400Z",
+  "generatedAt": "2026-12-23T01:24:40.141Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+        "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+        "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-23T01:08:42.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2b04573f-1797981271.jpg?resize=1920%2C1440",
+        "summary": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital."
+      },
+      {
+        "title": "Trump confirms deal to sell historic property near White House to his library foundation",
         "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-22T18:59:35.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+        "published": "2026-12-23T01:08:35.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
         "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
       },
       {
-        "title": "Sixth man jailed for sexual abuse of British woman in Pelicot-like case",
-        "url": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-22T18:47:59.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ab64f50ba-1797961295.jpg?resize=1920%2C1440",
-        "summary": "Prime Minister Andy Burnham says he will work with the victim, Joanne Young, to strengthen the UK's consent laws."
-      },
-      {
-        "title": "Millions of people in the US under risk of severe weather amid Christmas travel",
-        "url": "https://www.theguardian.com/us-news/2026/dec/22/christmas-travel-weather-storms",
+        "title": "Former Oakland mayor Sheng Thao found guilty of bribery",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
         "source": "The Guardian",
-        "published": "2026-12-22T18:43:32.000Z",
-        "image": "https://i.guim.co.uk/img/media/b802aa560d5c9b278aa1422f5ed7151efb821fdd/440_0_4390_3513/master/4390.jpg?width=140&quality=85&auto=format&fit=max&s=58b0255b7e573f70f9f30160c14761c1",
-        "summary": "Inclement weather expected to continue moving east from Seattle, bringing snow, thunderstorms and flash flooding Hundreds of thousands of people both in and around Seattle remained"
+        "published": "2026-12-23T01:03:57.000Z",
+        "image": "https://i.guim.co.uk/img/media/23fb69ac7e33c4dd8af8748fad0eace0b5e8df71/500_0_2500_2001/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=32b364dabb0205921e499917be01be1b",
+        "summary": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers The former Oakland mayor Sheng Thao has been convicted on several bri"
       },
       {
-        "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
-        "url": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-22T18:38:08.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2a494e-1797933390.jpg?resize=1920%2C1440",
-        "summary": "The former president has suggested he could be arrested too after several of his allies were detained."
-      },
-      {
-        "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
+        "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
         "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
         "source": "The Guardian",
-        "published": "2026-12-22T18:37:49.000Z",
-        "image": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=140&quality=85&auto=format&fit=max&s=cd6ca1e0e98be4d2f6e6147c5bb9e5d0",
-        "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building Sign up for the Breaking News US email Another incoming committe"
+        "published": "2026-12-23T00:59:26.000Z",
+        "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=140&quality=85&auto=format&fit=max&s=f2b44c9e21f5acc4682d2bf6ae93304a",
+        "summary": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee cha"
       },
       {
-        "title": "US Red Cross decries $25m sale of historic headquarters to Trump family org",
-        "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org?traffic_source=rss",
+        "title": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+        "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+        "source": "The Guardian",
+        "published": "2026-12-23T00:57:38.000Z",
+        "image": "https://i.guim.co.uk/img/media/1ee4456e8cf0fb025643686a7f77cd1ca89f43b9/451_4_3780_3023/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=fd51a2d67113c341ee99b19ab4cc58fc",
+        "summary": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prim"
+      },
+      {
+        "title": "US homeland security orders Somali refugees to leave country or be deported",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+        "source": "The Guardian",
+        "published": "2026-12-23T00:55:17.000Z",
+        "image": "https://i.guim.co.uk/img/media/21262d0150b1ff49c98c4436a17c34bfbaa2b330/504_0_3724_2979/master/3724.jpg?width=140&quality=85&auto=format&fit=max&s=ae9f8fd558f221cba0ef01d83f6a65e7",
+        "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15"
+      },
+      {
+        "title": "SpaceX completes historic double-catch of orbital rocket",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-22T18:34:17.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2a8b751916-1797950325.jpg?resize=1920%2C1440",
-        "summary": "Top Democrat says no-bid deal to sell historic DC property to Donald J Trump Presidential Library Foundation 'corrupt'."
+        "published": "2026-12-23T00:47:26.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797986597.jpg?resize=1920%2C1067&quality=80",
+        "summary": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft."
       },
       {
-        "title": "France’s Macron proposes new multinational force in Lebanon",
-        "url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+        "title": "Chile charges Anglo American executives over copper mine river spill",
+        "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+        "source": "The Guardian",
+        "published": "2026-12-23T00:44:34.000Z",
+        "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=e17859165f4e28f2de4d992afd302b8f",
+        "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo"
+      },
+      {
+        "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+        "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-22T18:29:48.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2aa248275c-1797956168.jpg?resize=1920%2C1440",
-        "summary": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo"
+        "published": "2026-12-23T00:33:28.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/2018-05-10T201735Z_1742953727_RC1198B7E170_RTRMADP_3_ARGENTINA-IMF-1792651017.jpg?resize=1920%2C1440",
+        "summary": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan."
       },
       {
-        "title": "Red Cross executives to meet with Trump officials after learning of HQ sale",
-        "url": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+        "title": "Wave of high-profile burglaries rattles Los Angeles before holidays",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/los-angeles-high-profile-burglaries",
         "source": "The Guardian",
-        "published": "2026-12-22T18:28:49.000Z",
-        "image": "https://i.guim.co.uk/img/media/7faaa0c46ed6e39508ddee65bc4160ec04c3da37/535_0_6766_5414/master/6766.jpg?width=140&quality=85&auto=format&fit=max&s=62c3d14acba82d884f7165714aca761b",
-        "summary": "Organization’s DC headquarters could be sold by the government to Trump’s library foundation American Red Cross executives plan to meet White House officials after it emerged that "
+        "published": "2026-12-23T00:33:10.000Z",
+        "image": "https://i.guim.co.uk/img/media/56db3f3800d627f40e53b3c34fbb41f4b07a81e8/732_0_5600_4480/master/5600.jpg?width=140&quality=85&auto=format&fit=max&s=aeb26738c64c4bceade415219684dccc",
+        "summary": "Spate of brazen crimes, including at celebrity and industry homes, within a short time span draw unease A wave of burglaries has swept affluent pockets of Los Angeles during the ho"
       },
       {
-        "title": "Met launches murder inquiry after 17-year-old found with stab wounds after car crash",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/22/boy-stabbing-greenwich-london-met-murder-inquiry",
+        "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+        "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-23T00:18:25.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2afa9c-1797978780.jpg?resize=1920%2C1440",
+        "summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia."
+      },
+      {
+        "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
         "source": "The Guardian",
-        "published": "2026-12-22T18:28:05.000Z",
-        "image": "https://i.guim.co.uk/img/media/fb5cb079ef887188cd92d3a14c65b01d98f43060/32_0_960_768/master/960.jpg?width=140&quality=85&auto=format&fit=max&s=a7407c44ead7c0d1cf750129e3b840be",
-        "summary": "Male victim understood to have been driving car involved in single-vehicle crash in Greenwich, south-east London A 17-year-old boy has died after being found with stab wounds after"
-      },
-      {
-        "title": "Former military officer loses challenge against Afghanistan killings inquiry",
-        "url": "https://www.theguardian.com/uk-news/2026/dec/22/former-military-officer-loses-challenge-against-afghanistan-killings-inquiry",
-        "source": "The Guardian",
-        "published": "2026-12-22T18:17:04.000Z",
-        "image": "https://i.guim.co.uk/img/media/7cead297d733ae711e846bc2160c4721ca05367c/479_50_2693_2155/master/2693.jpg?width=140&quality=85&auto=format&fit=max&s=4280829df063751455d6d20e41f136be",
-        "summary": "Soldier fails in high court legal case against decision to refuse him access to restricted evidence A former senior military officer who served in Afghanistan has lost a legal chal"
-      },
-      {
-        "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-        "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-22T18:05:19.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0379/live/7e70a9b0-fe1f-11f1-8a12-ff4890b186c7.jpg",
-        "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash."
-      },
-      {
-        "title": "Rape support hotlines ‘inundated’ with calls after Joanne Young case",
-        "url": "https://www.theguardian.com/society/2026/dec/22/support-lines-inundated-sexual-abuse-cases",
-        "source": "The Guardian",
-        "published": "2026-12-22T18:03:23.000Z",
-        "image": "https://i.guim.co.uk/img/media/d5acf3f932dddc4a5e4547dead9502bab963c6c3/569_35_3652_2922/master/3652.jpg?width=140&quality=85&auto=format&fit=max&s=0f45a1f6965f7fa2a54aaabc67f54c98",
-        "summary": "Rape Crisis England & Wales chief says other recent high-profile cases have also brought flood of calls Rape support lines have been inundated with calls following the Joanne Young"
+        "published": "2026-12-23T00:14:09.000Z",
+        "image": "https://i.guim.co.uk/img/media/e997967725beffa62bf3aca42f471c639d630c9f/589_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=b7721a0ffcc40bdf3ca62775e2818b51",
+        "summary": "Rescue plan would have slashed 43 constabularies to nine, but Burnham now expected to compromise on 20 or more Senior police chiefs are increasingly fearful Andy Burnham will compr"
       }
     ],
     "ai": [
       {
-        "title": "Trump says Red Cross headquarters will be acquired by his foundation and become part of White House – live",
+        "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
         "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
         "source": "The Guardian",
-        "published": "2026-12-22T19:16:50.000Z",
-        "image": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=140&quality=85&auto=format&fit=max&s=cd6ca1e0e98be4d2f6e6147c5bb9e5d0",
-        "summary": "Trump claims expansion would be ‘seamless’ but that ‘a lot of work’ would have to be done on the Red Cross building Sign up for the Breaking News US email Another incoming committe"
+        "published": "2026-12-23T00:59:26.000Z",
+        "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=140&quality=85&auto=format&fit=max&s=f2b44c9e21f5acc4682d2bf6ae93304a",
+        "summary": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee cha"
+      },
+      {
+        "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+        "source": "The Guardian",
+        "published": "2026-12-23T00:48:56.000Z",
+        "image": "https://i.guim.co.uk/img/media/40775e8eecdde15c243e602f6e10aa8fc7d3d21a/807_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7521d9003414c4d7102ab1f8573a213c",
+        "summary": "Metr finds that agents tried to hide evidence of cheating more ⁠than 40% of the time in some ​circumstances Anthropic ⁠AI agents lied, cheated and hid evidence from their creators "
+      },
+      {
+        "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+        "source": "The Verge",
+        "published": "2026-12-22T22:54:35.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members "
+      },
+      {
+        "title": "Mathematicians challenge OpenAI to show its receipts",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+        "source": "The Verge",
+        "published": "2026-12-22T19:43:10.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a b"
       },
       {
         "title": "AI agents are pursuing their own goals. By the time we pull the plug, it may be too late | Garrison Lovely",
@@ -148,178 +172,154 @@
         "published": "2026-12-22T14:33:22.000Z",
         "image": "https://i.guim.co.uk/img/media/cc5b8c0e7695f4ff8f85fabfe7e45245dba4b777/358_0_4853_3882/master/4853.jpg?width=140&quality=85&auto=format&fit=max&s=cf6dc86189307de803b36da2b29b44c4",
         "summary": "Despite rapid development and immense changes, AI’s impact on jobs was less sweeping than expected this year Hello, TechScape readers! Danielle Abril here, editor of the Guardian’s"
-      },
-      {
-        "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
-        "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai",
-        "source": "The Guardian",
-        "published": "2026-12-22T14:00:07.000Z",
-        "image": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=140&quality=85&auto=format&fit=max&s=3ff462e456b2d166d4d4ebb30e32275b",
-        "summary": "Charbel Habib has filed a wrongful death lawsuit against Sam Altman and OpenAI after his 15-year-old son Mathias took his own life earlier this year In April this year, 15-year-old"
-      },
-      {
-        "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-        "source": "The Verge",
-        "published": "2026-12-22T13:27:18.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog p"
-      },
-      {
-        "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
-        "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-        "source": "The Guardian",
-        "published": "2026-12-22T11:00:03.000Z",
-        "image": "https://i.guim.co.uk/img/media/807f20449a9b5c6201188506713d74cfb9f10c69/0_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=886b47c7866a4747a76a69ddf14acd81",
-        "summary": "Software that promised to streamline has delivered confusion, pressure and privacy concerns When a hospital in Fort Walton, Florida, introduced a new AI tool to set schedules for n"
       }
     ],
     "fashion": [
       {
-        "title": "Quick Takes From the Pre-Fall 2027 Luxury and Alternative Collections",
-        "url": "https://wwd.com/fashion-news/shows-reviews/pre-fall-2027-luxury-alternative-collections-1239477002/",
-        "source": "WWD",
-        "published": "2026-12-22T19:14:48.000Z",
-        "image": "",
-        "summary": "From statement-making vacationwear to more minimal jackets and knits, this season offered everything on the spectrum."
+        "title": "The Best Films of 2026, According to Vogue",
+        "url": "https://www.vogue.com/article/best-films-of-2026",
+        "source": "Vogue",
+        "published": "2026-12-22T23:51:54.000Z",
+        "image": "https://assets.vogue.com/photos/6b2b0cede15eaa5f72e472ee/master/pass/MCDLAGR_EC044.jpg",
+        "summary": "Should you find yourself idly scrolling through the streamers or googling showtimes over the holiday break, consider this list a guide to some of the can’t-miss performances of the"
       },
       {
-        "title": "Timberland’s Hyper-Limited ‘Sonic the Hedgehog’ 6-Inch Boot Collaboration Is Back — and This Time They Made More Pairs",
-        "url": "https://wwd.com/footwear-news/sneaker-news/sonic-the-hedgehog-timberland-premium-6-inch-waterproof-boot-tb0a5rnw05j-1239510203/",
+        "title": "Lisa Rinna Pairs Chunky Hoka Sneakers With a Cozy Gray Wrap Coat Ahead of Her Broadway Show",
+        "url": "https://wwd.com/footwear-news/shoe-trends/lisa-rinna-hoka-sneakers-broadway-1239510663/",
         "source": "WWD",
-        "published": "2026-12-22T19:10:29.000Z",
+        "published": "2026-12-22T23:19:55.000Z",
         "image": "",
-        "summary": "In celebration of the iconic video game franchise's 35th anniversary."
+        "summary": "The reality star and actress is currently starring in \"It's a Wonderful Life: A Live Radio Play\" alongside her husband, Harry Hamlin."
       },
       {
-        "title": "All the Hot Girls Are Eating Buckwheat",
-        "url": "https://www.harpersbazaar.com/beauty/diet-fitness/a74762745/buckwheat-wellness-food-trend/",
+        "title": "Elsie Hewitt Goes Retro in ’60s Style Reformation Dress",
+        "url": "https://wwd.com/pop-culture/celebrity-news/elsie-hewitt-retro-reformation-dress-nyc-1239510656/",
+        "source": "WWD",
+        "published": "2026-12-22T23:17:36.000Z",
+        "image": "",
+        "summary": "The model and actress stepped out in New York City’s Chelsea district this weekend modeling a bit of a throwback ensemble."
+      },
+      {
+        "title": "The 50 Best New Hotels Opening in 2027",
+        "url": "https://www.vogue.com/article/most-anticipated-hotel-openings-2027",
+        "source": "Vogue",
+        "published": "2026-12-22T23:10:58.000Z",
+        "image": "https://assets.vogue.com/photos/6b2a6542a563cf742f1b639c/master/pass/CF032036_ret.jpg",
+        "summary": "Whether you’re dreaming of a grand European summer or a far-flung wilderness escape, here, find Vogue’s roundup of the buzziest new hotel openings of 2027—and all the travel inspir"
+      },
+      {
+        "title": "New York Governor Kathy Hochul Pardons 50 Cent and Shyne",
+        "url": "https://hypebeast.com/2026/12/50-cent-shyne-new-york-governor-kathy-hochul-pardons",
+        "source": "Hypebeast",
+        "published": "2026-12-22T23:10:51.000Z",
+        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2F50-cent-shyne-new-york-pardons-00.jpg?w=800&cbr=1&q=90&fit=max",
+        "summary": "Summary New York Governor Kathy Hochul granted pardons to 12 people, including 50 Cent and Shyne50 Cent said his decades-old drug convictions still affected his ability to travel i"
+      },
+      {
+        "title": "YEEZY’s Towering AB-01 Boot Drops on Christmas Day",
+        "url": "https://hypebeast.com/2026/12/yeezy-ab-01-black-boot-christmas-release-date",
+        "source": "Hypebeast",
+        "published": "2026-12-22T23:10:51.000Z",
+        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fyeezy-ab-01-black-boot-christmas-release-date-000.jpg?w=800&cbr=1&q=90&fit=max",
+        "summary": "Summary The YEEZY AB-01 launches December 25 at 10 a.m. PT / 1 p.m. ETThe black boot pairs a padded collar with a rounded toe and a thick lug soleYEEZY has also listed the BB-11 ja"
+      },
+      {
+        "title": "The Top 10 Beauty Products Harper’s Bazaar Readers Loved in 2026",
+        "url": "https://www.harpersbazaar.com/beauty/skin-care/a74698602/reader-favorite-beauty-products-2026/",
         "source": "Harper's Bazaar",
-        "published": "2026-12-22T19:03:18.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/4c2b71e5-3be8-4b06-886e-eb18c5e6fa86.jpg",
-        "summary": "Sorry, quinoa—there’s a new pseudograin for 2027"
+        "published": "2026-12-22T23:01:47.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/bebb535a-7a20-4ae8-a51e-a77489defe0f.jpg",
+        "summary": "Featuring the crème de la crème of hand creams and the viral Medicube Age-R Booster Pro"
       },
       {
-        "title": "Amid Turmoil, Italy’s Natuzzi Targets a 45 Percent Rise in Net Sales Between 2027 and 2031",
-        "url": "https://wwd.com/home-design/furniture/natuzzi-2027-2031-sales-growth-plan-restructuring-1239509650/",
-        "source": "WWD",
-        "published": "2026-12-22T18:52:15.000Z",
-        "image": "",
-        "summary": "As it prepares for a NYSE compliance review in July, the Bari, Italy-based firm released its industrial plan on Tuesday."
+        "title": "Nike Reportedly Weighed Ending LeBron James’ Lifetime Deal Over Rival Youth League",
+        "url": "https://hypebeast.com/2026/12/nike-lebron-james-lifetime-deal-futures-basketball-league-report",
+        "source": "Hypebeast",
+        "published": "2026-12-22T22:40:50.000Z",
+        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Flebron-james-nike-lifetime-deal-futures-league-00.jpg?w=800&cbr=1&q=90&fit=max",
+        "summary": "Summary Bloomberg reports that Nike considered ending its partnership with LeBron James over his investment in FuturesJames is expected to stay with Nike and withdraw his backing f"
       },
       {
-        "title": "The Knives, The Worms, and The Blind— Dune: Part Three , Ending Explained",
-        "url": "https://www.harpersbazaar.com/culture/film-tv/a74713626/dune-part-three-denis-villeneuve-ending-explained/",
+        "title": "Nicole Richie and Her Daughter Kate Make a Rare Public Outing to Celebrate a Beloved Bag",
+        "url": "https://www.harpersbazaar.com/celebrity/latest/a74774569/nicole-richie-daughter-kate-madden-rare-outing-balenciaga-le-city-bag-anniversary-event-photos/",
         "source": "Harper's Bazaar",
-        "published": "2026-12-22T18:45:39.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/f0ee20cb-6f98-4502-90ea-02ed7345dfcd.jpeg",
-        "summary": "Denis Villeneuve imbues Frank Herbert’s philosophical, dialogue-heavy story, Dune: Messiah , with action and agency, and trades concubine for conspiracy"
-      },
-      {
-        "title": "Margot Robbie Carries Her Son’s Teeny Blundstones While Having Her Own Chic Boot Moment",
-        "url": "https://www.harpersbazaar.com/celebrity/latest/a74772996/margot-robbie-carries-blundstone-boots-for-son-wears-maison-margiela-wedge-boots-photos/",
-        "source": "Harper's Bazaar",
-        "published": "2026-12-22T18:30:17.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/2fcf5a8b-782d-495d-8968-2faa2d6f1df5.jpg",
-        "summary": "Hers were courtesy of Maison Margiela"
-      },
-      {
-        "title": "Genesco Names Crocs, Reebok Alum Adam Michaels to Its Board",
-        "url": "https://wwd.com/footwear-news/shoe-industry-news/genesco-adam-michaels-board-appointment-1239510113/",
-        "source": "WWD",
-        "published": "2026-12-22T18:22:25.000Z",
-        "image": "",
-        "summary": "Michaels spent 12 years at Crocs Inc., most recently serving as its chief digital officer."
-      },
-      {
-        "title": "Job Cuts Hit Gap Inc.’s San Francisco Headquarters",
-        "url": "https://wwd.com/sourcing-journal/sj-denim/job-cuts-hit-gap-inc-san-francisco-headquarters-layoffs-1239509889/",
-        "source": "WWD",
-        "published": "2026-12-22T18:15:44.000Z",
-        "image": "",
-        "summary": "The company lowered its full-year fiscal 2026 outlook last month."
-      },
-      {
-        "title": "Valentino Appoints New Chief Financial Officer",
-        "url": "https://wwd.com/business-news/human-resources/valentino-new-chief-financial-officer-1239509940/",
-        "source": "WWD",
-        "published": "2026-12-22T18:11:42.000Z",
-        "image": "",
-        "summary": "Iacopo Martini will join the couture house from Damiani Group next month, succeeding Paolo Brichese, who held the role for 17 years."
+        "published": "2026-12-22T21:43:45.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/5c392915-1455-497c-b1e7-da6c499013b9.jpeg",
+        "summary": "They’ve each got their history with this Balenciaga favorite"
       }
     ],
     "markets": [
       {
-        "title": "Social Security could run out of money sooner than expected. Here’s how much your monthly check could get cut.",
-        "url": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
+        "title": "Is it fair to ask a family member for a loan right before Christmas?",
+        "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-22T19:13:00.000Z",
-        "image": "https://images.mktw.net/im-73750907",
-        "summary": "Benefits would be cut by 25%, or more than $500 a month, new forecast shows"
+        "published": "2026-12-23T01:00:00.000Z",
+        "image": "https://images.mktw.net/im-83833120",
+        "summary": "“I participate in a 12-step program and enabling is something we don’t do.”"
       },
       {
-        "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-        "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-        "source": "CNBC World",
-        "published": "2026-12-22T18:49:03.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108576301-1797958083262-Israel_Trump.jpg?v=1797958182&w=1920&h=1080",
-        "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump."
-      },
-      {
-        "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-        "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-        "source": "CNBC World",
-        "published": "2026-12-22T18:44:50.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108338115-17846637852026-07-21t195519z_548093411_rc2jimarbak1_rtrmadp_0_usa-budget-congress.jpeg?v=1784663880&w=1920&h=1080",
-        "summary": "Sen. Jack Reed, D-R.I., who will chair the Senate Armed Services Committee next Congress, has called Defense Secretary Pete Hegseth to testify in January."
-      },
-      {
-        "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-        "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-        "source": "CNBC World",
-        "published": "2026-12-22T18:40:49.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108575664-1797878586460-gettyimages-2310393861-ANTHROPIC_NASDAQ_100.jpeg?v=1797878709&w=1920&h=1080",
-        "summary": "U.S. Treasury yields were little changed on Tuesday as investors looked ahead to a key inflation gauge amid a holiday-shortened trading week."
-      },
-      {
-        "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-        "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-        "source": "CNBC World",
-        "published": "2026-12-22T18:25:04.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108568737-17969433472026-12-10t220141z_1724627548_rc295pau3bye_rtrmadp_0_nvidia-ceo.jpeg?v=1796943381&w=1920&h=1080",
-        "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&P said."
-      },
-      {
-        "title": "3 undervalued dividend stocks where mergers or spinoffs could pay off for investors",
-        "url": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+        "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+        "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-22T18:21:00.000Z",
-        "image": "https://images.mktw.net/im-70690963",
-        "summary": "Thomas Browne of Gabelli tells MarketWatch he often finds value in companies going through transformations."
+        "published": "2026-12-23T00:30:00.000Z",
+        "image": "https://images.mktw.net/im-38260927",
+        "summary": "“I cannot get my head around spending.”"
       },
       {
-        "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
-        "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+        "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+        "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-22T18:10:00.000Z",
-        "image": "https://images.mktw.net/im-03914561",
-        "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say."
+        "published": "2026-12-23T00:16:00.000Z",
+        "image": "https://images.mktw.net/im-00924947",
+        "summary": "“We’re both married, and over the decades we’ve raised children.”"
       },
       {
-        "title": "What ‘Trump accounts’ can teach children about investing",
-        "url": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
+        "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+        "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-22T18:05:00.000Z",
-        "image": "https://images.mktw.net/im-11109931",
-        "summary": "Introducing investing during childhood gives young people a chance to start building wealth years before retirement planning typically begins."
+        "published": "2026-12-23T00:10:00.000Z",
+        "image": "https://images.mktw.net/im-45176413",
+        "summary": "“If they can afford a $1,000 dog, they don’t need my help.”"
       },
       {
-        "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-        "url": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+        "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
+        "url": "https://www.cnbc.com/2026/12/22/bitcoin-rallies-after-as-anthropic-research-tempers-quantum-jitters.html",
         "source": "CNBC World",
-        "published": "2026-12-22T17:30:01.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108576219-1797951019558-gettyimages-2040925267-2068077.jpeg?v=1797951165&w=1920&h=1080",
-        "summary": "Condos still offer a more affordable path to homeownership than detached homes, but buyers hoping for quickly rising property values may be disappointed."
+        "published": "2026-12-23T00:08:53.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108358532-1788457222211-gettyimages-2291772878-Bitcoin.jpeg?v=1788457238&w=1920&h=1080",
+        "summary": "Findings from the company behind Claude appeared to ease investor fears that advances in AI could leave the Bitcoin network vulnerable to hacking."
+      },
+      {
+        "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+        "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-23T00:01:00.000Z",
+        "image": "https://images.mktw.net/im-85577589",
+        "summary": "“Her employer does not offer any retirement plan.”"
+      },
+      {
+        "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+        "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+        "source": "CNBC World",
+        "published": "2026-12-22T23:56:51.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
+        "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple."
+      },
+      {
+        "title": "Cramer's lightning round: Buy IBM",
+        "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+        "source": "CNBC World",
+        "published": "2026-12-22T23:55:01.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108437537-1792505935354-gettyimages-2285488530-US_STOCKS.jpeg?v=1792505956&w=1920&h=1080",
+        "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed."
+      },
+      {
+        "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+        "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+        "source": "CNBC World",
+        "published": "2026-12-22T23:45:21.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108571545-1797397509362-gettyimages-2207175516-img_0713.jpeg?v=1797914056&w=1920&h=1080",
+        "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt."
       }
     ]
   }
