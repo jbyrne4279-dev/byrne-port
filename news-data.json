@@ -1,106 +1,138 @@
 {
-  "generatedAt": "2026-12-24T01:28:54.836Z",
+  "generatedAt": "2026-12-24T10:23:09.054Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "Victoria’s Coalition is ditching the ban on gas appliances. But that won’t fix the state’s looming energy problem",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/24/victoria-coalition-ditch-gas-appliance-ban-politics-analysis",
+        "title": "It should be easier for women to have more babies, says minister – UK politics live",
+        "url": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
         "source": "The Guardian",
-        "published": "2026-12-24T01:07:00.000Z",
-        "image": "https://i.guim.co.uk/img/media/bcd69a1bc660d9fa2a48621608fea02f8fa05207/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=0bd6ac1cb262d19449ea4bcec0eb2376",
-        "summary": "The Wilson government says it will allow more gas exploration but experts say it won’t address the shortage and household bills will be higher The newly elected Victorian governmen"
+        "published": "2026-12-24T10:14:17.000Z",
+        "image": "https://i.guim.co.uk/img/media/6d9e065c241429f80a05e88b8d273965cc8a4bef/404_0_4301_3443/master/4301.jpg?width=140&quality=85&auto=format&fit=max&s=edd970dcee9a1ca394dc94f9ec708a44",
+        "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Anti-drone zones have come into force over more"
       },
       {
-        "title": "Breaking: Montage International to acquire Sensei wellness brand - Hotel Management",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVFlMcjFMNnJRMzlVOTQzLVNNVkU0SkM3LTNSUVhaZVdmVU1jY184OHluVklFWmZsMERYc2Rxcl9ETGtFSS04TUlWMWJtWEQ3NjBjNHY3aExTMjR6Y21LdnAzTC1ER0xqc0p2MWNyd3dnU3otWGk0UDVDYy1KV3dyQkZUSzNjemtVY0ROdEVfakhjT0J2VjVfeDdPbnRqTjdTSkJ1OW1PNkE?oc=5",
-        "source": "Hotel Management",
-        "published": "2026-12-24T01:00:53.000Z",
+        "title": "Labour MP hopes ‘justice will descend’ on thieves who stole his military service medals",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/24/labour-mp-al-carns-justice-thieves-who-stole-his-military-service-medals",
+        "source": "The Guardian",
+        "published": "2026-12-24T10:10:41.000Z",
+        "image": "https://i.guim.co.uk/img/media/432bf6bb1f8e71b6f79ec4bcfe7abf62abd3755f/1159_736_6257_5010/master/6257.jpg?width=140&quality=85&auto=format&fit=max&s=83217905c810dee5dcff7989eeb0ec94",
+        "summary": "Former minister Al Carns hits out at ‘scum of the earth’ criminals as Tory peer offers £50,000 reward The Labour MP and veteran Al Carns has said he hopes a £50,000 reward will mea"
+      },
+      {
+        "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+        "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+        "source": "The Guardian",
+        "published": "2026-12-24T10:10:38.000Z",
+        "image": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=140&quality=85&auto=format&fit=max&s=845d25b252622c10bf7e7eb0c184fdc1",
+        "summary": "President proposes extension of 48-hour truces but Russia claims Kyiv has broken the first one with drone and artillery attacks Ukraine-Russia ceasefire – latest updates The Ukrain"
+      },
+      {
+        "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+        "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+        "source": "The Guardian",
+        "published": "2026-12-24T10:02:54.000Z",
+        "image": "https://i.guim.co.uk/img/media/2f166bf071a7bd94bb2fc640c740102b50a4ecbf/437_0_6663_5333/master/6663.jpg?width=140&quality=85&auto=format&fit=max&s=1fc220941ad19f7b4ea9248060d9517a",
+        "summary": "Zelenskyy says 48-hour cessation should be extended to two weeks and ‘it would be even better not to return to war’ Zelenskyy calls for two-week Christmas ceasefire Announcing the "
+      },
+      {
+        "title": "‘Collective independence’: how one UK department store has bucked the trend to thrive",
+        "url": "https://www.theguardian.com/business/2026/dec/24/jarrolds-norwich-department-store-thriving",
+        "source": "The Guardian",
+        "published": "2026-12-24T10:00:02.000Z",
+        "image": "https://i.guim.co.uk/img/media/e2de7a3d286a474ce0f0c8afa29921584cdb5c6b/799_0_6332_5069/master/6332.jpg?width=140&quality=85&auto=format&fit=max&s=4133fbc50e29097e275ebab66098495b",
+        "summary": "Jarrolds of Norwich works with local businesses to boost their profiles and offer unusual products and services The restaurants and coffee shops are buzzing, there’s a crowd in the"
+      },
+      {
+        "title": "Holiday travellers face delays as storms sweep across US",
+        "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-24T09:59:33.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261223__E3AX93A__v1__MidRes__776610148-1798097816.jpg?resize=1200%2C630",
+        "summary": "Severe winter weather is disrupting travel across parts of the United States ahead of the Christmas holiday."
+      },
+      {
+        "title": "Russia summons former UK defence secretary Ben Wallace to military court",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/24/russia-summons-former-uk-defence-secretary-ben-wallace-to-military-court",
+        "source": "The Guardian",
+        "published": "2026-12-24T09:55:17.000Z",
+        "image": "https://i.guim.co.uk/img/media/f4f14aa547902e966e8635984e44ba5c3e34edbb/543_40_1921_1537/master/1921.jpg?width=140&quality=85&auto=format&fit=max&s=cb7cf7794f663c4f98f25d34b0b92485",
+        "summary": "Wallace says charge of ‘assisting terrorism’ is part of ‘rather desperate’ attempt to intimidate political opponents UK politics live – latest updates Former defence secretary, Sir"
+      },
+      {
+        "title": "When does the World Darts Championship start again following the Christmas break? - news.bet365.com",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOclpXbFRWX2RiYTVMZnNSR200em82c0FoS2JVeGlpREt4VlNvLVc4dHhfYjFJak40NjJvNkpnYlFTSHBGdDVKVlRXRFd3SkxmUXRfTFd2Uk5UVENYQzY2cWJsamZVeV9jUUNMR29FbW56dlUwUklNY1ozM0dnbU5Ra051T21YRl9xLWctT05PTVoycmR2RTVjTTlvT0h0VVYyR0x0VWhWdnVBbW9mUkhtUkJSdE9vdU9qcFhzYU5oVFlpV2pEOWNJUXRLUmpIUjBBQVRTSg?oc=5",
+        "source": "news.bet365.com",
+        "published": "2026-12-24T09:39:47.000Z",
         "image": "",
-        "summary": "Breaking: Montage International to acquire Sensei wellness brand Hotel Management"
+        "summary": "When does the World Darts Championship start again following the Christmas break? news.bet365.com"
       },
       {
-        "title": "Venezuelan man shot by ICE in Texas released from federal custody",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/venezuelan-man-shot-by-ice-in-texas-released",
+        "title": "Farage says tax authorities are ‘all over’ him, prompting fresh speculation about HMRC investigation",
+        "url": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
         "source": "The Guardian",
-        "published": "2026-12-24T00:56:48.000Z",
-        "image": "https://i.guim.co.uk/img/media/556cc16532f39b2227bc6730e4df8d0bb95299a4/0_0_716_573/master/716.jpg?width=140&quality=85&auto=format&fit=max&s=a4d81f8decd7c277ad63bf59bdeb922e",
-        "summary": "Shooting of Wilber Rafael Garcés Pérez during September traffic stop became flashpoint in US immigration debate Federal authorities have released a Venezuelan man who was shot by a"
+        "published": "2026-12-24T09:26:38.000Z",
+        "image": "https://i.guim.co.uk/img/media/6546d8fcca76f6d283a52b83329cffda70d4ba7f/903_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=75b9a2d9232831cd9c63063a8ba87893",
+        "summary": "Exclusive: Reform UK leader claims on US podcast that he has been subject to previously unknown inquiries from tax officials Nigel Farage has complained that tax authorities are “a"
       },
       {
-        "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss",
+        "title": "Death toll from Nepal flood disaster rises to 4,568",
+        "url": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-24T00:40:39.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798072758.jpg?resize=1620%2C1080&quality=80",
-        "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general."
+        "published": "2026-12-24T08:57:40.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/AFP__20260831__C6WT7J4__v1__HighRes__NepalDisasterFlood-1788191507.jpg?resize=1920%2C1440",
+        "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods."
       },
       {
-        "title": "Isla Bell’s former accused killer admits hiding Melbourne teen’s remains and lying to police about death",
-        "url": "https://www.theguardian.com/australia-news/2026/dec/24/isla-bell-former-accused-killer-admits-hiding-remains-ntwnfb",
+        "title": "Bodies of three children found in search for missing boat off Tasmania’s east coast",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/24/three-bodies-found-in-search-for-missing-boat-carrying-children-off-tasmanias-east-coast",
         "source": "The Guardian",
-        "published": "2026-12-24T00:40:01.000Z",
-        "image": "https://i.guim.co.uk/img/media/d0765c621bb89bb9c9500386c5c1a53bedec2360/1167_76_1062_849/master/1062.jpg?width=140&quality=85&auto=format&fit=max&s=39b3d0c462e4aaa2041b7f4c27acbe51",
-        "summary": "Marat Ganiev, 55, pleaded guilty to attempting to pervert course of justice after initially telling police 19-year-old had run off from his car in 2024 Get our breaking news email "
+        "published": "2026-12-24T08:50:31.000Z",
+        "image": "https://i.guim.co.uk/img/media/7c9b286ff791e9135066081afc4146cc2ac1b979/0_509_1200_960/master/1200.jpg?width=140&quality=85&auto=format&fit=max&s=9f42bfbb22f6723161aeef48a19aa40f",
+        "summary": "Police say the group of five, including children aged 11, 12 and 14, was checking cray pots when it set out from Bicheno Get our breaking news email , free app or daily news podcas"
       },
       {
-        "title": "US-China trade truce extended by six months",
-        "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-24T00:39:29.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-        "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing."
-      },
-      {
-        "title": "US and China extend trade truce by 6 months, Trump administration says",
-        "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss",
+        "title": "Suicide attack kills several at funeral in Pakistan",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss",
         "source": "Al Jazeera",
-        "published": "2026-12-24T00:30:20.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-23T220223Z_133756511_RC29PNACKYK4_RTRMADP_3_USA-CHINA-1798070894.jpg?resize=1920%2C1440",
-        "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027."
-      },
-      {
-        "title": "Burnham puts homelessness pledge at heart of first Christmas message",
-        "url": "https://www.theguardian.com/society/2026/dec/24/burnham-homelessness-pledge-first-christmas-message",
-        "source": "The Guardian",
-        "published": "2026-12-24T00:01:46.000Z",
-        "image": "https://i.guim.co.uk/img/media/ef16d1afec48a6b4f1d3aeeab40207a4bbb1bae7/17_0_4163_3333/master/4163.jpg?width=140&quality=85&auto=format&fit=max&s=ec83660fd53fa0d625fe6ba0743e46c2",
-        "summary": "Prime minister reiterates promise to offer every rough sleeper in England a route off the streets by 25 December Andy Burnham has reiterated his promise to offer every rough sleepe"
-      },
-      {
-        "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-        "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-24T00:01:20.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T045954Z_1326400545_RC2QCPAKBZHR_RTRMADP_3_MALAYSIA-POLITICS-1798065493_a26479-1798070331.jpg?resize=1200%2C630&quality=80",
-        "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028."
-      },
-      {
-        "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-        "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-24T00:00:00.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2N64BU__v2__HighRes__TopshotIranUsIsraelWarDailyLife-1798063282.jpg?resize=1920%2C1440",
-        "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz."
-      },
-      {
-        "title": "Three people killed after warehouse under construction in Texas collapses",
-        "url": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
-        "source": "The Guardian",
-        "published": "2026-12-23T23:56:22.000Z",
-        "image": "https://i.guim.co.uk/img/media/9706172d2cf5a4c81c9c1da26675a72c7ad69e40/139_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=53608727e0bc8c251203b37106a5e0e0",
-        "summary": "Collapse happened near Laredo, on the border with Mexico, and three additional people were injured A warehouse under construction in Texas collapsed on Wednesday, killing three peo"
-      },
-      {
-        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-23T23:54:02.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
-        "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity."
+        "published": "2026-12-24T08:46:50.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-PAK-2412-1798101963.png?resize=1920%2C1080&quality=80",
+        "summary": "At least 12 people have been killed in a suicide attack during a funeral ceremony near Peshawar, Pakistan."
       }
     ],
     "ai": [
+      {
+        "title": "AI is giving people an extreme case of future shock",
+        "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+        "source": "MIT Tech Review",
+        "published": "2026-12-24T10:00:00.000Z",
+        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/books.doctorow.jpg?w=840",
+        "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some qu"
+      },
+      {
+        "title": "2026 from inside the newsroom with editor-in-chief Katharine Viner",
+        "url": "https://www.theguardian.com/news/video/2026/dec/24/2026-from-inside-the-newsroom-with-editor-in-chief-katharine-viner",
+        "source": "The Guardian",
+        "published": "2026-12-24T09:00:03.000Z",
+        "image": "https://i.guim.co.uk/img/media/611c8cd46bfae0402cc608912fc7f4d118810f7d/285_0_1350_1080/master/1350.jpg?width=140&quality=85&auto=format&fit=max&s=a1081586697a9a188912f43697b7384a",
+        "summary": "From the dramatic US attacks on Venezuela and Iran to the conviction of Russell Brand and the aggressive rise of AI – the past 12 months have seen a dizzying array of shocking news"
+      },
+      {
+        "title": "How AI ‘bad bots’ are threatening public access to UK cultural archives",
+        "url": "https://www.theguardian.com/technology/2026/dec/24/ai-bots-threaten-public-access-archives",
+        "source": "The Guardian",
+        "published": "2026-12-24T07:00:54.000Z",
+        "image": "https://i.guim.co.uk/img/media/90bdde81ed7ac8c56c50e084e6cbc140428952a3/355_0_3014_2411/master/3014.jpg?width=140&quality=85&auto=format&fit=max&s=39264ffc3c406d9cf0426baf1247b304",
+        "summary": "Museums, libraries and archives face website outages and rising costs as data harvesters trawl collections When the Oxford University Research Archive website went down in 2022, al"
+      },
+      {
+        "title": "How the Guardian reported 2026 – podcast",
+        "url": "https://www.theguardian.com/news/audio/2026/dec/24/how-the-guardian-reported-2026-podcast",
+        "source": "The Guardian",
+        "published": "2026-12-24T03:00:49.000Z",
+        "image": "https://i.guim.co.uk/img/media/8e2c9d846b7073806fee3302ceac4c7054ee33d4/65_0_3502_2800/master/3502.jpg?width=140&quality=85&auto=format&fit=max&s=b01e6bcb56cfce3f29124d944befa08b",
+        "summary": "Editor-in-chief Katharine Viner looks back on the year, from AI to Trump to Burnham, and how the Guardian covered it “I absolutely feel more hopeful at the end of the year than I d"
+      },
       {
         "title": "What is Yotpo and what was accessed? - video",
         "url": "https://www.theguardian.com/global/video/2026/dec/24/what-is-yotpo-and-what-was-accessed-video",
@@ -123,7 +155,7 @@
         "source": "The Guardian",
         "published": "2026-12-23T17:56:11.000Z",
         "image": "https://i.guim.co.uk/img/media/212ef2baae286d5503cf34ae8af41497b27a0b6c/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=9d656633b5050fe1e8f99495f4bead18",
-        "summary": "Continue reading..."
+        "summary": "Discover and buy more of Ben’s cartoons here Order your own print of this cartoon from the Guardian Print Shop Ben’s latest book, Drawn to the Chaos, is available to order now Cont"
       },
       {
         "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
@@ -140,38 +172,6 @@
         "published": "2026-12-23T17:00:00.000Z",
         "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/AP22270725694999.jpg?resize=1200,600",
         "summary": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, M"
-      },
-      {
-        "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-        "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-        "source": "MIT Tech Review",
-        "published": "2026-12-23T17:00:00.000Z",
-        "image": "https://wp.technologyreview.com/wp-content/uploads/2026/12/IMG_8306.jpg?w=840",
-        "summary": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the "
-      },
-      {
-        "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-        "source": "The Verge",
-        "published": "2026-12-23T16:07:21.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of rep"
-      },
-      {
-        "title": "Claude is refusing to do a ton of math now",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-        "source": "The Verge",
-        "published": "2026-12-23T15:13:22.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, "
-      },
-      {
-        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
-        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
-        "source": "The Guardian",
-        "published": "2026-12-23T14:38:20.000Z",
-        "image": "https://i.guim.co.uk/img/media/3ca734e5d143bb0c4599902e2b2d287c7ebcbc67/667_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=09e90ae115a18112621a3b37e7185527",
-        "summary": "‘Supply shock’ follows US export crackdown after Nvidia boss Jensen Huang admitted to affair with alleged Chinese spy Cancelled orders for computer chips made by Nvidia have led to"
       }
     ],
     "fashion": [
@@ -179,76 +179,132 @@
         "title": "Masu Fall 2027 Menswear",
         "url": "https://www.vogue.com/fashion-shows/fall-2027-menswear/masu",
         "source": "Vogue",
-        "published": "2026-12-24T01:27:33.000Z",
+        "published": "2026-12-24T10:21:46.000Z",
         "image": "https://assets.vogue.com/photos/6b2b95722526cb8c9c73915f/master/pass/00001-masu-fall-2027-menswear-credit-brand.jpg",
         "summary": ""
       },
       {
-        "title": "The Results Are In: These Were 2026’s Top-Shopped Handbags",
-        "url": "https://www.vogue.com/top-shopped-handbags-2026",
+        "title": "The Major Astrological Events Coming in 2027—and What They Mean for Your Star Sign",
+        "url": "https://www.vogue.com/article/major-astrological-events-of-2027-every-star-sign",
         "source": "Vogue",
-        "published": "2026-12-23T22:14:04.000Z",
-        "image": "https://assets.vogue.com/photos/6b2c4731cb8879c636687863/master/pass/v3.jpg",
-        "summary": "From emerging contemporary label to luxury classics, these are the top-shopped, top-clicked, and most-wanted handbags of 2026."
+        "published": "2026-12-24T10:17:38.000Z",
+        "image": "https://assets.vogue.com/photos/5beefa3bd7bb602d5f30e462/master/pass/00-story-astrology.jpg",
+        "summary": "Five eclipses, three Mercury retrogrades, and Jupiter’s move into Virgo promise a gentler, more grounded 2027. Read your horoscope here."
       },
       {
-        "title": "Tom Ford Gucci, CBK Mania, and Archive Fatigue: The Year in Vintage",
-        "url": "https://www.vogue.com/article/a-year-in-vintage-2026",
+        "title": "All of Princess Diana’s Best Christmas Day Looks",
+        "url": "https://www.vogue.com/slideshow/princess-diana-christmas-day-looks",
         "source": "Vogue",
-        "published": "2026-12-23T22:13:59.000Z",
-        "image": "https://assets.vogue.com/photos/6b23f55feccccfc051b0e4b3/master/pass/GettyImages-2305734807.jpg",
-        "summary": "As our obsession with fashion’s past reached fever pitch in 2026, Vogue speaks to celebrity stylists, vintage dealers, and industry experts about the pleasures and pitfalls of the "
+        "published": "2026-12-24T10:01:37.000Z",
+        "image": "https://assets.vogue.com/photos/6765c0cfe43a4cf55d9b0d91/master/pass/EC-VOGUK-121124-DIANA.jpg",
+        "summary": "Princess Diana famously didn’t enjoy spending Christmas with the royals, yet always turned up impeccably dressed. Revisit Princess Diana’s best Christmas Day outfits to date."
       },
       {
-        "title": "Emmy Rossum Gives the Classic Gray Power Suit a More Sculpted Shape in Aflalo in New York",
-        "url": "https://wwd.com/pop-culture/celebrity-news/emmy-rossum-aflalo-gray-power-suit-tailoring-1239511688/",
+        "title": "Mariah Carey’s Christmas Style Includes Gucci Stiletto Boots and Heels With More Than 10,000 Crystals",
+        "url": "https://wwd.com/footwear-news/shoe-trends/mariah-carey-christmas-holiday-shoe-style-1239509829/",
         "source": "WWD",
-        "published": "2026-12-23T22:03:31.000Z",
+        "published": "2026-12-24T10:00:00.000Z",
         "image": "",
-        "summary": "Elizabeth Debicki previously stepped out in a nearly identical suit from Yael Aflalo's namesake label in October."
+        "summary": "The \"Queen of Christmas\" brings her high-glamour approach to holiday dress on and offstage in Gucci, Giuseppe Zanotti and more."
       },
       {
-        "title": "Zazie Beetz’s Maternity Shoe Rotation Gets a Sheer Update With Andrea Wazen’s Bow-Trimmed Mules",
-        "url": "https://wwd.com/footwear-news/shoe-trends/zazie-beetz-andrea-wazen-mules-maternity-style-1239511664/",
-        "source": "WWD",
-        "published": "2026-12-23T21:32:09.000Z",
-        "image": "",
-        "summary": "The actress has also favored ruby red Herbert Levine mules and lacy Christian Louboutin boots during her pregnancy."
-      },
-      {
-        "title": "Arnault Family Proposes Tender Offer for Shares of Christian Dior",
-        "url": "https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/",
-        "source": "WWD",
-        "published": "2026-12-23T21:16:12.000Z",
-        "image": "",
-        "summary": "The move is part of the possible simplification of the family’s group structures."
-      },
-      {
-        "title": "The Cable-Knit Sweater: A Polo Ralph Lauren Gift That Always Gets It Right",
-        "url": "https://www.harpersbazaar.com/fashion/a74726846/the-cable-knit-sweater-a-polo-ralph-lauren-gift-that-always-gets-it-right/",
-        "source": "Harper's Bazaar",
-        "published": "2026-12-23T21:00:00.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/1615204d-0d67-4627-b01b-a80fb1243cf3.jpg",
-        "summary": "Some things never go out of style. This is one of them."
-      },
-      {
-        "title": "What Exactly Is Mold-Free Coffee? 3 Experts Break It Down",
-        "url": "https://www.vogue.com/article/mold-free-coffee",
+        "title": "‘Emily in Paris’’s Costume Designer on the Show’s Grand Finale",
+        "url": "https://www.vogue.com/article/emily-in-paris-season-six-costumes",
         "source": "Vogue",
-        "published": "2026-12-23T21:00:00.000Z",
-        "image": "https://assets.vogue.com/photos/6b25b28526dfda528362fe25/master/pass/2236039038",
-        "summary": "Yes, your daily coffee probably contains mold in the form of mycotoxins. Vogue tapped three experts to break down whether drinking your daily coffee is bad for you, what mold-free "
+        "published": "2026-12-24T06:46:21.000Z",
+        "image": "https://assets.vogue.com/photos/6b2cbf325839e3fe6f2bc028/master/pass/EIP_Unit_01233RC%20(2).jpg",
+        "summary": "“Emily in Paris” costume designer Marylin Fitoussi talks us through the fashion of the final season, from Emily’s unexpected final look to her all-time favorite “Emily in Paris” ou"
       },
       {
-        "title": "13 Last-Minute New Year’s Eve Looks That Will Deliver Before the Ball Drop",
-        "url": "https://wwd.com/shop/shop-fashion/best-last-minute-new-years-eve-outfit-ideas-2026-buy-online-1239510671/",
+        "title": "Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut",
+        "url": "https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811/",
         "source": "WWD",
-        "published": "2026-12-23T20:53:59.000Z",
+        "published": "2026-12-24T06:01:00.000Z",
         "image": "",
-        "summary": "Sequins, fringe, and sky-high heels, oh my! These party-ready looks are guaranteed to arrive before 2027."
+        "summary": "The Rome-based designer and architect, who is known for making couture furniture and lighting with the same artisans that maintain the masterpieces of Vatican City, talks to WWD ab"
+      },
+      {
+        "title": "Celebrity Makeup Artist Hung Vanngo’s Best Red Carpet Beauty Looks Throughout the Years",
+        "url": "https://wwd.com/pop-culture/celebrity-news/best-red-carpet-beauty-hung-vanngo-makeup-artist-1239511156/",
+        "source": "WWD",
+        "published": "2026-12-24T05:01:00.000Z",
+        "image": "",
+        "summary": "Named the Red Carpet Makeup Artist of the Year at WWD’s upcoming Style Awards, Vanngo has prepped A-listers from Anne Hathaway to Selena Gomez and beyond."
+      },
+      {
+        "title": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
+        "url": "https://wwd.com/beauty-industry-news/skin-care/saltyface-enters-ulta-beauty-nationwide-1239502880/",
+        "source": "WWD",
+        "published": "2026-12-24T05:01:00.000Z",
+        "image": "",
+        "summary": "Vancouver-based self-tanning brand Saltyface is set to launch its bestselling Face Set at all Ulta Beauty locations and online Saturday, with the broader collection debuting Feb. 2"
+      },
+      {
+        "title": "Where to Shop Last-Minute Christmas Gift Cards From Our Favorite Shoe Brands",
+        "url": "https://wwd.com/shop/shop-shoes/digital-gift-cards-shoes-shop-last-minute-presents-online-1239508550/",
+        "source": "WWD",
+        "published": "2026-12-24T02:08:01.000Z",
+        "image": "",
+        "summary": "For those who have taken holiday procrastination to new heights, these digital gift cards can arrive as late as Christmas morning and accommodate budgets big and small."
       }
     ],
     "markets": [
+      {
+        "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
+        "url": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-24T10:01:00.000Z",
+        "image": "https://images.mktw.net/im-56373269",
+        "summary": "NHL star Artemi Panarin has scored 13 goals this season, but he’s also making impressive moves off the ice, selling his Greenwich, Conn. home for $6.8 million."
+      },
+      {
+        "title": "Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
+        "url": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-24T09:59:00.000Z",
+        "image": "https://images.mktw.net/im-50044673",
+        "summary": "Kourtney Kardashian is gearing up to sell her vitamin and supplement brand, Lemme, in a deal reportedly worth $1 billion."
+      },
+      {
+        "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+        "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-24T08:03:00.000Z",
+        "image": "https://images.mktw.net/im-19985744",
+        "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports."
+      },
+      {
+        "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+        "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+        "source": "CNBC World",
+        "published": "2026-12-24T06:41:17.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108577123-1798084865868-gettyimages-2308778318-ksl26089664.jpeg?v=1798085035&w=1920&h=1080",
+        "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture."
+      },
+      {
+        "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+        "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+        "source": "CNBC World",
+        "published": "2026-12-24T06:07:43.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108569288-1797007951931-gettyimages-2241812214-rosebankdemo18-10-25-8.jpeg?v=1797008082&w=1920&h=1080",
+        "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change."
+      },
+      {
+        "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+        "url": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+        "source": "CNBC World",
+        "published": "2026-12-24T06:00:02.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108572832-1797497898888-gettyimages-2303578991-dsc_3938.jpeg?v=1797497941&w=1920&h=1080",
+        "summary": "AI helped attackers move faster in 2026. Cybersecurity experts warn of a tougher test in 2027."
+      },
+      {
+        "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+        "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-24T02:52:00.000Z",
+        "image": "https://images.mktw.net/im-79369983",
+        "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”"
+      },
       {
         "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
         "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
@@ -264,62 +320,6 @@
         "published": "2026-12-24T00:45:00.000Z",
         "image": "https://images.mktw.net/im-81259084",
         "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”"
-      },
-      {
-        "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-        "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-        "source": "CNBC World",
-        "published": "2026-12-24T00:40:47.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/107326322-1698772881165-IMG_8209.jpg?v=1698773377&w=1920&h=1080",
-        "summary": "Bitmine is down about 51% this year, while ether is down 48%."
-      },
-      {
-        "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-        "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
-        "source": "CNBC World",
-        "published": "2026-12-23T23:58:09.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108576569-1797984878018-gettyimages-1808156686-Faisalapp1.jpeg?v=1797984894&w=1920&h=1080",
-        "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data."
-      },
-      {
-        "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-        "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-        "source": "CNBC World",
-        "published": "2026-12-23T22:19:53.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108577054-1798063525859-gettyimages-2310650600-AFP_E3C343E.jpeg?v=1798063662&w=1920&h=1080",
-        "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients."
-      },
-      {
-        "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-        "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-23T22:13:00.000Z",
-        "image": "https://images.mktw.net/im-06786767",
-        "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental N"
-      },
-      {
-        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-        "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-        "source": "CNBC World",
-        "published": "2026-12-23T22:12:49.000Z",
-        "image": "https://image.cnbcfm.com/api/v1/image/108577044-1798064069460-108577044-1798062758728-gettyimages-2295806857-AFP_C8UX3MD.jpeg?v=1798064085&w=1920&h=1080",
-        "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls."
-      },
-      {
-        "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-        "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-23T22:03:00.000Z",
-        "image": "https://images.mktw.net/im-19985744",
-        "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports."
-      },
-      {
-        "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-        "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-23T22:00:00.000Z",
-        "image": "https://images.mktw.net/im-73075737",
-        "summary": "“He’s promised to pay me back in full by the end of March.”"
       }
     ]
   }
