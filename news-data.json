@@ -1,106 +1,154 @@
 {
-  "generatedAt": "2026-12-29T17:15:51.828Z",
+  "generatedAt": "2026-12-29T23:38:13.818Z",
   "total": 39,
   "buckets": {
     "breaking": [
       {
-        "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+        "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
+        "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-29T23:24:49.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2308164923-1796659786.jpg?resize=1920%2C1440",
+        "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water."
+      },
+      {
+        "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+        "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+        "source": "The Guardian",
+        "published": "2026-12-29T23:24:09.000Z",
+        "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&quality=85&auto=format&fit=max&s=a1d74d8504a8afdb96b09594585d114f",
+        "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security counc"
+      },
+      {
+        "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-29T23:12:08.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798585843.jpg?resize=1920%2C1080&quality=80",
+        "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem."
+      },
+      {
+        "title": "Driver dies after car erupts in flames on Sydney Habour Bridge",
+        "url": "https://www.theguardian.com/australia-news/2026/dec/30/driver-dead-car-fire-flames-sydney-habour-bridge-closed-police",
+        "source": "The Guardian",
+        "published": "2026-12-29T23:05:41.000Z",
+        "image": "https://i.guim.co.uk/img/media/871893031e203e26997258c88041a4b46ad806ed/693_0_5983_4787/master/5983.jpg?width=140&quality=85&auto=format&fit=max&s=9fb82ec28870e464d6185fa041b46250",
+        "summary": "NSW police investigating after sole occupant found ‘deceased inside’ vehicle on Wednesday morning with traffic being diverted Get our breaking news email , free app or daily news p"
+      },
+      {
+        "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+        "source": "The Guardian",
+        "published": "2026-12-29T22:34:50.000Z",
+        "image": "https://i.guim.co.uk/img/media/3d9b3b4800f0ba05aba1a7c8078b3b4f83558bad/297_0_1406_1125/master/1406.jpg?width=140&quality=85&auto=format&fit=max&s=5f378b0781f97b2bb8364d6ce57ec181",
+        "summary": "Fallen trees cause deaths in storm-hit Virginia and New York, as California braces for ‘significant’ flooding States along both coasts of the US are dealing with more severe weathe"
+      },
+      {
+        "title": "What Rob Cross said about Beau Greaves after ending record-breaking World Darts Championship run - The Independent",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTGQxQmZRcVZtYnM3VHNOcnhUSEtxbUJxTi12MkJyX1R5MVVmcmx0Zk5rZVZTQkIzdDNEV2l5SUhQeU9tXzZBS2s0VWg3Y1VZcXF5MjN1YXY3a0EyWWdVeU5QM0hXdVpmVGhkR2MwWVdaRkpzcFl6dFE2ZlM0bGFiTDNKdGYyV1RHeWtCT2diS24?oc=5",
+        "source": "The Independent",
+        "published": "2026-12-29T22:20:00.000Z",
+        "image": "",
+        "summary": "What Rob Cross said about Beau Greaves after ending record-breaking World Darts Championship run The Independent"
+      },
+      {
+        "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+        "source": "The Guardian",
+        "published": "2026-12-29T22:09:49.000Z",
+        "image": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce050b9f091c1635e4e24cc111ee",
+        "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been "
+      },
+      {
+        "title": "Impressive Rob Cross ends Beau Greaves’ record-breaking World Championship run - Shropshire Star",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQM215NW1YTFRhVlU0ME12YVF5ZlcwaWJwMlBTeXRqZWtjR2hoU3JWaXRLSHduYzJPQmRhWEh4d0d0aktMMjltNGQtRjZPR0E3YkVMbUVLUmI2TDNSSDZHdS11clpiM0N1dDFGTnV4cmw4TFF1YjhubGkxUndYRmxoRlNzZjVfZFZ1NC1kUjBRS096dUZBOE9QUjNpSVZwN1NiQjdGSDhxVTMzMFpBSno0ZW0wZVpya1NEUGhEeHNSWkdFTnFK?oc=5",
+        "source": "Shropshire Star",
+        "published": "2026-12-29T22:07:00.000Z",
+        "image": "",
+        "summary": "Impressive Rob Cross ends Beau Greaves’ record-breaking World Championship run Shropshire Star"
+      },
+      {
+        "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
         "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
         "source": "BBC News",
-        "published": "2026-12-29T17:09:57.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
+        "published": "2026-12-29T22:06:58.000Z",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
         "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather."
       },
       {
-        "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-        "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+        "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
         "source": "The Guardian",
-        "published": "2026-12-29T17:00:03.000Z",
-        "image": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=7c8d66cb4de3a630aa9da826401efa7f",
-        "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hi"
+        "published": "2026-12-29T21:59:52.000Z",
+        "image": "https://i.guim.co.uk/img/media/ed8a0d9daef6517e50fe6da388de7a74c021f57e/578_0_3993_3194/master/3993.jpg?width=140&quality=85&auto=format&fit=max&s=f537411eec50c166b794e423a1e60329",
+        "summary": "President rebuked over service giving firms access to market-moving information sooner than general public Donald Trump is likely violating the constitution by letting Wall Street "
       },
       {
-        "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
-        "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+        "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+        "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+        "source": "Al Jazeera",
+        "published": "2026-12-29T21:44:57.000Z",
+        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b33d4fea986-1798558974.jpg?resize=1920%2C1440",
+        "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy."
+      },
+      {
+        "title": "US isolated as UN security council members condemn attack on Cuba",
+        "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
         "source": "The Guardian",
-        "published": "2026-12-29T16:59:41.000Z",
-        "image": "https://i.guim.co.uk/img/media/b86cf5e8fefa7e59ccead46dea02cc56c32aa3b0/1205_0_6025_4820/master/6025.jpg?width=140&quality=85&auto=format&fit=max&s=fee59a41b1bc6d4ae22091e9b3762ecb",
-        "summary": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program The Trump administration is asking the supreme court for permissio"
-      },
-      {
-        "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
-        "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-        "source": "The Guardian",
-        "published": "2026-12-29T16:58:14.000Z",
-        "image": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=140&quality=85&auto=format&fit=max&s=3e75ba2b629aae60e6b1509fa2a96fce",
-        "summary": "About 85 people have been killed in airstrikes, bombardments and shootings since Gadi Eisenkot took power More than 75,000 Palestinians have been killed in Gaza since 2023, with ab"
-      },
-      {
-        "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
-        "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-        "source": "The Guardian",
-        "published": "2026-12-29T16:53:44.000Z",
-        "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&quality=85&auto=format&fit=max&s=054229a673cf148a2f04729b59214a0b",
-        "summary": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Explainer: what next for Cuba"
-      },
-      {
-        "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-        "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-29T16:47:17.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261229__E3K98PK__v1__HighRes__UsCubaPoliticsConflictProtest-1798523237.jpg?resize=1920%2C1440",
-        "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba."
-      },
-      {
-        "title": "Russian attack on Ukraine kills three people",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-29T16:44:59.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798562665.jpg?resize=1920%2C1080&quality=80",
-        "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning."
-      },
-      {
-        "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-        "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "published": "2026-12-29T16:44:33.000Z",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
-        "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology."
-      },
-      {
-        "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-29T16:39:01.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798562330.jpg?resize=1920%2C1080&quality=80",
-        "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza."
-      },
-      {
-        "title": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes - The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOThpWGRHVlpIZlJDRzQxU2dZaTlvcEl1WGlsZi1KOGlWeW0wQ0xGTkVWbmxGdE1LZnJRZWZ6U1J2ZEtUc1M5a2FsbXFmTjNscTBXekZtZlBqRWp6ZU1QTmVjLWJ0eDdpeHZIU2N4RUNhcURZa0RvMTRqZWNEZVctWS1Dbw?oc=5",
-        "source": "The New York Times",
-        "published": "2026-12-29T16:36:26.000Z",
-        "image": "",
-        "summary": "Live Updates: Trump Says Cuba Poses ‘Direct’ Threat to U.S. as He Seeks to Justify Strikes The New York Times"
-      },
-      {
-        "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
-        "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
-        "source": "Al Jazeera",
-        "published": "2026-12-29T16:15:34.000Z",
-        "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/AP26166348007107-1782765981.jpg?resize=1200%2C675",
-        "summary": "Analysts say PM Dbeibah and eastern military chief Saddam Haftar are acting to strengthen their own power."
-      },
-      {
-        "title": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint - KSBW",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVEZQc1VwaHBHcGNWaVJQSThIUkVPdERHeml1VnpSODQ1cFJoMTF6MDNBbkhpTGM3b2Fkc3lYTVM1WlA4dS1KcmdFWmRTSnJQRWpxOFcydGkwd3RMYnNkLXJWaWhhbmFYT0kzenZpNFZxdUN6eXhMc0tIeEtFbjZLdkVJU1dENGJrcUE?oc=5",
-        "source": "KSBW",
-        "published": "2026-12-29T16:10:00.000Z",
-        "image": "",
-        "summary": "Top UN body debates US strike on Cuba as world leaders condemn it and call for restraint KSBW"
+        "published": "2026-12-29T21:44:29.000Z",
+        "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=eb557a00144c20ed8ec1886c79a8361b",
+        "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically "
       }
     ],
     "ai": [
+      {
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "source": "The Verge",
+        "published": "2026-12-29T22:44:41.000Z",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun "
+      },
+      {
+        "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+        "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+        "source": "The Guardian",
+        "published": "2026-12-29T22:09:49.000Z",
+        "image": "https://i.guim.co.uk/img/media/ff19ecc64529708c89d8626584ccb47a0328fefc/0_0_3000_2401/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=edbfce050b9f091c1635e4e24cc111ee",
+        "summary": "Kailum Graves, who won at least eight awards in 2026, has denied using generative AI, but some of the prize-givers now say they have serious concerns An Australian writer has been "
+      },
+      {
+        "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+        "source": "The Guardian",
+        "published": "2026-12-29T21:57:03.000Z",
+        "image": "https://i.guim.co.uk/img/media/5a0726c71af19332d1a3095553ff3acc6e341a62/1043_0_5270_4216/master/5270.jpg?width=140&quality=85&auto=format&fit=max&s=2b419687828b47c2c71fe56585a333c1",
+        "summary": "Independent researchers discovered Umber Finch tool was quietly collecting information from some Claude accounts Anthropic turned off a fraud-prevention test from its Claude Deskto"
+      },
+      {
+        "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+        "source": "The Guardian",
+        "published": "2026-12-29T18:11:47.000Z",
+        "image": "https://i.guim.co.uk/img/media/dc78004d494fd54b683c1575f0828645d8e13701/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=0aeacc1d1898229d41c3c1c741ebbb1d",
+        "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks Five of the world’s most prominent technology executives, including Elo"
+      },
+      {
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+        "source": "The Guardian",
+        "published": "2026-12-29T17:50:11.000Z",
+        "image": "https://i.guim.co.uk/img/media/82c6f54c2122e4ef8aa03af395d78ddc07bbd4dc/180_0_6830_5464/master/6830.jpg?width=140&quality=85&auto=format&fit=max&s=012de430d1c548f5dff90b3e565348e7",
+        "summary": "Gemini 4 Hydrogen and 4 Carbon targeted in hack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind two of its "
+      },
+      {
+        "title": "Beyond the UK, 1975 was also a landmark year | Brief letters",
+        "url": "https://www.theguardian.com/us-news/2026/dec/29/in-the-wider-world-beyond-the-uk-1975-was-also-a-landmark-year",
+        "source": "The Guardian",
+        "published": "2026-12-29T17:23:37.000Z",
+        "image": "https://i.guim.co.uk/img/media/84d41f7fe2b2bdd843164a2792c9636ea82886f4/896_0_6404_5123/master/6404.jpg?width=140&quality=85&auto=format&fit=max&s=008d8e14c651544166da2850d1151fad",
+        "summary": "Making history | Manual labour | On occasion | With relish | Annual downers Helen McCarthy is right to highlight 1975 as a watershed year ( The best year, 23 December ), but wrong "
+      },
       {
         "title": "New AI tool spots heart inflammation years before it can cause heart attack",
         "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
@@ -118,60 +166,12 @@
         "summary": "Expect Congress to try to rein in America’s tech barons, more companies to adopt AI, and OpenAI to go public This was originally published in TechScape, a newsletter about how tech"
       },
       {
-        "title": "Google says hackers stole code linked to Gemini AI models over Christmas",
-        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
-        "source": "The Guardian",
-        "published": "2026-12-29T16:12:23.000Z",
-        "image": "https://i.guim.co.uk/img/media/62d2067f3b73d2faa6ae4e2941364d1e5d9fbb89/766_0_5001_4002/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=57ac0498c8276ac8af5f1b40742b6a21",
-        "summary": "Gemini models 4 Hydrogen and 4 Carbon suffered cyber-attack involving ‘employee credential’, Alphabet-owned company says Google has said hackers have obtained copies of code behind"
-      },
-      {
         "title": "Black Box: The Chatbots | 14 Days | Episode 2",
         "url": "https://www.theguardian.com/technology/video/2026/dec/29/black-box-the-chatbots-14-days-episode-2",
         "source": "The Guardian",
         "published": "2026-12-29T14:00:53.000Z",
         "image": "https://i.guim.co.uk/img/media/4c85abb174c68555842108292cbc66659566b096/0_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=8c777dcdee5af042b8e94b6af4b02a9f",
         "summary": "Virginia man Jon Ganz was rebuilding his life after spending more than two decades in prison for a horrific crime. Last year, he got a prompt on his phone that his wife, Rachel, be"
-      },
-      {
-        "title": "PlayStation has been training AI on your personal data for months",
-        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-        "source": "The Verge",
-        "published": "2026-12-29T13:57:14.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change onl"
-      },
-      {
-        "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
-        "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
-        "source": "The Guardian",
-        "published": "2026-12-29T13:00:54.000Z",
-        "image": "https://i.guim.co.uk/img/media/7ee09812e595f1ac5433d011bacb8ece6bd51b3f/171_0_2358_1887/master/2358.jpg?width=140&quality=85&auto=format&fit=max&s=e39a524d19995414936472219774247c",
-        "summary": "Experts say barrage of AI videos on social media falsely portray Cubans celebrating attack or exaggerate US strikes Misinformation quickly circulated online in the hours after the "
-      },
-      {
-        "title": "Claude’s office suite is a logical step toward workplace slopification",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-        "source": "The Verge",
-        "published": "2026-12-29T13:00:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable do"
-      },
-      {
-        "title": "A guide to Congress’ big plans for Big Tech",
-        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-        "source": "The Verge",
-        "published": "2026-12-29T13:00:00.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was "
-      },
-      {
-        "title": "Anthropic removes Claude feature that silently scanned your devices",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-        "source": "The Verge",
-        "published": "2026-12-29T11:11:29.000Z",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-        "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the "
       }
     ],
     "fashion": [
@@ -179,7 +179,7 @@
         "title": "Ralph Lauren Fall 1995 Ready-to-Wear",
         "url": "https://www.vogue.com/fashion-shows/fall-1995-ready-to-wear/ralph-lauren",
         "source": "Vogue",
-        "published": "2026-12-29T17:15:23.000Z",
+        "published": "2026-12-29T23:32:44.000Z",
         "image": "https://assets.vogue.com/photos/6b2414fb96e54e1d8d4240bb/master/pass/00001-ralph-lauren-fall-1995-ready-to-wear-CN10074434-ingrid-seynhaeve.jpg",
         "summary": ""
       },
@@ -187,139 +187,139 @@
         "title": "Gucci Fall 1997 Ready-to-Wear",
         "url": "https://www.vogue.com/fashion-shows/fall-1997-ready-to-wear/gucci",
         "source": "Vogue",
-        "published": "2026-12-29T17:15:23.000Z",
+        "published": "2026-12-29T23:32:44.000Z",
         "image": "https://assets.vogue.com/photos/6b21206fbc8a25e0ff1f1c5e/master/pass/00001-gucci-fall-1997-ready-to-wear-CN10074827-stella-tennant.jpg",
         "summary": ""
       },
       {
-        "title": "First Look: Michael Jordan’s Most Popular Air Jordan Is Getting a New 2000s-Inspired Style Soon",
-        "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-4-retro-og-musik-ja8136-200-1239514794/",
+        "title": "Pharrell Williams’ Billionaire Boys Club to Close Its Two U.S. Standalone Flagships in January",
+        "url": "https://wwd.com/footwear-news/shoe-industry-news/pharrell-williams-billionaire-boys-club-store-closures-1239514726/",
         "source": "WWD",
-        "published": "2026-12-29T17:05:06.000Z",
+        "published": "2026-12-29T20:48:28.000Z",
         "image": "",
-        "summary": "The Air Jordan 4 Retro OG Musik will be released at retail in January."
+        "summary": "The streetwear brand will close its Miami store on Jan. 3 and its NYC door on Jan. 10."
       },
       {
-        "title": "The New Generation of Pop Girls Take Over the Movies",
-        "url": "https://www.harpersbazaar.com/culture/art-books-music/a74731320/pop-girls-movies-2026-soundtracks-scores/",
+        "title": "Rita Ora Gleams in Glossy Winter Ensemble at Dick Clark’s New Year’s Rockin’ Eve Press Conference",
+        "url": "https://wwd.com/pop-culture/celebrity-news/rita-ora-glossy-winter-ensemble-times-square-nye-press-1239515408/",
+        "source": "WWD",
+        "published": "2026-12-29T20:35:03.000Z",
+        "image": "",
+        "summary": "Ora appeared in a vibrant red Kulakovsky coat and sleek black boots."
+      },
+      {
+        "title": "The 11 Best Activewear Brands of 2026",
+        "url": "https://wwd.com/shop/shop-fashion/best-activewear-brands-to-shop-online-this-year-1238989501/",
+        "source": "WWD",
+        "published": "2026-12-29T20:27:31.000Z",
+        "image": "",
+        "summary": "These sartorial winners have mastered the balance between performance and lifestyle. Here's what to snag from their online shelves."
+      },
+      {
+        "title": "The Shoe Styles Inde Navarrette Wore As She Became an Overnight Sensation After ‘Obsession’",
+        "url": "https://wwd.com/footwear-news/shoe-trends/inde-navarrette-obsession-golden-globes-shoe-styles-1239515270/",
+        "source": "WWD",
+        "published": "2026-12-29T19:30:44.000Z",
+        "image": "",
+        "summary": "See the first-ever Golden Globe nominee's shoe evolution."
+      },
+      {
+        "title": "Kylie Jenner Is an ’80s Babe in Shoulder Pads and Chainmail for Timothée Chalamet’s 31st Birthday Celebration",
+        "url": "https://www.harpersbazaar.com/celebrity/latest/a74810565/kylie-jenner-shoulder-pads-chainmail-top-timothee-chalamet-31st-birthday-party-photos/",
         "source": "Harper's Bazaar",
-        "published": "2026-12-29T17:01:35.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/3e8bbae2-5181-4efb-b05c-b327237edf6a.jpg",
-        "summary": "From Charli XCX’s Wuthering Heights soundtrack to Ethel Cain’s vocals in Werwulf , the pop girls made their presence known in the music of 2026 movies"
+        "published": "2026-12-29T19:21:00.000Z",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/99b22d0f-59cf-4ae9-9624-ccd36eb18a10.jpg",
+        "summary": "And she accessorized with the tiniest Hermès Kelly"
       },
       {
-        "title": "7 Ways to Style Your Hiking Boots This Winter",
-        "url": "https://www.harpersbazaar.com/fashion/trends/a74718044/how-to-style-hiking-boots-winter-outfits/",
-        "source": "Harper's Bazaar",
-        "published": "2026-12-29T16:52:15.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/609fb358-cbea-4a1e-92e0-cfbcff28d907.jpg",
-        "summary": "The pragmatic footwear gets a fashion touch"
-      },
-      {
-        "title": "How Meghan Markle’s Return to the United Kingdom Sparked a Style Update",
-        "url": "https://wwd.com/pop-culture/celebrity-news/meghan-markle-united-kingdom-return-style-1239514580/",
+        "title": "One of Michael Jordan’s Most Important Sneakers Is Getting a Major Update With Snakeskin",
+        "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-12-retro-heritage-reimagined-release-date-ja7878-001-1239515185/",
         "source": "WWD",
-        "published": "2026-12-29T16:29:17.000Z",
+        "published": "2026-12-29T19:02:16.000Z",
         "image": "",
-        "summary": "The As Ever founder and her husband Prince Harry returned to the U.K. in August."
+        "summary": "Western-style stitching is also featured on the upcoming Heritage Reimagined style."
       },
       {
-        "title": "Katy Perry and Justin Trudeau Look So Cozy in Matching Christmas Pajamas",
-        "url": "https://www.harpersbazaar.com/celebrity/latest/a74810719/katy-perry-justin-trudeau-matching-christmas-pajamas-photos/",
-        "source": "Harper's Bazaar",
-        "published": "2026-12-29T16:09:48.000Z",
-        "image": "https://hips.hearstapps.com/hmg-prod/images/adcc2958-78f0-4c5a-bb23-b8f73e761a94.jpg",
-        "summary": "Couple goals"
-      },
-      {
-        "title": "How AI Can Help Fashion Connect with Cotton-Seeking Consumers",
-        "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/how-ai-can-help-fashion-connect-with-consumers-cotton-rich-activewear-1239497936/",
+        "title": "Five London Hotels Worth a Visit When They Open in 2027",
+        "url": "https://wwd.com/eye/lifestyle/five-london-hotels-definitely-worth-visit-when-open-2027-1239514450/",
         "source": "WWD",
-        "published": "2026-12-29T16:00:00.000Z",
+        "published": "2026-12-29T19:00:00.000Z",
         "image": "",
-        "summary": "In the apparel industry, makers are using AI and predictive analytics to understand consumer preferences for cotton-rich activewear and athleisure."
-      },
-      {
-        "title": "Lauren Sanchez Sticks to Sky-high Louboutins During Stylish Outing With Jeff Bezos in Aspen",
-        "url": "https://wwd.com/footwear-news/shoe-trends/lauren-sanchez-louboutin-booties-jeff-bezos-aspen-1239514677/",
-        "source": "WWD",
-        "published": "2026-12-29T15:58:32.000Z",
-        "image": "",
-        "summary": "She opted for a tall ankle boot."
+        "summary": "With jazz speakeasies, penthouse observatories and icy martinis on offer, there’s something for every type of visitor at these new hotels set to open in the first half of 2027."
       }
     ],
     "markets": [
       {
-        "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-        "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-29T17:04:00.000Z",
-        "image": "https://images.mktw.net/im-55163284",
-        "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it."
+        "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+        "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+        "source": "CNBC World",
+        "published": "2026-12-29T23:23:27.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108127463-1744026700999-gettyimages-2208383128-AFP_39CU8WD.jpeg?v=1744026720&w=1920&h=1080",
+        "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes."
       },
       {
-        "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
-        "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+        "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+        "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-29T16:35:00.000Z",
-        "image": "https://images.mktw.net/im-82315530",
-        "summary": "“I have a $700,000 investment account.”"
+        "published": "2026-12-29T23:11:00.000Z",
+        "image": "https://images.mktw.net/im-22719879",
+        "summary": "Some experts see the coming hearings as just ‘political theater,’ while others say new AI safety regulations could actually help Big Tech by raising costs for their rivals."
       },
       {
-        "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
-        "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-29T16:12:00.000Z",
-        "image": "https://images.mktw.net/im-70958720",
-        "summary": "Coverage for first aid and safety supplies dropped the most, followed by eyewear"
+        "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+        "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+        "source": "CNBC World",
+        "published": "2026-12-29T21:31:47.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108578786-1798564279610-108578786-1798564227454-gettyimages-2309367371-US-MIAMI-CHINA-XI_JINPING-G20_SUMMIT.jpg?v=1798564291&w=1920&h=1080",
+        "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed."
       },
       {
-        "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-        "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+        "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+        "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-29T16:07:00.000Z",
-        "image": "https://images.mktw.net/im-41093362",
-        "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild."
+        "published": "2026-12-29T21:12:00.000Z",
+        "image": "https://images.mktw.net/im-01060620",
+        "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say."
       },
       {
-        "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
-        "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-29T16:07:00.000Z",
-        "image": "https://images.mktw.net/im-49207471",
-        "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations"
+        "title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
+        "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+        "source": "CNBC World",
+        "published": "2026-12-29T21:11:17.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
+        "summary": "Treasury yields rose Tuesday as investors awaited the release of the Federal Reserve's December meeting minutes on Wednesday."
       },
       {
-        "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-        "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-29T16:00:00.000Z",
-        "image": "https://images.mktw.net/im-08509044",
-        "summary": "“Since I didn’t spend any real money on the flights, he said I should split the rest of the trip’s costs with him 50/50.”"
+        "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+        "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+        "source": "CNBC World",
+        "published": "2026-12-29T21:08:46.000Z",
+        "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080",
+        "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week."
       },
       {
-        "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-        "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+        "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+        "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-29T15:15:00.000Z",
-        "image": "https://images.mktw.net/im-88436405",
-        "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy."
+        "published": "2026-12-29T19:33:00.000Z",
+        "image": "https://images.mktw.net/im-76967397",
+        "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution."
       },
       {
-        "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-        "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+        "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+        "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-29T15:13:00.000Z",
-        "image": "https://images.mktw.net/im-58821547",
-        "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can get pricier fast. Here’s how to protect yourself if airfares drop."
+        "published": "2026-12-29T18:43:00.000Z",
+        "image": "https://images.mktw.net/im-73287394",
+        "summary": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all."
       },
       {
-        "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-        "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+        "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+        "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
         "source": "MarketWatch",
-        "published": "2026-12-29T15:00:00.000Z",
-        "image": "https://images.mktw.net/im-64126630",
-        "summary": "“He has given them until March 2027 to move out.”"
+        "published": "2026-12-29T18:05:00.000Z",
+        "image": "https://images.mktw.net/im-43294585",
+        "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death"
       }
     ]
   }
