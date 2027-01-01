@@ -1,8 +1,32 @@
 {
-  "generatedAt": "2026-12-31T23:37:19.215Z",
-  "total": 103,
+  "generatedAt": "2027-01-01T06:54:45.841Z",
+  "total": 104,
   "buckets": {
     "catwalk": [
+      {
+        "title": "N.Hoolywood",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9udGRPM0tTN3ZUNmViaVBGYU1KWWJkTTdQbXRmTkRBWVFuRm0yc2tPUWluVGJkZWZ2X0xHbTg4Q0k1WGM2RzN3QUJ6RmdkcDFQX3R0czctdzNqZ0EzaUdsanN4Ny1HeU1WVFZHdlc2OS1hSHZmQ2VOckhrZTk?oc=5",
+        "source": "FashionNetwork France",
+        "published": "2027-01-01T02:12:08.000Z",
+        "image": "",
+        "summary": "N.Hoolywood FashionNetwork France"
+      },
+      {
+        "title": "7 Menswear New Year's Resolutions for 2027",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBhT0hDM0JpTmZaMlBLcEtfQm5PTXhfbUVMWVl0aFJSWlJudnljVlMxT0g2Nk53MldKOGNmVUQ0OFBkZThYeUR0ZGkxc2FQQWlpOHlROENiVUFHQXowUEZLbWZFTDlKdWVOVEJaOUdfdlhQNW9rbEVReGVR?oc=5",
+        "source": "L'Officiel Philippines",
+        "published": "2026-12-31T23:47:20.000Z",
+        "image": "",
+        "summary": "7 Menswear New Year's Resolutions for 2027 L'Officiel Philippines"
+      },
+      {
+        "title": "LVMH and Nicolas Puech End Their Legal Battle Over Hermès Shares",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE90cHhLejZHYUF3TWlvRkctb2NpRG16NTctT2Jia2dmcXVKZUVTWmdMRlJwMG5Hbnd1LXFWR3ViRE5hWGpkT2h0R2xTTlNBU0pPNXhLanFQMUFmVmV3Y0FGeGFGbDdhZkQ2bnZZOEFqNVRQUjhTdWJ4VWRUQTU?oc=5",
+        "source": "Oui Speak Fashion",
+        "published": "2026-12-31T23:42:31.000Z",
+        "image": "",
+        "summary": "LVMH and Nicolas Puech End Their Legal Battle Over Hermès Shares Oui Speak Fashion"
+      },
       {
         "title": "Courreges",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5rbkJsbmR0OTJ6YUUxaURzNE5sRXh5dHNfVFVRbXJpRERPMDJ5WXkwRS1WcjMyZXM4aFJwSTVEd3lEX3RoVGhERVFvME5jci1URnZia1lub1VPb0lETk1JVGhGWEtCNUxwY0lVTVctd0NTZTJjaXcxSGV3?oc=5",
@@ -74,30 +98,6 @@
         "published": "2026-12-30T11:04:38.000Z",
         "image": "",
         "summary": "Go-to-Hell Pants Are Making a Comeback on the Runway L'Officiel Philippines"
-      },
-      {
-        "title": "Gravalot",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBobGdJSktmbjV2NFdGUk40OXFkNTh6SU1jQ25kTjFmajQtUFhiaU9xX3NLejVqbnpoRDdOSXZDLWJxOXpzUHYwcXdLOTQ0RzlTbGdoSjNHSEt6NVVQcHBtZkJhY0JLWnAwa2ZDREZ2bWJDMUZkRWxzbg?oc=5",
-        "source": "FashionNetwork France",
-        "published": "2026-12-30T04:38:04.000Z",
-        "image": "",
-        "summary": "Gravalot FashionNetwork France"
-      },
-      {
-        "title": "From Tel Aviv protests to the fashion runway: how masks became a language of resistance",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1oWGc0ajc0R1BKNXNVdmd3ZV9ZakVVamFEMXFDQVRTNVdLellZV0VrMlMwOEpWc3F3c3FaaXQyUW0tRGFjRVBmWkhJLXZPZkVxNms2ZEJYemxaMG84MXVOeg?oc=5",
-        "source": "Ynetnews",
-        "published": "2026-12-29T19:50:42.000Z",
-        "image": "",
-        "summary": "From Tel Aviv protests to the fashion runway: how masks became a language of resistance Ynetnews"
-      },
-      {
-        "title": "Isabel Marant",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MY1VLNzJMbE9PaWpQS1VsU3kyTHV0b05MSjdhLTVwSlRoVDJLNTBxLW56aU1Qd3NkVFhNR1hqV01JVVA4bjBlV2V5YVRJb3BkZVdRZU9UaElVYlVYNl9QbG9INHR4bVJnSTFGX29yZW9ZQjJIOS1XY0htQWVlZms?oc=5",
-        "source": "FashionNetwork France",
-        "published": "2026-12-29T18:30:43.000Z",
-        "image": "",
-        "summary": "Isabel Marant FashionNetwork France"
       }
     ],
     "aspirational": [
@@ -134,6 +134,14 @@
         "summary": "Brunello Cucinelli Confirms Data Theft After New Cyberattack UrduPoint"
       },
       {
+        "title": "Readers’ Choice – The 10 Most Memorable Fashion Moments Of The Year",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZGRvdmlRUU1uVTRYM2VkN09vWWlMY1lYRUhVek9nVHRYUXhTN1BqaWNFVEI3UVdYYkU5LXA1WFpwQWJXRTNmT1ZUQllNQjN1Ukh0S1ZLeXk4MzJ2T2dsRjlVY0xIWHFFaFRhVHpYM2FNWlp2cmVfVS1tS1hhdUJINE95akY4UXVqUnk0d2I1OEJQVjdIT3pUaENmMnctYlpIU2EyaTdzeXhSVGZiamZkT01iblFxSXc?oc=5",
+        "source": "Red Carpet Fashion Awards",
+        "published": "2026-12-31T16:28:03.000Z",
+        "image": "",
+        "summary": "Readers’ Choice – The 10 Most Memorable Fashion Moments Of The Year Red Carpet Fashion Awards"
+      },
+      {
         "title": "Kezzy’s Corner Bringing “Resale, Reimagined” to Lakeland",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRlZWck9PMEQ1bTVkdlhWSjQzd2JsQ3pOUEMtRXlURi0wd09nQkRzWXlsbjQ5bm5SZ2p4NGdiXy1LQUoxU2RTWnc0TGxQNk11LUc1RDRuR3hSTV9ESFpLaWIwZkduOTFGTVBPMzZZT09GYVdQandabklsZ1luUWZZVmp2UHlzT1R2WkE3Z0ZqTQ?oc=5",
         "source": "Whatnow",
@@ -148,14 +156,6 @@
         "published": "2026-12-31T15:43:18.000Z",
         "image": "",
         "summary": "Brunello Cucinelli Under Hacker Attack. Company Data Stolen, Possibly Including Customer and Employee Information jiji press"
-      },
-      {
-        "title": "Ralph Lauren Trades at Premium Valuation: Should Investors Buy?",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdnRMSFV1WnNDRjQ3djNKZUh0Wjd2d2pqOHZoV2Z0ZWFZRng2NW16eHNiTjFZT013bElvQkpZTlR2aFpvby1SZVp6WENib19SV25NcUwtd0RMa3BmaWZKMkZ5R2gwOTJRcDFWWWhHdURiQS1hLTI3WDlKUGc0T1B4MVBjblRvMklCUVdhOXkzMHl6YW9CWjd0cVNYU3RzeEJLQl9TeUhrbGpnQUpTZjRWQjBNQXFUdTho?oc=5",
-        "source": "TradingView",
-        "published": "2026-12-31T15:10:00.000Z",
-        "image": "",
-        "summary": "Ralph Lauren Trades at Premium Valuation: Should Investors Buy? TradingView"
       },
       {
         "title": "Brunello Cucinelli says hackers stole data and sent a ransom demand",
@@ -179,9 +179,17 @@
         "title": "Commission NYC: The 2018 New York Label Rebuilding the 1990s Working Wardrobe",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1hVHJFWERMUEk5OFpTNHJiclZndWRxR1dvQkdCeHNiUlBST3VyMU5iNkdTZENONXZNU3VuTURHR1ZwWDB2a1hKWW1SMkF1dlo2S0tYa001ajNJNkpHZXJKZl9GSkJ0UVNGb2U3RQ?oc=5",
         "source": "stupidDOPE",
-        "published": "2026-12-31T23:31:20.000Z",
+        "published": "2026-12-31T23:33:33.000Z",
         "image": "",
         "summary": "Commission NYC: The 2018 New York Label Rebuilding the 1990s Working Wardrobe stupidDOPE"
+      },
+      {
+        "title": "Pharrell’s adidas Jellyfish V2 Gets A Surprise Early Drop In “Black/White”",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaXZGRGFHeHo3WU5kcWtBWlN5MDU3bkRIWmFFRC1tWkY4aE82WEM0SW1tbVdYN19fM0RZR2FjRzFrcENkNWFhb28zd2tNOTlqbkppZmRZY003VzNLTGlxVU5PYUk4UXhBZ1EyV1YtbDBTUkhNak0tZFRwczZVWkRRUjJB0gGCAUFVX3lxTE5pdkZEYUd4ejdZTmRxa0FaU3kwNTduREhaYUVELW1aRjhoTzZYQzRJbW1tV1g3X18zRFlHYWNHMWtwQ2Q1YWFvbzN3a005OWpuSmlmZFljTTdXM0tMaXFVTk9hSThReEFnUTJXVi1sMFNSSE1qTS1kVHBzNlVaRFFSMkE?oc=5",
+        "source": "Sneaker News",
+        "published": "2026-12-31T18:00:51.000Z",
+        "image": "",
+        "summary": "Pharrell’s adidas Jellyfish V2 Gets A Surprise Early Drop In “Black/White” Sneaker News"
       },
       {
         "title": "The Best Menswear Deals to Shop This Weekend",
@@ -238,14 +246,6 @@
         "published": "2026-12-27T00:24:49.000Z",
         "image": "",
         "summary": "Proper Cloth yespress.io"
-      },
-      {
-        "title": "The best January sales that you can shop right now",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZbU9OT1dyZkJ2R2dOY0ZseHZOYm1fdlpveXRsTXdGZHhWSFdZWDN3UmNyV1k3b3BOVVVhRklRdTRxdlZTbHZIbFhQR183WkE0U3BYRkgwTVNtdkV6bm9tX0JRdk5pVmRockI0b005OEFkUWt4NTlEMC1zVQ?oc=5",
-        "source": "British GQ",
-        "published": "2026-12-26T09:30:00.000Z",
-        "image": "",
-        "summary": "The best January sales that you can shop right now British GQ"
       }
     ],
     "retail": [
@@ -264,14 +264,6 @@
         "published": "2026-12-31T17:00:00.000Z",
         "image": "",
         "summary": "All the big-name brands that opened at Lakeside Shopping Centre in 2026 Southend Echo"
-      },
-      {
-        "title": "Reebok Opens New Store in Odisha",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYXlwbHVSRVFsdXY5UTZjbHQyelFrMWUxM084SEpLZUhHTlhYOVpUWmMxVzVhQkJvS0JyTFRYWnRnR2dSa1pUVkZ3aWp1Wm4zQXUxWDQ3MVk3VlVfZ0FYbVVyaXc3XzFUTTNiMjMtMG8yYWlvLXc3dVBfdjVpZnFqV0w1OVlYZEdqSFE?oc=5",
-        "source": "Indian Retailer",
-        "published": "2026-12-31T14:30:55.000Z",
-        "image": "",
-        "summary": "Reebok Opens New Store in Odisha Indian Retailer"
       },
       {
         "title": "How are suppliers approaching 2027?",
@@ -320,9 +312,57 @@
         "published": "2026-12-30T22:00:49.000Z",
         "image": "",
         "summary": "Stockholders said no to the FullBeauty merger, and the tally has not surfaced Quantisnow"
+      },
+      {
+        "title": "Verso - Belgian Luxury Fashion Retailer",
+        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBIRTFPVVVoUzItZGNaNkFoN3hxR1g5SFNJU1ZlMjk2RDhydnhlak1Rc214NGllTVZNVWpablh3?oc=5",
+        "source": "yespress.io",
+        "published": "2026-12-30T11:17:20.000Z",
+        "image": "",
+        "summary": "Verso - Belgian Luxury Fashion Retailer yespress.io"
       }
     ],
     "emerging": [
+      {
+        "title": "Ten new independent businesses you might have missed in 2026",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZUxYanZnMFVTZE9BSVU2QWJhVHBhQVdQcHZoSUkydDJRT2xyMWRfWGRzRThyd1U4bHNrMUppa0x2RXFCRGhUanhDV3BZVWF1RGNfbjhrWlNLQWk5bW5CYlppZllqYlpQZFVveUwzdnN5NlB6cUljclZJXzFpOUZ2TXhQN3ItTVVJQ2UyeGZiTWwzUQ?oc=5",
+        "source": "The Hereford Times",
+        "published": "2027-01-01T05:05:52.000Z",
+        "image": "",
+        "summary": "Ten new independent businesses you might have missed in 2026 The Hereford Times"
+      },
+      {
+        "title": "rag & bone",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qblBrbmtNTzB6RTBXQ2dtamhQZHROM2prc3g0TnJvcm4zVFZMbVNSQ1NHNlZodUNpYzBTTkEyeGlVNnIya0pJ?oc=5",
+        "source": "yespress.io",
+        "published": "2027-01-01T03:19:46.000Z",
+        "image": "",
+        "summary": "rag & bone yespress.io"
+      },
+      {
+        "title": "January sales 2027 tracker: All the dates and deals to know",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVm9ta1lzYnI4Y2VHYW9uMmN0UmhDX1NxOWFrM0dieGVjamVoOWRGZ2JWck5qV3FtQ1BGcmVRVl8tV19GdjN3aldvQzJvYlJDdERpelJScUxFR0NTUVRKSTVUMHl6dmhzZ2NiVjJqVUJVX0Ftc1JIbURWT2tDZ0JfTVlLd05ZdXFMdTBSVGJJN2UyUFN6SXZNdExaekxsSXRITGo2VVpfR0M?oc=5",
+        "source": "The Independent",
+        "published": "2026-12-31T10:55:45.000Z",
+        "image": "",
+        "summary": "January sales 2027 tracker: All the dates and deals to know The Independent"
+      },
+      {
+        "title": "Luton dad builds independent clothing brand named after son and family",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcjFmVF9wckFpMFBmX2xPU0E0ZnlXWnJrZkR0ZUc5VnhLNkgtTEN4T2pfWHI1OXhVSGZaVGo4Nm96VmhwRm5XTnZIdE9tNXFUYXhLUnFlZDA5SUdmeDY1Qk44dEhIUWlMRHkzOWZraTRicE9XcFRWTFYxbVR1RTZzd3pXVlg0WFY2ODNKSVRSZE5QT3c1TkZqdHJKYzREeWxBck1oVlI0RExSa2xlcG85bmNB?oc=5",
+        "source": "Luton Today",
+        "published": "2026-12-31T10:36:00.000Z",
+        "image": "",
+        "summary": "Luton dad builds independent clothing brand named after son and family Luton Today"
+      },
+      {
+        "title": "‘What we wear should never hide who we are’ - meet the Limerick woman launching a glamorous new brand",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNeGpXcFNOYXZtZzFuQVRLUEZ6Ny1QLW9VMEVfM0dDTDdBb2h4VjlEb2ZrdUNfd1kxazU2S0hBUGl0VUxtTGZvRTV1MHZkTGdFWHhmeXN2M2h2NFUzVXpETTVtV2pfMEp0V2ZoSDE2UEFKSnhrSGdEWFk1YkRCUmRTLVgzWHRxVnhIM0tZNkVzcFVLR1lIYlcxRHlNdldBZDNzREpWMGh6SzQ2OVBmand2OGlpZlEzMEtVbERPY2hsQnZ0RXFBWWdMSzBIT2M5cU93bFRnU2ZXRWRMZkZMQm1wb3hNb3pudXJiWXNReVZ3?oc=5",
+        "source": "Irish Independent",
+        "published": "2026-12-31T07:00:00.000Z",
+        "image": "",
+        "summary": "‘What we wear should never hide who we are’ - meet the Limerick woman launching a glamorous new brand Irish Independent"
+      },
       {
         "title": "SIMKHAI - Independent American fashion house",
         "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9OX1JJT3BoTXNmNXdEcFBYaHVlTWU0RmNxcVZNVGhZTFdVUjVrM0t6VFRmLW1zWUFqVnZRYktycWk?oc=5",
@@ -332,71 +372,39 @@
         "summary": "SIMKHAI - Independent American fashion house yespress.io"
       },
       {
+        "title": "A Spotlight on 10 of Hong Kong’s Fashion Designers",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQzFfOWdQTlROSWlBUFdTazZORjdxUzgwbDRIcFh3WDN4ck5lLW5xR1BJZlhUVGNORWlXZ3lGT3FxNU81eXJSOWdQcU5EeWV3d3N0MV9odFAzT1AwME43YlVJck9raFdaRk40czNyYVpDQ1dEUU83Zkk0ellRcmpYWXI2WVBJcTNVclhBODF3OVBIUDlzNV9lbUJYenl5VkRlTmxlbXIwMlNfLXMwZ1RHU1VZQQ?oc=5",
+        "source": "WWD",
+        "published": "2026-12-31T02:09:24.000Z",
+        "image": "",
+        "summary": "A Spotlight on 10 of Hong Kong’s Fashion Designers WWD"
+      },
+      {
+        "title": "Best Amazon deals in the January sales, picked by shopping writers",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb25kY1VZWE92eV9KWE1fdjZWMVhrX0Y4UzNNY1VxZGVsMl9qS1lXSDhiWl9VaVFMWnprT0lYUmZnb1FkVDNhRUlyYWtRVjFZbV9XSExka3lTUlQteThjVEMwTkRlMXJFa0p2MDl5OGRMSGVxcWF4cE8zc2c1VmJ6WHktWkJHcjBiYlMtTS0zb3JrUXYteFBCZzl3a3JGU1l3U1RWY292M3U?oc=5",
+        "source": "The Independent",
+        "published": "2026-12-30T15:52:00.000Z",
+        "image": "",
+        "summary": "Best Amazon deals in the January sales, picked by shopping writers The Independent"
+      },
+      {
         "title": "The Best Watches of 2026",
         "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZU2U5ZnRwWEd0N3lkSFA3SmNCM0F0Ti1kR0lyTjZ5ZXNZbzJyYmQ2bDFIZEdJLXdNV2lVOTM2QUpnZklCWk45TzMybGxHdk41c3ZyQi1Obw?oc=5",
         "source": "GQ",
         "published": "2026-12-30T15:18:38.000Z",
         "image": "",
         "summary": "The Best Watches of 2026 GQ"
-      },
-      {
-        "title": "The Punk Menswear Brand Justin Theroux Can’t Get Enough Of",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40bXFzUmUxUkVDbnc3bjQxaC1ZbERMdEg3UEN0a0d5MGxZUTM5X1QyenVoRFp1VFZyZFdYQ2FMWnhNNGZOOEVtbEExdFpPem9uaUlYSmtDeVVsYWR6RGVleklFcU96dGc?oc=5",
-        "source": "InsideHook",
-        "published": "2026-12-29T16:51:47.000Z",
-        "image": "",
-        "summary": "The Punk Menswear Brand Justin Theroux Can’t Get Enough Of InsideHook"
-      },
-      {
-        "title": "18 East: Antonio Ciongoli's New York Label, Jian Pant and Sam Shirt Jacket",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNGR3SGZ5NXJuTGVlbGFrcFRZbExWMjltY2VnZE9tel9TVnB1QWM2dTh1VXdINElFY19vcVQ4eHBZajZNSG9XOWNwZGVzV3BYN0NXV0VROEpSRkFJczh6M0ZYNUNVYXVrNnQzLXZwWWt1Vlk4UE1HYWdwU2V0ekd2ZS1WZUd4Y0JIYlIyRjhMTDlLWG9MUkFtdEFocDBDMWViMTZqaHZ6eU1yT3VUdXZpa1c5YWNwVVprM1JrOXIzOGlINE5xcWlmN3N3?oc=5",
-        "source": "stupidDOPE",
-        "published": "2026-12-29T13:29:05.000Z",
-        "image": "",
-        "summary": "18 East: Antonio Ciongoli's New York Label, Jian Pant and Sam Shirt Jacket stupidDOPE"
-      },
-      {
-        "title": "The 10 biggest closures that shocked Leeds during 2026",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWVBGRGxqd0hWdU9rdGlqckJQQ2prOS1nd1ZOY2cwZTNhMnE0MmZVaTlDcV96aDhvOGdSTEk3YUtUdGI0NE9NTFg5eEpiZUMwMkVZRm9MT25taGZrUE11RWQ0TkIxbE4ybERGOWhTVTBpN3JpNk8wMkpOVXliQ3BuXzJLWkZUVjZRdTRuSzNQbEtpZw?oc=5",
-        "source": "The Hoot Leeds",
-        "published": "2026-12-29T13:10:58.000Z",
-        "image": "",
-        "summary": "The 10 biggest closures that shocked Leeds during 2026 The Hoot Leeds"
-      },
-      {
-        "title": "2027 promises to be a landmark year for Buttercrane",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVlZ2M1hDVDA4VnBqWFVxUXYzZ0NUOXpZOFZvU3hwcjN3emFjeGZlenlZQUFlTmdVc3VScXowLTRkaUNiRkw2WXd1d1hfZ0pfYllmSjJwTG8xcnE1V0E1YTJsTE5PbGRyaXNMc1V1bXZCLXE2UXZpN0NvZ09EVWFhYTB3V2xxRWNPNXk3S09CU0UyT0lQZWc?oc=5",
-        "source": "www.newrynow.co.uk",
-        "published": "2026-12-29T08:58:00.000Z",
-        "image": "",
-        "summary": "2027 promises to be a landmark year for Buttercrane www.newrynow.co.uk"
-      },
-      {
-        "title": "M&S discount codes for 2026 – up to 30% off this December",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53X2xSZmFTeHZtaEl1VUVLbjV2V2VaR2JDa2U5SjltU05RbGJldUtQYjBtU1lpTVBnY21CM1pzcWtydDFnUkc1RXU2QnNFWnBnZ2JXTGlpTkJvU1BRaFpzZFNBVmxyQ1dPRXdMeDl0Z1FHTnIxRkttajQ3OA?oc=5",
-        "source": "The Independent",
-        "published": "2026-12-28T11:46:03.000Z",
-        "image": "",
-        "summary": "M&S discount codes for 2026 – up to 30% off this December The Independent"
-      },
-      {
-        "title": "Seven Cambridgeshire shops that closed for good in 2026",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbHFUUGgxbUxCb1N5aGlLNXFERHNIb2dCTEF1Tm83TWppNm5IcmtjeGlBYVBVem5RdnVQY2ZWRFJtNkx1OGRVVVhDRTZEcU5scGJOV0VqWWFDaEo3M3dKb3g2Z213QjFQZ1pGZ0o4bG9xeDZmREREM2lnUUVMV3BqUUw2VWR3SFZyaFEyelI1WHhmdkNDNC1zQ3JNNjPSAaIBQVVfeXFMT3FuLUtXLWd0dm1TMVRhb2RXaHhha0ZzS3BNV3BpX1hydTlEX3J2b1FKNjNoUnpIbXMweVRHNkdTemJxMFV2QzRrQWlGNHJXSmxhOGZkcDRWZ1BkVktybWVWX2s5YkpXYmdGLXlJakl5NzdPaFV1ak9KVXpZN08zN2N0aHhnLWNibV90NmJXemNOQU80TV9TSDlLZFBXbDdSbjNB?oc=5",
-        "source": "Cambridge News",
-        "published": "2026-12-27T14:00:00.000Z",
-        "image": "",
-        "summary": "Seven Cambridgeshire shops that closed for good in 2026 Cambridge News"
-      },
-      {
-        "title": "All the new shops that opened in York in 2026 - how many have you visited?",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSVcxM0lONmd0b2hmYlMwM0VMeUhKcERnYWRWcG01dGNPcWFTa1ZfMV90ZUR3MTZDdmlvTWtpUjZkcGRKUzRhSG5hZWlaS01wWTVfMWZDTVVuQzZ4SjlKTkZacHpMVk9SSXlMSHNxLWhQVk5GSlV3RmRXeVRaZnJDZmN3SmM3dWlDa2FvUml4SXBfN3Vld2xhVg?oc=5",
-        "source": "The York Press",
-        "published": "2026-12-27T05:00:00.000Z",
-        "image": "",
-        "summary": "All the new shops that opened in York in 2026 - how many have you visited? The York Press"
       }
     ],
     "onlinesales": [
+      {
+        "title": "Osmos - Retail Media Operating System",
+        "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1Cb2RRMWtCSGx1ak9MeHd1N1JvZzVaVTMwMVgtRmJMaUtSaDRZU1dZUTJiQVY2MHJwdzBma0N3?oc=5",
+        "source": "yespress.io",
+        "published": "2026-12-31T07:30:29.000Z",
+        "image": "",
+        "summary": "Osmos - Retail Media Operating System yespress.io"
+      },
       {
         "title": "Boot Barn - Western Wear Retailer",
         "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE42Um0tTXJGdWNxU3M5TUt2dmRjeFJqc1F5bG9iVjQxZGstLUd3NEZtMlRhblJUS0JoUk1rSFZORmdiMUU?oc=5",
@@ -538,6 +546,30 @@
     ],
     "colour": [
       {
+        "title": "Aqua Splash: Pantone’s 2027 Colour of the Year Inspires Fashion and Interior Design",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWURIRzFIVW1TN2hPRjFNZ2hpVkRvU3dTWVRmOGxhVFExSUprZkZjMXVUUzRWQ2lVaF9WQzFILVA1V0c4aW5NRTJ6TzJJYVhTNmlTYk1zb1luUk1kSUotMElTWXB4M19tUTViMFVHMnlOamFUU0psQ3FMMnA4ckNUNHZKenJqTDM4RzZUcWVDQV95cEdEQ0s4RXMwWDh2NWlrZjFVRVFxaEJaV3RVcGpYbDM0d3dfNWVEUkZxVEhfelFKb2t2YW50Q2FSdUZaVTFqZXZ2S3RyWHM3YUxRMG1HRVBzcWo2SEJidGfSAeoBQVVfeXFMUFlESEcxSFVtUzdoT0YxTWdoaVZEb1N3U1lUZjhsYVRRMUlKa2ZGYzF1VFM0VkNpVWhfVkMxSC1QNVdHOGluTUUyek8ySWFYUzZpU2JNc29ZblJNZElKLTBJU1lweDNfbVE1YjBVRzJ5TmphVFNKbENxTDJwOHJDVDR2SnpyakwzOEc2VHFlQ0FfeXBHRENLOEVzMFg4djVpa2YxVUVRcWhCWld0VXBqWGwzNHd3XzVlRFJGcVRIX3pRSm9rdmFudENhUnVGWlUxamV2dkt0clhzN2FMUTBtR0VQc3FqNkhCYnRn?oc=5",
+        "source": "The Tribune",
+        "published": "2027-01-01T06:47:53.000Z",
+        "image": "",
+        "summary": "Aqua Splash: Pantone’s 2027 Colour of the Year Inspires Fashion and Interior Design The Tribune"
+      },
+      {
+        "title": "9 Coolest Men’s Ballet-Inspired Flats: Is This The Shoe of 2027?",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WaWJBMHdNZzgtQnRoZktLNzZQeTF0anlCVjVCV0c1R3Yya0NVV3BBVVJ3NVliTkpLZ1JMbTRZa05jWVVuZHFjUXJMM1AzZTFWb1NTU0prYnpkdENOR1dFTk9nc04?oc=5",
+        "source": "Man of Many",
+        "published": "2027-01-01T03:46:12.000Z",
+        "image": "",
+        "summary": "9 Coolest Men’s Ballet-Inspired Flats: Is This The Shoe of 2027? Man of Many"
+      },
+      {
+        "title": "Bold is back: Adelaide stylists reveal 2027’s biggest trends",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNY3RRZXNmU0xKdi01TWFMSjdqWGxsNE5XUklJWHhjTFprSUJET09QTWUyTFNVVGxvRHRlZkNBdE82dm5fSXFNNFhmWWtiUU5wRnp6TUlXV0RMU2xfWG9NSUpZNDE4UjM5Rms3N0xSX3h6T3FyUzRPckc3dEVTR1hnWU5OVVZmWTJ4NHBaSEVZSUVJcTVCZHBYY0JVT1hIalhWV3otWk96Q0JIM3pMQkFNVjZHR3d0ekdncXFvbGRyU3g3M0Y3eV9yMzJVTWpJemY2LTNQYnZKV3RqVTlZazN0Y1VqbVpFNk9ITlNHdFdIbFd2UGRyeTBOaG9LUjBxOWlneENOVlRlVnU?oc=5",
+        "source": "Adelaide Now",
+        "published": "2026-12-31T18:32:16.000Z",
+        "image": "",
+        "summary": "Bold is back: Adelaide stylists reveal 2027’s biggest trends Adelaide Now"
+      },
+      {
         "title": "Princess Diana's hypnotic £96k sequin gown is the ultimate NYE inspiration – 36 years on",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXg4bnZJaXhzcmNkQUhINTYzcE1mS25odXBXLXc4NlhZR3FWUF9PZ1VUNVpyUmRNQktPMlZlclZKMDNEQTJVTS1LUG53LVMtRHRNMDVNekZLcjA3UHB6bDJTTGdpcWdwY2pNZWZmdkJSSnBjRTlOZ0J6LXAzWkVXNEZuaFNYa1V2b1VFazNqUU5IeWVHNGZkV0dicU1XZw?oc=5",
         "source": "HELLO!",
@@ -562,6 +594,14 @@
         "summary": "Aqua Splash is Pantone's colour of the year for 2027 - here's how to wear it from £14 Good Housekeeping"
       },
       {
+        "title": "The Key 2027 Nail Colour Trends Are Unexpected Yet Wearable",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81Q050M3hHVkY5TmZZRHk4T0w2MDRIaWw4dkcyTy12TG5aeldLX0NmVU9iVnNSRHg3bWFneGxBYWZEUVRvcDNvWGVDa1B5RjVsTGVHNU5qV1p6S2F2dG9mSGNhOFdvZw?oc=5",
+        "source": "British Vogue",
+        "published": "2026-12-31T07:00:00.000Z",
+        "image": "",
+        "summary": "The Key 2027 Nail Colour Trends Are Unexpected Yet Wearable British Vogue"
+      },
+      {
         "title": "Pocket psychology: why menswear is digging deep",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGFwcFVYQ2VfbzZBemMxNk5pdjA4OEJoOW8wSjlZcXVHbmFYRDhmekNvY2JQMk5CVUV0UXlEVzVtSlU2TW1DR2VMdWt0cWhwSWNMSDQ2a01uU0dFMUctbFN6a2E3bkNqZnc4UWpBbzdfTl9nUUpEYzVZTUJaVWVpMkdzckNrVkhKME5CZjdyVDVNZUd6ZUE?oc=5",
         "source": "The Observer",
@@ -576,38 +616,6 @@
         "published": "2026-12-31T02:56:18.000Z",
         "image": "",
         "summary": "10 Chinese Jewellery Brands To Shop On Your Next Trip To China Harper's Bazaar Singapore"
-      },
-      {
-        "title": "Make a splash: How to wear Aqua Splash, Pantone’s colour of the year for 2027",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbjZEVTRid3NaSGRlTk4xdm9WOHVUUnpWVkJPdFJYbGJUY25OM21PWkRnQXhiTTVoeGJTcHpHT3Y2TTBva1pleVV1SlIxOWhNak05QXRUWGlpVEREVFVSQ2lITURoRGZYaHphUzAya2VSTWVIblBpQ1A5V29aeWRaY1RGMGo0TEdZckRvcnphaXVuQTdkUTB6Z25seC01YmtTWm80X3JMWFk3SGZwVERyTVJsS1U?oc=5",
-        "source": "The Straits Times",
-        "published": "2026-12-31T01:55:00.000Z",
-        "image": "",
-        "summary": "Make a splash: How to wear Aqua Splash, Pantone’s colour of the year for 2027 The Straits Times"
-      },
-      {
-        "title": "Men in bloom",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85Q0ZtYTh6Vm14Uk9wdHlIdkM1X2E3cEU0Tzl2Nzg1SWc3ZF9Bd2p3OEc0TVRMZnNHX1FHX0x4MFFPNXIxUndmaXM4Z0U4NnoyY1hhM3NhZThuRDJXQ0xDUmVHVmIwTkZyTkdRRw?oc=5",
-        "source": "Mumbai Mirror",
-        "published": "2026-12-30T22:06:19.000Z",
-        "image": "",
-        "summary": "Men in bloom Mumbai Mirror"
-      },
-      {
-        "title": "Very Peri: Pantone's Colour of the Year 2022 and How to Wear It",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMGtOT2FSMkhSRWlGU1c3Sm1uUzE4TW44VnJDTmlUNmtZWnhNWjNnSTA5WWcwdTFZY2ViZXpMLTJ6MGtndDNUQmtZNjhOc3lIMkRQTVpIa2ZsZDRFaTBnTkN2MzRaZ0RfQktuQjBTaFpNVWNGWWhPd1NWZU1JSlZYUjBTdVRDMUhfb3BVLUY0dTRRQkU?oc=5",
-        "source": "UrduPoint",
-        "published": "2026-12-30T20:45:31.000Z",
-        "image": "",
-        "summary": "Very Peri: Pantone's Colour of the Year 2022 and How to Wear It UrduPoint"
-      },
-      {
-        "title": "6 spring/summer fashion colour trends 2027 you can start wearing right now",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOTZmX1R3M1JMYlpfTFREWURrRjhuVExfckRGdnNESGRsM0JGSnhFT29jWVY1dmYtNFRjUWZLNE1MblE4bERvTHFTSzBJRTZBZTN6U3ZIdC1ZbkpzX2w5djFiOWxwcjFEWTRjWEx2Q3lhVHlpWkZsQ0o0QkVIbGhfS05wcnk?oc=5",
-        "source": "Woman & Home",
-        "published": "2026-12-30T20:00:00.000Z",
-        "image": "",
-        "summary": "6 spring/summer fashion colour trends 2027 you can start wearing right now Woman & Home"
       }
     ],
     "customer": [
@@ -630,12 +638,52 @@
     ],
     "drops": [
       {
+        "title": "WMNS Nike Rejuven8 Run 4×4 “Olive Aura”",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTXRlSUtUYm1PT2MzNHBfRm5CTDJzZ1UtdTA2SUZqU05DZ0dyTzlTVmU4MGF2U3FwbTJ5T2t4RWRXXzR3MUhIdXlocG9DaEJ1enR0MDd3YWxVNWd3VFp6X3NGRW9ScDN3aUhIblhYX00yeWdjemZZZTR6b0JVcG5WRnFFQ1laejVC?oc=5",
+        "source": "Nice Kicks",
+        "published": "2027-01-01T05:51:39.000Z",
+        "image": "",
+        "summary": "WMNS Nike Rejuven8 Run 4×4 “Olive Aura” Nice Kicks"
+      },
+      {
+        "title": "Gallery Dept. Debuts Its First In-House Thomas Sneaker",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2M3dIc1ZaS2xHUGFDTllIbHRsUUt0M1BGTnBLSXU2T192SEtnZDJnS1l2NjhISHFfZ3FEQTYyajlzUEpJRzNPMXU5dC01TXEtM1JFeGlPLVdvUlp6VnpaY2dGX3RTRi0xSXlTd0RhOWRsMjY0MkQ2bmlJTQ?oc=5",
+        "source": "Sneaker Bar Detroit",
+        "published": "2027-01-01T02:22:36.000Z",
+        "image": "",
+        "summary": "Gallery Dept. Debuts Its First In-House Thomas Sneaker Sneaker Bar Detroit"
+      },
+      {
+        "title": "Nike Air Force 1 Low “NBA Pack\" Features Knicks, Lakers, Heat and Pistons",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhRHFwMG5tQ18tWWQtd3N4aGR3VmZFSmZqYWpLb2Fja09kZ3kxVDFlTjdETVdZYVdINnpWNzZTY1RSVHRjQ1VTc3U4cm1VeGVaWUtzUi1fNmh4TXpXYzVkYVYxNTdyNmVncmhzNFBZcUVLaW4wQ0poTzFaQkU?oc=5",
+        "source": "Sneaker Bar Detroit",
+        "published": "2026-12-31T23:43:34.000Z",
+        "image": "",
+        "summary": "Nike Air Force 1 Low “NBA Pack\" Features Knicks, Lakers, Heat and Pistons Sneaker Bar Detroit"
+      },
+      {
+        "title": "Top 10 Most Anticipated Sneaker Releases of 2027",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQWhINE14TTV1UVBTOG5ycFVDdXI1OTR6M1M2VWt6cE9XWWlWMVpObHp0UEF6SG1vWGlvVU8tcHhzcWlUUzNwMV9EUG1va1pLUFZUVmJyWWVGOEVjSFZyMDRQVHdKaHREcUszWEUyNU15WUh4MEwydU44ZFB6UW54WFl4bHptUTJ3cVZRMDdnTkpsdmc2bjZj?oc=5",
+        "source": "Sole Retriever",
+        "published": "2026-12-31T22:00:51.000Z",
+        "image": "",
+        "summary": "Top 10 Most Anticipated Sneaker Releases of 2027 Sole Retriever"
+      },
+      {
         "title": "Gallery Dept. Introduces the Thomas Sneaker",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1BbF9pZ0huelcwZmxIWVZjeTA5WkF5RGNFXzBBa3RxTE5rVDZBbzEyNU54LThaSngxOFRJbG9ScFFKSl9oLTQ4TllmN0FkTnQ3dlRIUE5iTVJucVY3QlVrSWZPYTNrRFBybkNGUjRCNnBtMUpiWGVuQQ?oc=5",
         "source": "Modern Notoriety",
         "published": "2026-12-31T20:26:59.000Z",
         "image": "",
         "summary": "Gallery Dept. Introduces the Thomas Sneaker Modern Notoriety"
+      },
+      {
+        "title": "Pharrell’s adidas Jellyfish V2 Gets A Surprise Early Drop In “Black/White”",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaXZGRGFHeHo3WU5kcWtBWlN5MDU3bkRIWmFFRC1tWkY4aE82WEM0SW1tbVdYN19fM0RZR2FjRzFrcENkNWFhb28zd2tNOTlqbkppZmRZY003VzNLTGlxVU5PYUk4UXhBZ1EyV1YtbDBTUkhNak0tZFRwczZVWkRRUjJB0gGCAUFVX3lxTE5pdkZEYUd4ejdZTmRxa0FaU3kwNTduREhaYUVELW1aRjhoTzZYQzRJbW1tV1g3X18zRFlHYWNHMWtwQ2Q1YWFvbzN3a005OWpuSmlmZFljTTdXM0tMaXFVTk9hSThReEFnUTJXVi1sMFNSSE1qTS1kVHBzNlVaRFFSMkE?oc=5",
+        "source": "Sneaker News",
+        "published": "2026-12-31T18:00:51.000Z",
+        "image": "",
+        "summary": "Pharrell’s adidas Jellyfish V2 Gets A Surprise Early Drop In “Black/White” Sneaker News"
       },
       {
         "title": "2027 Air Jordan Release Calendar — Confirmed Retros, Key Drop Dates, Retail Prices: Complete Guide",
@@ -660,49 +708,17 @@
         "published": "2026-12-31T16:26:46.000Z",
         "image": "",
         "summary": "Barbas Hats Expands Beyond Headwear With NAHMIAS Apparel Collaboration StreetInsider"
-      },
-      {
-        "title": "Nike Air Force 1 Low ’01 “White Valentine's Day Heart”",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOW15X3ZFSTN0V0ZGbFBMYTRfcGREdUxBNEtKMG5JSV9FTl9BRVJEX0VHSUtCNnByS0RIbkpfWUU0dXRYSklfN0x2UlByYjVOb0h4aUg1LTdvQ2pkdUl3QUpVX0ZwNWs2VTVtVjN2aURWbW54Mm16QURLMVZzbmNMdERKcU5rdUNpbmdyUTk2YzdHM3kyWWc?oc=5",
-        "source": "Nice Kicks",
-        "published": "2026-12-31T16:18:47.000Z",
-        "image": "",
-        "summary": "Nike Air Force 1 Low ’01 “White Valentine's Day Heart” Nice Kicks"
-      },
-      {
-        "title": "Nike Air Force 1 Low ’01 “Pink Valentine’s Day Heart\"",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZTdnZ0lRR1I2TUZRMGVvU2I1SXh2QU9jOFNzU3hpak1KOThLZ0JrNmhRenFfQmpKNUdQbk9Wa0FDeS1IZG15R3p3WGVhdjdTSE4ta25jVEpSMXZvWVFFbXFESmxIWFRGbXFISDFEYlhHdlpHRWVXUkZkUnJ5MGR0b1E4bWJ6OHJRM1lNbVc2T1JqNFVH?oc=5",
-        "source": "Nice Kicks",
-        "published": "2026-12-31T16:13:47.000Z",
-        "image": "",
-        "summary": "Nike Air Force 1 Low ’01 “Pink Valentine’s Day Heart\" Nice Kicks"
-      },
-      {
-        "title": "HUMAN MADE Puts Its New Year Sheep on a Stadium Jacket and a Handmade Toy",
-        "url": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
-        "source": "Hypebeast",
-        "published": "2026-12-31T11:20:50.000Z",
-        "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhuman-made-sheep-2027-wide-00.jpg?w=800&cbr=1&q=90&fit=max",
-        "summary": "Summary HUMAN MADE’s Year of the Sheep collection includes a wool stadium jacket, a check shirt and a keyringThe handmade sheep figure is exclusive to the online storeSales begin J"
-      },
-      {
-        "title": "Air Jordan ’72 SP “Legion Green”",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56TUNOWE0wYXZGRFN4dFYycVpNVFBUMXNGWHM3dXJrV3VUR1VRcGZJWDEzbVBRbG1BRFpNclhpU3Q0RGhCQVRLM192VmZmR0c3RENzc051bTRSUy1IWXJpMzZYUlBmZTdHUXhfWjdmdzNQNUhodE1GLVZXWUx4Zw?oc=5",
-        "source": "Nice Kicks",
-        "published": "2026-12-31T06:38:32.000Z",
-        "image": "",
-        "summary": "Air Jordan ’72 SP “Legion Green” Nice Kicks"
-      },
-      {
-        "title": "Air Jordan ’72 SP “Gum Yellow”",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DUndmQk9EUDhVZVJ5MDdnTUhwUHZyNE5pTnQwRkZsTDRUZ3J2c3dMbjRBaDNaOWlFMzVxb1VObzNiTG1VRkpZU0gybWxnM21FX0FVOVZEUV94VVlNY0xjWG1DZGhOR3dMTUxGUVVXRl9vVTV0RVZBdnVQZw?oc=5",
-        "source": "Nice Kicks",
-        "published": "2026-12-31T06:38:32.000Z",
-        "image": "",
-        "summary": "Air Jordan ’72 SP “Gum Yellow” Nice Kicks"
       }
     ],
     "trends": [
+      {
+        "title": "9 Coolest Men’s Ballet-Inspired Flats: Is This The Shoe of 2027?",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WaWJBMHdNZzgtQnRoZktLNzZQeTF0anlCVjVCV0c1R3Yya0NVV3BBVVJ3NVliTkpLZ1JMbTRZa05jWVVuZHFjUXJMM1AzZTFWb1NTU0prYnpkdENOR1dFTk9nc04?oc=5",
+        "source": "Man of Many",
+        "published": "2027-01-01T03:46:12.000Z",
+        "image": "",
+        "summary": "9 Coolest Men’s Ballet-Inspired Flats: Is This The Shoe of 2027? Man of Many"
+      },
       {
         "title": "Meet GQ’s 2026 Watch Collector of the Year, Who Owns One of Michael Jordan’s Wildest Timepieces",
         "url": "https://www.gq.com/story/gq-watch-collector-of-the-year-2026",
@@ -766,17 +782,17 @@
         "published": "2026-12-29T12:00:00.000Z",
         "image": "https://hips.hearstapps.com/hmg-prod/images/f6b000f6-d750-433c-9291-0b0e853fbe9d.jpg",
         "summary": "Don’t be that guy who’s proud that he doesn’t read. Put the phone down and flip some pages instead. You might just learn something—and have fun doing it."
-      },
-      {
-        "title": "V-neck or crew neck? The jumper that makes men look slimmer and younger",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05SnFKNUZta1hsQWhKNi1wNmwtc2o4N1ZKVERDaU9KRHdZM1g4V3NWY3k3aW93MlB1bUhFWl93OVJqcjFnNzdvVzg5eUJTV3BGb2stbFkxd2dKbjlqcmpieDRVMGFrdw?oc=5",
-        "source": "Men's Fitness",
-        "published": "2026-12-29T07:48:00.000Z",
-        "image": "",
-        "summary": "V-neck or crew neck? The jumper that makes men look slimmer and younger Men's Fitness"
       }
     ],
     "design": [
+      {
+        "title": "rag & bone",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qblBrbmtNTzB6RTBXQ2dtamhQZHROM2prc3g0TnJvcm4zVFZMbVNSQ1NHNlZodUNpYzBTTkEyeGlVNnIya0pJ?oc=5",
+        "source": "yespress.io",
+        "published": "2027-01-01T03:19:46.000Z",
+        "image": "",
+        "summary": "rag & bone yespress.io"
+      },
       {
         "title": "JD Sports reaches milestone with 50th store opening in the New York region",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV2J5bmlOY2lWcUtrRzdVOEI5ZEpjdV9TM2tiYk5ncXBVblgtTzNhTmhRQUpCbjJoallMd0J3bkF0N2JyU3hPRFE1M2JoVG5uVFMtd2V5cUlCMDF0YUNkUDFYWklWZUE3RzZacHhxRzJWb3huZ243eFpFeEpnWXg4VTZpSjhoa2JHdW9CZ0kxRlpTZFRFLXNndEQybmg5eVI4NUVIRDN1a0tXUGVaRGdoRzlBRzhXLU11bWpnbm9RYnhGWDg?oc=5",
@@ -818,6 +834,14 @@
         "summary": "'Can We Let Girls Have Some Things?' Man's Colourful Ballet Flats Look Reignites Debate Over Men Wearing Women's Fashion Fashion Times UK"
       },
       {
+        "title": "VILLA ROMANA",
+        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1CcWJydElRNHlmQU84ck1oNFJ3UEV4QlJyQkxGVmwzVkcyZFVLUWFuRFRyYlRaWnFTa09MRS12b0lCUVM3NU9V?oc=5",
+        "source": "yespress.io",
+        "published": "2026-12-31T05:20:59.000Z",
+        "image": "",
+        "summary": "VILLA ROMANA yespress.io"
+      },
+      {
         "title": "New Year, New Style: COOFANDY Helps Men Step Into 2027 With Confidence",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmxleEVVeTh0T0ZSeVFqZTRaOFBlcE9zZ0FDNXJuUnBuMTZwRmNRZlc2eXFud1R0WDhWSkpBeXJqNVk4ZnFhaDNDWkF4WWlsd3plUGJwcEJvZC1DS1VWS20tSy0wY1JxQXZQdHE3ZDRzYUt4TFFTaDRJUHU4Wk1VVjVRSXBQaVA4T1B3ZG5SZ3pQTldDdm5xcA?oc=5",
         "source": "TechBullion",
@@ -832,22 +856,6 @@
         "published": "2026-12-31T03:31:34.000Z",
         "image": "",
         "summary": "Goodlife Clothing - Premium Men's Wardrobe Essentials yespress.io"
-      },
-      {
-        "title": "Chris Molnar - Founder, Goodlife Clothing and Cacio Pepe",
-        "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5UeE80OVRtQVJnS2tuZFByYzE3emhtTTZTNW81bnhGTUdNSDlfeWlNci1Fcm9yQkFVRng1Uk12bjBLclJ2OEhV?oc=5",
-        "source": "yespress.io",
-        "published": "2026-12-31T01:56:31.000Z",
-        "image": "",
-        "summary": "Chris Molnar - Founder, Goodlife Clothing and Cacio Pepe yespress.io"
-      },
-      {
-        "title": "Irish menswear brand Grant & Gable makes it mark with New York launch",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOREk1cUdMbnpUcVNaQTVCZjVjRVRJV3pJNzk1MXJacUYyZkNBQi1vUzFDR013LXJxWTJWYzJFTnRtaXZORGNLaW1xRlByZ1VtSXhfTnF5bEY2ZWQtdlFnQ0FIa1BybE41cFN3MjRyZjNrbklSWFNSMkw2VHU5OWZoX09PeHBPOVBHOWptNUNER1djZFV4N0x6MUlHeFNHdmNnZEY2WGI4OVN2TllscUdz?oc=5",
-        "source": "Ireland's Classic Hits Radio",
-        "published": "2026-12-30T17:51:45.000Z",
-        "image": "",
-        "summary": "Irish menswear brand Grant & Gable makes it mark with New York launch Ireland's Classic Hits Radio"
       }
     ]
   }
